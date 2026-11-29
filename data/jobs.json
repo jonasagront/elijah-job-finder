@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:19:31+00:00",
+ "updated": "2026-11-29T20:27:44+00:00",
  "jobs": [
   {
    "company": "Affirm",
@@ -4061,6 +4061,120 @@
   {
    "company": "Flexport",
    "title": "Security Engineer, Product Security",
+   "location": "San Francisco, California, United States",
+   "url": "https://job-boards.greenhouse.io/flexport/jobs/8375179",
+   "source": "Flexport careers",
+   "posted": "2026-11-10",
+   "source_id": "Flexport",
+   "key": "gr:8375179",
+   "score": 90,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 15,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Typically 2–5 years of experience in product/application security or software development with a security focus — we care more about what you've built than the ",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "Strong grasp of web application security principles and common attack vectors (e.g., OWASP Top 10)",
+      "status": "met",
+      "why": "Has: Full-stack web apps"
+     },
+     {
+      "text": "Proficiency with application testing tools such as Burp Suite, OWASP ZAP, or browser developer tools",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Working knowledge of at least one modern programming language (e.g., Ruby, Java/Kotlin, TypeScript/JavaScript, Python) and at least one major cloud provider (AW",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "Comfortable with security on-call rotation and picking up work across security disciplines when needed",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Hands-on experience with bug bounty platforms",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Hands-on experience with SAST tools (Cycode, Semgrep, Snyk, or similar)",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with cloud infrastructure security and container technologies",
+      "status": "missing",
+      "why": "Not on the resume: Docker / Kubernetes"
+     },
+     {
+      "text": "Participation in CTF events or open-source security projects",
+      "status": "met",
+      "why": "Your Lokr project (Rust + React encrypted file sharing)"
+     },
+     {
+      "text": "Familiarity with threat modeling frameworks and secure SDLC best practices",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Interest in contributing to internal developer security training programs",
+      "status": "soft",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 2.0,
+     "required_missing": 1,
+     "to_check": 1,
+     "preferred_met": 1,
+     "preferred_total": 2
+    }
+   },
+   "matched": [
+    "Python",
+    "TypeScript / JavaScript",
+    "Cryptography / secure apps",
+    "Java",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)"
+   ],
+   "related": [],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "Agile / Scrum"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 2+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 2,
+   "has_description": true,
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "company": "Flexport",
+   "title": "Security Engineer, Product Security",
    "location": "U.S. Remote",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8375181",
    "source": "Flexport careers",
@@ -4171,120 +4285,6 @@
    ],
    "kind": "full-time",
    "near": "remote",
-   "years": 2,
-   "has_description": true,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "company": "Flexport",
-   "title": "Security Engineer, Product Security",
-   "location": "San Francisco, California, United States",
-   "url": "https://job-boards.greenhouse.io/flexport/jobs/8375179",
-   "source": "Flexport careers",
-   "posted": "2026-11-10",
-   "source_id": "Flexport",
-   "key": "gr:8375179",
-   "score": 90,
-   "tier": "strong",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 15,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Typically 2–5 years of experience in product/application security or software development with a security focus — we care more about what you've built than the ",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     },
-     {
-      "text": "Strong grasp of web application security principles and common attack vectors (e.g., OWASP Top 10)",
-      "status": "met",
-      "why": "Has: Full-stack web apps"
-     },
-     {
-      "text": "Proficiency with application testing tools such as Burp Suite, OWASP ZAP, or browser developer tools",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Working knowledge of at least one modern programming language (e.g., Ruby, Java/Kotlin, TypeScript/JavaScript, Python) and at least one major cloud provider (AW",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "Comfortable with security on-call rotation and picking up work across security disciplines when needed",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Hands-on experience with bug bounty platforms",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Hands-on experience with SAST tools (Cycode, Semgrep, Snyk, or similar)",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience with cloud infrastructure security and container technologies",
-      "status": "missing",
-      "why": "Not on the resume: Docker / Kubernetes"
-     },
-     {
-      "text": "Participation in CTF events or open-source security projects",
-      "status": "met",
-      "why": "Your Lokr project (Rust + React encrypted file sharing)"
-     },
-     {
-      "text": "Familiarity with threat modeling frameworks and secure SDLC best practices",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Interest in contributing to internal developer security training programs",
-      "status": "soft",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 2.0,
-     "required_missing": 1,
-     "to_check": 1,
-     "preferred_met": 1,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "Python",
-    "TypeScript / JavaScript",
-    "Cryptography / secure apps",
-    "Java",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)"
-   ],
-   "related": [],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "Agile / Scrum"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 2+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
    "years": 2,
    "has_description": true,
    "first_seen": "2026-11-11",
@@ -6059,133 +6059,6 @@
   {
    "company": "MongoDB",
    "title": "Software Engineer 3",
-   "location": "New York City",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8348102",
-   "source": "MongoDB careers",
-   "posted": "2026-11-11",
-   "source_id": "MongoDB",
-   "key": "gr:8348102",
-   "score": 87,
-   "tier": "strong",
-   "parts": {
-    "role": 38,
-    "skills": 35,
-    "eligibility": 19,
-    "requirements": -5,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "At least four years of experience building and operating production software services",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Proficiency in a backend language such as Python, Go, Java, or TypeScript, with the judgment to work effectively in more than one",
-      "status": "met",
-      "why": "Has: Python, TypeScript / JavaScript, Java"
-     },
-     {
-      "text": "Experience designing APIs or service interfaces, including versioning, error handling, and backward compatibility",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Practical experience with authentication and authorization mechanisms such as OAuth, API keys, or service-to-service identity",
-      "status": "partial",
-      "why": "Close: Oauth ≈ Cryptography / secure apps"
-     },
-     {
-      "text": "Experience with automated testing, continuous delivery, and debugging in distributed systems",
-      "status": "missing",
-      "why": "Not on the resume: Testing (unit / integration)"
-     },
-     {
-      "text": "Strong written and verbal technical communication skills",
-      "status": "met",
-      "why": "Has: Customer service / communication"
-     },
-     {
-      "text": "A collaborative approach and the ability to make realistic assessments of project complexity and delivery risk",
-      "status": "met",
-      "why": "Has: Team software project"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Experience building tool or integration surfaces for AI agents or large language models, including execution context, tool schemas, or guardrails against nondet",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Experience with the Model Context Protocol or a comparable agent-to-tool integration standard",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience shipping developer tooling such as CLIs, SDKs, or local servers that run inside customer-managed environments",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Familiarity with application modernization, relational databases, MongoDB, or automated code transformation",
-      "status": "met",
-      "why": "Has: SQL / databases"
-     },
-     {
-      "text": "Experience working with customers or field teams on integration and deployment issues",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience mentoring engineers or interns and contributing to technical hiring",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 5,
-     "required_met": 3.5,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 2,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "Python",
-    "TypeScript / JavaScript",
-    "Java",
-    "SQL / databases",
-    "Backend / REST APIs (Axum)",
-    "Machine learning / AI (learning)",
-    "Team software project",
-    "Customer service / communication"
-   ],
-   "related": [
-    "Oauth (close to Cryptography / secure apps)"
-   ],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Testing (unit / integration)"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "company": "MongoDB",
-   "title": "Software Engineer 3",
    "location": "United States",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8406812",
    "source": "MongoDB careers",
@@ -6308,6 +6181,133 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-20",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "company": "MongoDB",
+   "title": "Software Engineer 3",
+   "location": "New York City",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8348102",
+   "source": "MongoDB careers",
+   "posted": "2026-11-11",
+   "source_id": "MongoDB",
+   "key": "gr:8348102",
+   "score": 87,
+   "tier": "strong",
+   "parts": {
+    "role": 38,
+    "skills": 35,
+    "eligibility": 19,
+    "requirements": -5,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "At least four years of experience building and operating production software services",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Proficiency in a backend language such as Python, Go, Java, or TypeScript, with the judgment to work effectively in more than one",
+      "status": "met",
+      "why": "Has: Python, TypeScript / JavaScript, Java"
+     },
+     {
+      "text": "Experience designing APIs or service interfaces, including versioning, error handling, and backward compatibility",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Practical experience with authentication and authorization mechanisms such as OAuth, API keys, or service-to-service identity",
+      "status": "partial",
+      "why": "Close: Oauth ≈ Cryptography / secure apps"
+     },
+     {
+      "text": "Experience with automated testing, continuous delivery, and debugging in distributed systems",
+      "status": "missing",
+      "why": "Not on the resume: Testing (unit / integration)"
+     },
+     {
+      "text": "Strong written and verbal technical communication skills",
+      "status": "met",
+      "why": "Has: Customer service / communication"
+     },
+     {
+      "text": "A collaborative approach and the ability to make realistic assessments of project complexity and delivery risk",
+      "status": "met",
+      "why": "Has: Team software project"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Experience building tool or integration surfaces for AI agents or large language models, including execution context, tool schemas, or guardrails against nondet",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Experience with the Model Context Protocol or a comparable agent-to-tool integration standard",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience shipping developer tooling such as CLIs, SDKs, or local servers that run inside customer-managed environments",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Familiarity with application modernization, relational databases, MongoDB, or automated code transformation",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "Experience working with customers or field teams on integration and deployment issues",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience mentoring engineers or interns and contributing to technical hiring",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 5,
+     "required_met": 3.5,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 2,
+     "preferred_total": 2
+    }
+   },
+   "matched": [
+    "Python",
+    "TypeScript / JavaScript",
+    "Java",
+    "SQL / databases",
+    "Backend / REST APIs (Axum)",
+    "Machine learning / AI (learning)",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [
+    "Oauth (close to Cryptography / secure apps)"
+   ],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Testing (unit / integration)"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-11-12",
    "last_seen": "2026-11-29"
   },
   {
@@ -18979,45 +18979,6 @@
    "last_seen": "2026-11-29"
   },
   {
-   "company": "Bank of Montreal",
-   "title": "Software Developer New Grad",
-   "location": "Berkeley Heights, NJ",
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Berkeley-Heights-NJ-USA/Software-Developer_R260023733",
-   "source": "Simplify New Grad list",
-   "posted": "2026-11-28",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:bmo:r260023733",
-   "score": 63,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29"
-  },
-  {
    "company": "Blue Cross Blue Shield of Massachusetts",
    "title": "AI Engineer Associate",
    "location": "Boston, MA",
@@ -29771,6 +29732,45 @@
    "last_seen": "2026-11-29"
   },
   {
+   "company": "Microsoft",
+   "title": "Software Engineer Intern",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557037859",
+   "source": "Simplify internship list",
+   "posted": "2026-11-03",
+   "source_id": "Simplify internship list",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557037859",
+   "score": 58,
+   "tier": "good",
+   "parts": {
+    "role": 28,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 58
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-11-03",
+   "last_seen": "2026-11-29"
+  },
+  {
    "company": "NVIDIA",
    "title": "AI Compiler and Kernel Intern",
    "location": "Austin, TX",
@@ -33049,45 +33049,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Artificial Intelligence/Machine Learning Engineer Intern",
-   "location": "Morrisville, NC",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-North-Carolina-Morrisville/XMLNAME-2027-AI-ML-Engineering-Intern---Morrisville-NC_R10261585-1",
-   "source": "Simplify internship list",
-   "posted": "2026-11-19",
-   "source_id": "Simplify internship list",
-   "key": "wd:ngc:r10261585-1",
-   "score": 57,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-11-28",
    "last_seen": "2026-11-29"
   },
   {
@@ -45317,45 +45278,6 @@
    "last_seen": "2026-11-29"
   },
   {
-   "company": "Bank of Montreal",
-   "title": "Software Engineer Co-op Intern",
-   "location": "San Ramon, CA",
-   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/San-Ramon-CA-USA/Software-Engineer--Winter-2027--Co-op-Internship---4-months_R260031974",
-   "source": "Simplify internship list",
-   "posted": "2026-11-23",
-   "source_id": "Simplify internship list",
-   "key": "wd:bmo:r260031974",
-   "score": 53,
-   "tier": "look",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Winter 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29"
-  },
-  {
    "company": "Bask Health",
    "title": "AI Product Intern",
    "location": "Remote in USA",
@@ -47936,6 +47858,118 @@
   {
    "company": "Oscar Health",
    "title": "Associate, Payment Integrity",
+   "location": "Tempe, Arizona, United States",
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8412417",
+   "source": "Oscar Health careers",
+   "posted": "2026-11-23",
+   "source_id": "Oscar Health",
+   "key": "gr:8412417",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 18,
+    "skills": 28,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "A bachelor's degree or 4+ years of commensurate experience",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "4+ years of experience in claims processing, coding, auditing or health care operations",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "Experience using SQL",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "3+ years of experience working with large data sets using excel or a database language",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "Experience with reimbursement methodologies, provider contract concepts and common claims processing/resolution practices",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "4+ years experience in medical coding",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "Medical coding certification through AAPC (CPC, COC) or AHIMA (CCS, RHIT, RHIA)",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "3+ years experience in a technical role (QA analyst, PM, operations analyst, finance, consulting, industrial engineering) or a process improvement role (Six Sig",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "Experience in a professional healthcare claims organization",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Knowledge management, training, or content development in operational settings",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Process Improvement or Lean Six Sigma training",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 4,
+     "required_met": 2.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 2
+    }
+   },
+   "matched": [
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "company": "Oscar Health",
+   "title": "Associate, Payment Integrity",
    "location": "Remote",
    "url": "https://oscarhealth.com/careers/jobs?gh_jid=8412428",
    "source": "Oscar Health careers",
@@ -48058,118 +48092,6 @@
    "posted": "2026-11-23",
    "source_id": "Oscar Health",
    "key": "gr:8394175",
-   "score": 53,
-   "tier": "look",
-   "parts": {
-    "role": 18,
-    "skills": 28,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "A bachelor's degree or 4+ years of commensurate experience",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "4+ years of experience in claims processing, coding, auditing or health care operations",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "Experience using SQL",
-      "status": "met",
-      "why": "Has: SQL / databases"
-     },
-     {
-      "text": "3+ years of experience working with large data sets using excel or a database language",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "Experience with reimbursement methodologies, provider contract concepts and common claims processing/resolution practices",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "4+ years experience in medical coding",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "Medical coding certification through AAPC (CPC, COC) or AHIMA (CCS, RHIT, RHIA)",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "3+ years experience in a technical role (QA analyst, PM, operations analyst, finance, consulting, industrial engineering) or a process improvement role (Six Sig",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "Experience in a professional healthcare claims organization",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Knowledge management, training, or content development in operational settings",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Process Improvement or Lean Six Sigma training",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 4,
-     "required_met": 2.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "SQL / databases",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-11-23",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "company": "Oscar Health",
-   "title": "Associate, Payment Integrity",
-   "location": "Tempe, Arizona, United States",
-   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8412417",
-   "source": "Oscar Health careers",
-   "posted": "2026-11-23",
-   "source_id": "Oscar Health",
-   "key": "gr:8412417",
    "score": 53,
    "tier": "look",
    "parts": {
@@ -49558,45 +49480,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "company": "T-Mobile",
-   "title": "Software Engineer Intern",
-   "location": "Overland Park, KS",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Intern_REQ381315",
-   "source": "Simplify internship list",
-   "posted": "2026-11-25",
-   "source_id": "Simplify internship list",
-   "key": "wd:tmobile:req381315",
-   "score": 53,
-   "tier": "look",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-11-29",
    "last_seen": "2026-11-29"
   },
   {
@@ -56704,114 +56587,6 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-29"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Software Engineer, Teamwork Experiences Internship Opportunities",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557037859",
-   "source": "Microsoft careers",
-   "posted": "2026-11-03",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557037859",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 26,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently pursuing Bachelor’s Degree in Computer Science or related technical field with at least one semester/term remaining following the completion of the in",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "OR currently pursuing Master’s Degree in Computer Science or related technical field with at least one semester/term remaining following the completion of the i",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Proficient in American Sign Language",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "1+ year(s) of programming experience.",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "6+ months of experience in delivering projects in teams.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "1+ year(s) of experience in developing and applying data structures and algorithms.",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "Coursework, projects, or prior experience in machine learning, artificial intelligence, or data science.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Understanding of machine learning concepts, model evaluation, retrieval systems, large language models, or prompt engineering.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Experience using Python or other relevant programming languages through coursework, research, personal projects, or equivalent practical work, including effecti",
-      "status": "met",
-      "why": "Has: Python, Machine learning / AI (learning)"
-     },
-     {
-      "text": "Interest in computer vision, language technology, accessibility, or human-computer interaction.",
-      "status": "soft",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 0.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 3,
-     "preferred_total": 5
-    }
-   },
-   "matched": [
-    "Python",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Data structures & algorithms"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-03",
    "last_seen": "2026-11-29"
   },
   {
