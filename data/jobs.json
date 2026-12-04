@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:52:05+00:00",
+ "updated": "2026-12-04T20:45:48+00:00",
  "jobs": [
   {
    "company": "Affirm",
@@ -317,89 +317,6 @@
    ],
    "kind": "full-time",
    "near": "remote",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Software Engineer IDNA",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556932425",
-   "source": "Microsoft careers",
-   "posted": "2026-12-02",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393556932425",
-   "score": 100,
-   "tier": "strong",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree in Computer Science, or related technical discipline with proven experience coding in languages including, but not limited to, C, C++, C#, Jav",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "OR equivalent experience.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Ability to meet Microsoft, customer and/or government security screening requirements are required for this role. These requirements include, but are not limite",
-      "status": "soft",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Bachelor's Degree in Computer Science, or related technical field AND 1+ year(s) technical engineering experience with coding in languages including, but not li",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "OR Master's Degree in Computer Science or related technical field with proven experience coding in languages including, but not limited to, C, C++, C#, Java, Ja",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 1.0,
-     "required_missing": 0,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "Python",
-    "TypeScript / JavaScript",
-    "Rust",
-    "Java",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "C / C++",
-    "C# / .NET"
-   ],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-04",
@@ -1364,6 +1281,103 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-01",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Anthropic",
+   "title": "Security Software Engineer, Claude Code",
+   "location": "San Francisco, CA | New York City, NY",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
+   "source": "Anthropic careers",
+   "posted": "2026-12-04",
+   "source_id": "Anthropic",
+   "key": "gr:5501749008",
+   "score": 94,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [],
+    "preferred": [
+     {
+      "text": "At least 8 years of software engineering experience with deep security expertise, including leading complex security initiatives independently",
+      "status": "missing",
+      "why": "Experience: asks for 8+ years (new grad)"
+     },
+     {
+      "text": "Built or hardened sandboxes, virtual machines or other isolation mechanism",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Deep understanding of operating system internals on Linux, macOS or Windows",
+      "status": "check",
+      "why": "Coursework: Linux / shell (check his classes)"
+     },
+     {
+      "text": "Worked on security for developer tools, IDEs, browsers or other software that handles untrusted content on user machines",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with software supply chain security, including code signing, secure updates and transparency logs",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with the security of LLM applications and agents, such as prompt injection and tool-use risks",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Privacy engineering experience",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with memory-safe languages like Rust, or moving systems to them",
+      "status": "met",
+      "why": "Has: Rust"
+     }
+    ],
+    "summary": {
+     "required_checked": 0,
+     "required_met": 0.0,
+     "required_missing": 0,
+     "to_check": 1,
+     "preferred_met": 2,
+     "preferred_total": 3
+    }
+   },
+   "matched": [
+    "TypeScript / JavaScript",
+    "Rust",
+    "Cryptography / secure apps",
+    "Machine learning / AI (learning)",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [],
+   "gaps": [
+    "Linux / shell",
+    "C / C++"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -2792,72 +2806,6 @@
    "last_seen": "2026-12-04"
   },
   {
-   "company": "Stripe",
-   "title": "Software Engineer, Backend",
-   "location": "Seattle, WA",
-   "url": "https://stripe.com/jobs/search?gh_jid=8421091",
-   "source": "Stripe careers",
-   "posted": "2026-11-27",
-   "source_id": "Stripe",
-   "key": "gr:8421091",
-   "score": 94,
-   "tier": "strong",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Must have a Bachelor's Degree or foreign equivalent degree in Computer Science, Computer Engineering, or a related field, plus five (5) years of post-bachelors,",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "In the alternative, the employer is willing to accept a Master's Degree or foreign equivalent degree in Computer Science, Computer Engineering, or a related fie",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     }
-    ],
-    "preferred": [],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 1.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [
-    "Python",
-    "TypeScript / JavaScript",
-    "Java",
-    "SQL / databases",
-    "Backend / REST APIs (Axum)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
-  },
-  {
    "company": "Visa",
    "title": "Data Engineer",
    "location": "US - Austin, TX",
@@ -3224,6 +3172,56 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-21",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Affirm",
+   "title": "Software Engineer I, Backend",
+   "location": "Remote US",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+   "source": "Affirm careers",
+   "posted": "2026-12-04",
+   "source_id": "Affirm",
+   "key": "gr:8222697003",
+   "score": 93,
+   "tier": "strong",
+   "parts": {
+    "role": 38,
+    "skills": 30,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [
+    "Python",
+    "SQL / databases",
+    "Backend / REST APIs (Axum)",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [
+    "Kotlin (close to Java)"
+   ],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "good",
+     "label": "Entry level"
+    }
+   ],
+   "kind": "full-time",
+   "near": "remote",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -3600,6 +3598,119 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-12",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Toast",
+   "title": "Software Engineer, Toast Delivery Services",
+   "location": "Remote, US",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8167216",
+   "source": "Toast careers",
+   "posted": "2026-12-04",
+   "source_id": "Toast",
+   "key": "gr:8167216",
+   "score": 92,
+   "tier": "strong",
+   "parts": {
+    "role": 38,
+    "skills": 35,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Knowledge of Kotlin, Java or another object-oriented language",
+      "status": "met",
+      "why": "Has: Java"
+     },
+     {
+      "text": "Experienced with databases (PostgreSQL, DynamoDB) including schema design and optimization.",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "In-depth understanding of microservices, distributed systems, and enterprise messaging.",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Proven track record of delivering reliable services to production.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Comfort with systems where partner APIs, real-world timing, and imperfect data are the normal operating conditions.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "The capacity to tackle complex and ambiguous problems , communicate clearly with others to solve the problem, and share knowledge to help the whole team succeed",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Driven by real-world customer impact",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Experience with logistics, mapping, or other systems that model the physical world",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Background in payments, refunds, or financial reconciliation",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Proficient in modern web technologies and UI frameworks (e.g., React, Javascript, TypeScript, REST, GraphQL)",
+      "status": "met",
+      "why": "Has: React / frontend UI, TypeScript / JavaScript"
+     }
+    ],
+    "summary": {
+     "required_checked": 2,
+     "required_met": 2.0,
+     "required_missing": 0,
+     "to_check": 1,
+     "preferred_met": 1,
+     "preferred_total": 1
+    }
+   },
+   "matched": [
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Java",
+    "SQL / databases",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [
+    "Graphql (close to Backend / REST APIs (Axum))"
+   ],
+   "gaps": [
+    "Data structures & algorithms"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    }
+   ],
+   "kind": "full-time",
+   "near": "remote",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -3983,120 +4094,6 @@
   {
    "company": "Flexport",
    "title": "Security Engineer, Product Security",
-   "location": "San Francisco, California, United States",
-   "url": "https://job-boards.greenhouse.io/flexport/jobs/8375179",
-   "source": "Flexport careers",
-   "posted": "2026-11-10",
-   "source_id": "Flexport",
-   "key": "gr:8375179",
-   "score": 90,
-   "tier": "strong",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 15,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Typically 2–5 years of experience in product/application security or software development with a security focus — we care more about what you've built than the ",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     },
-     {
-      "text": "Strong grasp of web application security principles and common attack vectors (e.g., OWASP Top 10)",
-      "status": "met",
-      "why": "Has: Full-stack web apps"
-     },
-     {
-      "text": "Proficiency with application testing tools such as Burp Suite, OWASP ZAP, or browser developer tools",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Working knowledge of at least one modern programming language (e.g., Ruby, Java/Kotlin, TypeScript/JavaScript, Python) and at least one major cloud provider (AW",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "Comfortable with security on-call rotation and picking up work across security disciplines when needed",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Hands-on experience with bug bounty platforms",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Hands-on experience with SAST tools (Cycode, Semgrep, Snyk, or similar)",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience with cloud infrastructure security and container technologies",
-      "status": "missing",
-      "why": "Not on the resume: Docker / Kubernetes"
-     },
-     {
-      "text": "Participation in CTF events or open-source security projects",
-      "status": "met",
-      "why": "Your Lokr project (Rust + React encrypted file sharing)"
-     },
-     {
-      "text": "Familiarity with threat modeling frameworks and secure SDLC best practices",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Interest in contributing to internal developer security training programs",
-      "status": "soft",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 2.0,
-     "required_missing": 1,
-     "to_check": 1,
-     "preferred_met": 1,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "Python",
-    "TypeScript / JavaScript",
-    "Cryptography / secure apps",
-    "Java",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)"
-   ],
-   "related": [],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "Agile / Scrum"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 2+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 2,
-   "has_description": true,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Flexport",
-   "title": "Security Engineer, Product Security",
    "location": "U.S. Remote",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8375181",
    "source": "Flexport careers",
@@ -4207,6 +4204,120 @@
    ],
    "kind": "full-time",
    "near": "remote",
+   "years": 2,
+   "has_description": true,
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Flexport",
+   "title": "Security Engineer, Product Security",
+   "location": "San Francisco, California, United States",
+   "url": "https://job-boards.greenhouse.io/flexport/jobs/8375179",
+   "source": "Flexport careers",
+   "posted": "2026-11-10",
+   "source_id": "Flexport",
+   "key": "gr:8375179",
+   "score": 90,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 15,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Typically 2–5 years of experience in product/application security or software development with a security focus — we care more about what you've built than the ",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "Strong grasp of web application security principles and common attack vectors (e.g., OWASP Top 10)",
+      "status": "met",
+      "why": "Has: Full-stack web apps"
+     },
+     {
+      "text": "Proficiency with application testing tools such as Burp Suite, OWASP ZAP, or browser developer tools",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Working knowledge of at least one modern programming language (e.g., Ruby, Java/Kotlin, TypeScript/JavaScript, Python) and at least one major cloud provider (AW",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "Comfortable with security on-call rotation and picking up work across security disciplines when needed",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Hands-on experience with bug bounty platforms",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Hands-on experience with SAST tools (Cycode, Semgrep, Snyk, or similar)",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with cloud infrastructure security and container technologies",
+      "status": "missing",
+      "why": "Not on the resume: Docker / Kubernetes"
+     },
+     {
+      "text": "Participation in CTF events or open-source security projects",
+      "status": "met",
+      "why": "Your Lokr project (Rust + React encrypted file sharing)"
+     },
+     {
+      "text": "Familiarity with threat modeling frameworks and secure SDLC best practices",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Interest in contributing to internal developer security training programs",
+      "status": "soft",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 2.0,
+     "required_missing": 1,
+     "to_check": 1,
+     "preferred_met": 1,
+     "preferred_total": 2
+    }
+   },
+   "matched": [
+    "Python",
+    "TypeScript / JavaScript",
+    "Cryptography / secure apps",
+    "Java",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)"
+   ],
+   "related": [],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "Agile / Scrum"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 2+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
    "years": 2,
    "has_description": true,
    "first_seen": "2026-11-11",
@@ -4774,6 +4885,128 @@
    "last_seen": "2026-12-04"
   },
   {
+   "company": "Microsoft",
+   "title": "Software Engineer- CTJ - POLY",
+   "location": "United States, Maryland, Annapolis Junction",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+   "source": "Microsoft careers",
+   "posted": "2026-12-04",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557113844",
+   "score": 89,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 19,
+    "requirements": -5,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree in Computer Science, or related technical discipline with proven experience coding in languages including, but not limited to, C, C++, C#, Jav",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "OR equivalent experience.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "The successful candidate must have an active U.S. Government Top Secret Clearance with access",
+      "status": "missing",
+      "why": "Needs a clearance you'd already have to hold"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Experience working on large-scale distributed services with on-call responsibilities.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "4+ years of experience with PowerShell, C#, or C++ (or similar tech)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "Understanding and experience with CI/CD concepts, including Azure DevOps and GitHub (or similar tech)",
+      "status": "missing",
+      "why": "Not on the resume: Git / GitHub, Cloud (AWS / Azure / GCP), CI/CD"
+     },
+     {
+      "text": "Ability to build and influence broadly towards common goals and priorities.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Ownership of end-to-end project lifecycle with solid project management and communication skills.",
+      "status": "met",
+      "why": "Has: Customer service / communication"
+     },
+     {
+      "text": "Ability to thrive with the ambiguity associated with working in a fast-paced and changing environment.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Demonstrated communication skills and ability to collaborate in a multi-disciplinary team consisting of Software Engineers, Program Managers, Security Researche",
+      "status": "met",
+      "why": "Has: Team software project, Customer service / communication"
+     }
+    ],
+    "summary": {
+     "required_checked": 2,
+     "required_met": 1.0,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 2,
+     "preferred_total": 4
+    }
+   },
+   "matched": [
+    "Python",
+    "TypeScript / JavaScript",
+    "Cryptography / secure apps",
+    "Java",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [
+    "C++ (close to Rust)"
+   ],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "C# / .NET",
+    "CI/CD"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    },
+    {
+     "kind": "info",
+     "label": "U.S. person / ITAR",
+     "id": "citizen"
+    },
+    {
+     "kind": "info",
+     "label": "Clearance",
+     "id": "clearance"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
    "company": "Ramp",
    "title": "Software Engineer, Frontend",
    "location": "New York, NY (HQ)",
@@ -5311,6 +5544,99 @@
    "last_seen": "2026-12-04"
   },
   {
+   "company": "Stripe",
+   "title": "Frontend Engineer, Payments & Risk",
+   "location": "N/A",
+   "url": "https://stripe.com/jobs/search?gh_jid=8289422",
+   "source": "Stripe careers",
+   "posted": "2026-12-04",
+   "source_id": "Stripe",
+   "key": "gr:8289422",
+   "score": 88,
+   "tier": "strong",
+   "parts": {
+    "role": 38,
+    "skills": 35,
+    "eligibility": 15,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "2+ years of software development experience, with an emphasis on modern frontend technologies (HTML/CSS/TypeScript/React) and building delightful user interface",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "Comfort operating as a frontend developer and owning projects end-to-end",
+      "status": "met",
+      "why": "Has: React / frontend UI"
+     },
+     {
+      "text": "Motivated by solving hard problems and measuring success in terms of impact",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Thrive in a highly collaborative environment involving different stakeholders and subject matter experts",
+      "status": "met",
+      "why": "Has: Team software project"
+     },
+     {
+      "text": "Enjoy working with a diverse group of people with different areas of expertise",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The pre",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience working in high-growth teams similar to Stripe",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Experience building financial systems or tools for financial experts",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 2.0,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 0
+    }
+   },
+   "matched": [
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Full-stack web apps",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 2+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 2,
+   "has_description": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
    "company": "Workday",
    "title": "Software Development Engineer – Authentication Security",
    "location": "USA, CA, Pleasanton",
@@ -5544,133 +5870,6 @@
   {
    "company": "MongoDB",
    "title": "Software Engineer 3, Agentic Integrations",
-   "location": "United States",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8406812",
-   "source": "MongoDB careers",
-   "posted": "2026-11-20",
-   "source_id": "MongoDB",
-   "key": "gr:8406812",
-   "score": 87,
-   "tier": "strong",
-   "parts": {
-    "role": 38,
-    "skills": 35,
-    "eligibility": 19,
-    "requirements": -5,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "At least four years of experience building and operating production software services",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Proficiency in a backend language such as Python, Go, Java, or TypeScript, with the judgment to work effectively in more than one",
-      "status": "met",
-      "why": "Has: Python, TypeScript / JavaScript, Java"
-     },
-     {
-      "text": "Experience designing APIs or service interfaces, including versioning, error handling, and backward compatibility",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Practical experience with authentication and authorization mechanisms such as OAuth, API keys, or service-to-service identity",
-      "status": "partial",
-      "why": "Close: Oauth ≈ Cryptography / secure apps"
-     },
-     {
-      "text": "Experience with automated testing, continuous delivery, and debugging in distributed systems",
-      "status": "missing",
-      "why": "Not on the resume: Testing (unit / integration)"
-     },
-     {
-      "text": "Strong written and verbal technical communication skills",
-      "status": "met",
-      "why": "Has: Customer service / communication"
-     },
-     {
-      "text": "A collaborative approach and the ability to make realistic assessments of project complexity and delivery risk",
-      "status": "met",
-      "why": "Has: Team software project"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Experience building tool or integration surfaces for AI agents or large language models, including execution context, tool schemas, or guardrails against nondet",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Experience with the Model Context Protocol or a comparable agent-to-tool integration standard",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience shipping developer tooling such as CLIs, SDKs, or local servers that run inside customer-managed environments",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Familiarity with application modernization, relational databases, MongoDB, or automated code transformation",
-      "status": "met",
-      "why": "Has: SQL / databases"
-     },
-     {
-      "text": "Experience working with customers or field teams on integration and deployment issues",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience mentoring engineers or interns and contributing to technical hiring",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 5,
-     "required_met": 3.5,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 2,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "Python",
-    "TypeScript / JavaScript",
-    "Java",
-    "SQL / databases",
-    "Backend / REST APIs (Axum)",
-    "Machine learning / AI (learning)",
-    "Team software project",
-    "Customer service / communication"
-   ],
-   "related": [
-    "Oauth (close to Cryptography / secure apps)"
-   ],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Testing (unit / integration)"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "MongoDB",
-   "title": "Software Engineer 3, Agentic Integrations",
    "location": "New York City",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8348102",
    "source": "MongoDB careers",
@@ -5793,6 +5992,133 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-12",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "MongoDB",
+   "title": "Software Engineer 3, Agentic Integrations",
+   "location": "United States",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8406812",
+   "source": "MongoDB careers",
+   "posted": "2026-11-20",
+   "source_id": "MongoDB",
+   "key": "gr:8406812",
+   "score": 87,
+   "tier": "strong",
+   "parts": {
+    "role": 38,
+    "skills": 35,
+    "eligibility": 19,
+    "requirements": -5,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "At least four years of experience building and operating production software services",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Proficiency in a backend language such as Python, Go, Java, or TypeScript, with the judgment to work effectively in more than one",
+      "status": "met",
+      "why": "Has: Python, TypeScript / JavaScript, Java"
+     },
+     {
+      "text": "Experience designing APIs or service interfaces, including versioning, error handling, and backward compatibility",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Practical experience with authentication and authorization mechanisms such as OAuth, API keys, or service-to-service identity",
+      "status": "partial",
+      "why": "Close: Oauth ≈ Cryptography / secure apps"
+     },
+     {
+      "text": "Experience with automated testing, continuous delivery, and debugging in distributed systems",
+      "status": "missing",
+      "why": "Not on the resume: Testing (unit / integration)"
+     },
+     {
+      "text": "Strong written and verbal technical communication skills",
+      "status": "met",
+      "why": "Has: Customer service / communication"
+     },
+     {
+      "text": "A collaborative approach and the ability to make realistic assessments of project complexity and delivery risk",
+      "status": "met",
+      "why": "Has: Team software project"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Experience building tool or integration surfaces for AI agents or large language models, including execution context, tool schemas, or guardrails against nondet",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Experience with the Model Context Protocol or a comparable agent-to-tool integration standard",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience shipping developer tooling such as CLIs, SDKs, or local servers that run inside customer-managed environments",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Familiarity with application modernization, relational databases, MongoDB, or automated code transformation",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "Experience working with customers or field teams on integration and deployment issues",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience mentoring engineers or interns and contributing to technical hiring",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 5,
+     "required_met": 3.5,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 2,
+     "preferred_total": 2
+    }
+   },
+   "matched": [
+    "Python",
+    "TypeScript / JavaScript",
+    "Java",
+    "SQL / databases",
+    "Backend / REST APIs (Axum)",
+    "Machine learning / AI (learning)",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [
+    "Oauth (close to Cryptography / secure apps)"
+   ],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Testing (unit / integration)"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-11-20",
    "last_seen": "2026-12-04"
   },
   {
@@ -6101,6 +6427,68 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-23",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "BCBST",
+   "title": "Associate Data Engineer 1",
+   "location": "Remote in USA",
+   "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-03",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:bcbst:r-52187",
+   "score": 86,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 21,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelors Degree in Computer Science (or related field) or equivalent work experience required. Equivalent years of experience are determined as one year of tec",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     }
+    ],
+    "preferred": [],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 1.0,
+     "required_missing": 0,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 0
+    }
+   },
+   "matched": [
+    "Python",
+    "SQL / databases",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "good",
+     "label": "Entry level"
+    }
+   ],
+   "kind": "full-time",
+   "near": "remote",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -6577,65 +6965,6 @@
    "last_seen": "2026-12-04"
   },
   {
-   "company": "Stripe",
-   "title": "Software Engineer, Backend",
-   "location": "South San Francisco, CA",
-   "url": "https://stripe.com/jobs/search?gh_jid=8421387",
-   "source": "Stripe careers",
-   "posted": "2026-11-27",
-   "source_id": "Stripe",
-   "key": "gr:8421387",
-   "score": 86,
-   "tier": "strong",
-   "parts": {
-    "role": 40,
-    "skills": 27,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Must have a Bachelor's degree or foreign equivalent degree in Computer Science, or a related field, plus three (3) years of related work experience in Software ",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     }
-    ],
-    "preferred": [],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 1.0,
-     "required_missing": 0,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [
-    "Python",
-    "Java",
-    "SQL / databases",
-    "Backend / REST APIs (Axum)"
-   ],
-   "related": [],
-   "gaps": [
-    "Testing (unit / integration)"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
-  },
-  {
    "company": "Figma",
    "title": "Applied Data Researcher",
    "location": "San Francisco, CA • New York, NY • United States",
@@ -6770,6 +7099,167 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-26",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "PayPal",
+   "title": "Machine Learning Engineer",
+   "location": "San Jose, CA",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-03",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:paypal:r0139483",
+   "score": 85,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 24,
+    "eligibility": 21,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Assist in the development and optimization of machine learning models.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Preprocess and analyze datasets to ensure data quality.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Collaborate with senior engineers and data scientists on model deployment.",
+      "status": "met",
+      "why": "Has: Team software project"
+     },
+     {
+      "text": "Conduct experiments and run machine learning tests.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Stay updated with the latest advancements in machine learning.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "1+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.",
+      "status": "partial",
+      "why": "Experience: asks for 1 year; project work may count"
+     },
+     {
+      "text": "Familiarity with ML frameworks like TensorFlow or scikit-learn.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Strong analytical and problem-solving skills.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "This is a Recent Graduate Full-Time position.",
+      "status": "met",
+      "why": "Recent grad (December 2025)"
+     },
+     {
+      "text": "Must have graduated within the past 12 months, or will be graduating by Spring 2027, with a Bachelor’s or Master’s degree in Computer Science or related field f",
+      "status": "met",
+      "why": "Grad date rule (2027) fits December 2025"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master's degree in Computer Science, Machine Learning, Statistics, or a related field, with coursework or a thesis in machine learning",
+      "status": "missing",
+      "why": "Asks for graduate-level experience"
+     },
+     {
+      "text": "Hands-on ML experience through internships, research or substantial projects, shown in a portfolio, GitHub or publications",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Highly skilled with agentic coding tools and workflows (for example, Claude Code, Cursor or GitHub Copilot) to build, test and ship ML code faster",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Experience with PyTorch or TensorFlow; working knowledge of SQL and large-scale data tools such as Spark or BigQuery",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "Experience with at least one of: recommender systems and ranking, NLP, or deep learning for sequential or user-behavior data",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Exposure to LLMs and agentic systems, such as retrieval-augmented generation, fine-tuning, prompt design or building LLM evaluations",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Familiarity with taking models toward production: model serving, APIs, containers (Docker) or cloud ML platforms such as AWS SageMaker",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Understanding of experiment design and A/B testing, and how offline metrics relate to online business outcomes",
+      "status": "check",
+      "why": "Coursework: Statistics (check his classes)"
+     }
+    ],
+    "summary": {
+     "required_checked": 8,
+     "required_met": 7.5,
+     "required_missing": 0,
+     "to_check": 1,
+     "preferred_met": 6,
+     "preferred_total": 7
+    }
+   },
+   "matched": [
+    "SQL / databases",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [
+    "Spring (close to Backend / REST APIs (Axum))"
+   ],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "PyTorch / TensorFlow",
+    "pandas / NumPy / scikit-learn",
+    "Data structures & algorithms",
+    "Spark / big data",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Asks 1+ year experience"
+    },
+    {
+     "kind": "good",
+     "label": "Grad window 2027 fits"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 1,
+   "has_description": true,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -7292,66 +7782,8 @@
    "last_seen": "2026-12-04"
   },
   {
-   "company": "Stripe",
-   "title": "Software Engineer, Full Stack Atlas",
-   "location": "South San Francisco, CA",
-   "url": "https://stripe.com/jobs/search?gh_jid=8421000",
-   "source": "Stripe careers",
-   "posted": "2026-11-27",
-   "source_id": "Stripe",
-   "key": "gr:8421000",
-   "score": 83,
-   "tier": "strong",
-   "parts": {
-    "role": 40,
-    "skills": 24,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Must have a Bachelor's Degree or foreign equivalent degree in Computer Science, Computer Engineering, or a related field, plus two (2) years of related work exp",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     }
-    ],
-    "preferred": [],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 1.0,
-     "required_missing": 0,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [
-    "React / frontend UI",
-    "Backend / REST APIs (Axum)",
-    "Full-stack web apps"
-   ],
-   "related": [],
-   "gaps": [
-    "Agile / Scrum"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
-  },
-  {
    "company": "Anthropic",
-   "title": "Research Engineer, Finetuning",
+   "title": "Research Engineer / Research Scientist, Finetuning",
    "location": "San Francisco, CA | New York City, NY | Seattle, WA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489567008",
    "source": "Anthropic careers",
@@ -7917,6 +8349,141 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Supabase",
+   "title": "Software Engineer, Observability - Logging (Japan, Singapore)",
+   "location": "Remote, APAC",
+   "url": "https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723",
+   "source": "Supabase careers",
+   "posted": "2026-12-04",
+   "source_id": "Supabase",
+   "key": "as:58bdebab-b544-41df-8c25-de6c7ba60723",
+   "score": 81,
+   "tier": "strong",
+   "parts": {
+    "role": 38,
+    "skills": 24,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Experience building and running production backend or distributed systems.",
+      "status": "met",
+      "why": "Has: Backend / REST APIs (Axum)"
+     },
+     {
+      "text": "Experience with data-heavy systems, ingestion pipelines, databases, or related infrastructure.",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "Strong coding and debugging skills.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "A solid grasp of SQL, database performance, reliability, and architectural tradeoffs.",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "A record of delivering real engineering work on your own.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "A working understanding of observability and care about how engineers and customers use it.",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Curiosity about how systems behave and how to improve them.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Clear communication and the ability to work well on a distributed team.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Willingness to learn new technologies, work across technical boundaries, and share operational ownership.",
+      "status": "soft",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Elixir, Erlang, or OTP.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "ClickHouse or other analytical databases.",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "Kubernetes, AWS, or infrastructure as code.",
+      "status": "missing",
+      "why": "Not on the resume: Cloud (AWS / Azure / GCP), Docker / Kubernetes"
+     },
+     {
+      "text": "Direct experience building observability, telemetry, or multi-tenant data platforms.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Lowering infrastructure costs and improving performance at scale.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Making complex production systems easier for other engineers to use and run.",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 3.0,
+     "required_missing": 0,
+     "to_check": 1,
+     "preferred_met": 1,
+     "preferred_total": 2
+    }
+   },
+   "matched": [
+    "SQL / databases",
+    "Backend / REST APIs (Axum)",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    }
+   ],
+   "kind": "full-time",
+   "near": "remote",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -11901,63 +12468,6 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Stripe",
-   "title": "Software Engineer, Reporting Platform",
-   "location": "New York, NY",
-   "url": "https://stripe.com/jobs/search?gh_jid=8421367",
-   "source": "Stripe careers",
-   "posted": "2026-11-27",
-   "source_id": "Stripe",
-   "key": "gr:8421367",
-   "score": 74,
-   "tier": "strong",
-   "parts": {
-    "role": 40,
-    "skills": 15,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Must have a Bachelor's degree or foreign equivalent degree in Computer Science, Software Engineering, or a related field, plus two (2) years of related Software",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     }
-    ],
-    "preferred": [],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 1.0,
-     "required_missing": 0,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [
-    "React / frontend UI",
-    "Java"
-   ],
-   "related": [],
-   "gaps": [
-    "Spark / big data"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-27",
    "last_seen": "2026-12-04"
   },
   {
@@ -16515,45 +17025,6 @@
    "last_seen": "2026-12-04"
   },
   {
-   "company": "Microsoft",
-   "title": "Software Engineer - Red Team",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-03",
-   "source_id": "Simplify New Grad list",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557045558",
-   "score": 65,
-   "tier": "good",
-   "parts": {
-    "role": 28,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04"
-  },
-  {
    "company": "NVIDIA",
    "title": "C++ Software Engineer New Grad - Chip Design Tools",
    "location": "United States",
@@ -16705,45 +17176,6 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "PayPal",
-   "title": "Machine Learning Engineer",
-   "location": "San Jose, CA",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-03",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:paypal:r0139483",
-   "score": 65,
-   "tier": "good",
-   "parts": {
-    "role": 28,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -17031,6 +17463,45 @@
    "last_seen": "2026-12-04"
   },
   {
+   "company": "AbbVie",
+   "title": "Associate Data Engineer 1",
+   "location": "Mettawa, IL",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017239256",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-04",
+   "source_id": "Simplify New Grad list",
+   "key": "sm:3743990017239256",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
    "company": "Air",
    "title": "Data Engineer",
    "location": "Pittsburgh, PA",
@@ -17223,49 +17694,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "BCBST",
-   "title": "Associate Data Engineer 1",
-   "location": "Remote in USA",
-   "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-03",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:bcbst:r-52187",
-   "score": 63,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Remote"
-    },
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "remote",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -19526,6 +19954,45 @@
    "last_seen": "2026-12-04"
   },
   {
+   "company": "SimVentions",
+   "title": "Software Developer 1",
+   "location": "Dahlgren, VA",
+   "url": "https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-04",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://simventions.jibeapply.com/jobs/1769",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
    "company": "Sonos",
    "title": "Junior Software Development Engineer - Web",
    "location": "Boston, MA; Seattle, WA",
@@ -19917,45 +20384,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Vertiv",
-   "title": "Sales Data Science & AI Enablement Analyst",
-   "location": "Westerville, OH",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284970",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-01",
-   "source_id": "Simplify New Grad list",
-   "key": "url:https://egup.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx/job/20284970",
-   "score": 63,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-02",
    "last_seen": "2026-12-04"
   },
   {
@@ -23118,45 +23546,6 @@
    "last_seen": "2026-12-04"
   },
   {
-   "company": "Charles Schwab",
-   "title": "Associate Software Development & Engineering",
-   "location": "Austin, TX; Southlake, TX",
-   "url": "https://career-schwab.icims.com/jobs/129593/job?mobile=true&needsRedirect=false",
-   "source": "Simplify New Grad list",
-   "posted": "2026-11-06",
-   "source_id": "Simplify New Grad list",
-   "key": "url:https://career-schwab.icims.com/jobs/129593/job",
-   "score": 59,
-   "tier": "good",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
-  },
-  {
    "company": "Coco Robotics",
    "title": "System Software Engineer",
    "location": "Palo Alto, CA; SF; LA; United States",
@@ -24946,13 +25335,13 @@
   },
   {
    "company": "Microsoft",
-   "title": "Technology Consultant-CTJ-TS/SCI",
-   "location": "United States, District of Columbia, Washington D.C.",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109164",
+   "title": "Technology Consulting-CTJ-Poly",
+   "location": "United States, Maryland, Annapolis Junction",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109155",
    "source": "Microsoft careers",
    "posted": "2026-12-01",
    "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557109164",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557109155",
    "score": 59,
    "tier": "good",
    "parts": {
@@ -24980,7 +25369,7 @@
       "why": ""
      },
      {
-      "text": "The successful candidate must have an active U.S. Government Top Secret/SCI Security Clearance.",
+      "text": "The successful candidate must have an active U.S. Government Top Secret Clearance with access to Sensitive Compartmented Information (SCI) based on a Single Sco",
       "status": "missing",
       "why": "Needs a clearance you'd already have to hold"
      }
@@ -25069,13 +25458,13 @@
   },
   {
    "company": "Microsoft",
-   "title": "Technology Consulting-CTJ-Poly",
-   "location": "United States, Maryland, Annapolis Junction",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109155",
+   "title": "Technology Consultant-CTJ-TS/SCI",
+   "location": "United States, District of Columbia, Washington D.C.",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109164",
    "source": "Microsoft careers",
    "posted": "2026-12-01",
    "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557109155",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557109164",
    "score": 59,
    "tier": "good",
    "parts": {
@@ -25103,7 +25492,7 @@
       "why": ""
      },
      {
-      "text": "The successful candidate must have an active U.S. Government Top Secret Clearance with access to Sensitive Compartmented Information (SCI) based on a Single Sco",
+      "text": "The successful candidate must have an active U.S. Government Top Secret/SCI Security Clearance.",
       "status": "missing",
       "why": "Needs a clearance you'd already have to hold"
      }
@@ -25426,45 +25815,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Associate Software Engineer - Pathways",
-   "location": "Boulder, CO",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Boulder/XMLNAME-2027-Associate-Software-Engineer---Pathways---Boulder-CO_R10260171",
-   "source": "Simplify New Grad list",
-   "posted": "2026-11-11",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:ngc:r10260171",
-   "score": 59,
-   "tier": "good",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-11-28",
    "last_seen": "2026-12-04"
   },
   {
@@ -27449,45 +27799,6 @@
    "last_seen": "2026-12-04"
   },
   {
-   "company": "Veradigm",
-   "title": "Associate Software Engineer",
-   "location": "Raleigh, NC",
-   "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Associate-Software-Engineer_JR11219",
-   "source": "Simplify New Grad list",
-   "posted": "2026-11-30",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:veradigm:jr11219",
-   "score": 59,
-   "tier": "good",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
-  },
-  {
    "company": "Vestwell",
    "title": "Associate Software Engineer",
    "location": "King of Prussia, PA; Austin, TX; Scottsdale, AZ; NYC",
@@ -27953,6 +28264,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-01",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Engineer Intern",
+   "location": "SF",
+   "url": "https://amazon.jobs/en/jobs/10619681/software-engineering-intern",
+   "source": "Simplify internship list",
+   "posted": "2026-12-04",
+   "source_id": "Simplify internship list",
+   "key": "url:https://amazon.jobs/en/jobs/10619681/software-engineering-intern",
+   "score": 58,
+   "tier": "good",
+   "parts": {
+    "role": 28,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 58
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Winter 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -30753,6 +31103,45 @@
    "last_seen": "2026-12-04"
   },
   {
+   "company": "Chick-fil-A",
+   "title": "Digital Transformation and Technology Software Engineer Intern - Summer 2027",
+   "location": "Atlanta, GA",
+   "url": "https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us",
+   "source": "Simplify internship list",
+   "posted": "2026-12-04",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.chick-fil-a.com/jobs/20561",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
    "company": "Coco Robotics",
    "title": "ML Engineer Intern",
    "location": "LA",
@@ -32752,45 +33141,6 @@
    "last_seen": "2026-12-04"
   },
   {
-   "company": "Proofpoint",
-   "title": "Software Engineer Intern - Agentic Security",
-   "location": "Sunnyvale, CA",
-   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072",
-   "source": "Simplify internship list",
-   "posted": "2026-12-01",
-   "source_id": "Simplify internship list",
-   "key": "wd:proofpoint:r15072",
-   "score": 57,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04"
-  },
-  {
    "company": "QTS",
    "title": "Software Engineering & DevOps Intern",
    "location": "Ashburn, VA",
@@ -33576,87 +33926,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Space Dynamics Laboratory",
-   "title": "Applied Scientific AI and Machine Learning Intern",
-   "location": "Albuquerque, NM",
-   "url": "https://spacedynamicslaboratory.applytojob.com/apply/12Ad71yAJ9/Applied-Scientific-AI-Machine-Learning-Internship",
-   "source": "Simplify internship list",
-   "posted": "2026-12-03",
-   "source_id": "Simplify internship list",
-   "key": "url:https://spacedynamicslaboratory.applytojob.com/apply/12ad71yaj9/applied-scientific-ai-machine-learning-internship",
-   "score": 57,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Stripe",
-   "title": "Operations Insights, Business Partner Analyst",
-   "location": "South San Francisco, CA",
-   "url": "https://stripe.com/jobs/search?gh_jid=8417785",
-   "source": "Stripe careers",
-   "posted": "2026-11-25",
-   "source_id": "Stripe",
-   "key": "gr:8417785",
-   "score": 57,
-   "tier": "good",
-   "parts": {
-    "role": 20,
-    "skills": 18,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [
-    "SQL / databases",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Tableau / Power BI",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-25",
    "last_seen": "2026-12-04"
   },
   {
@@ -39996,6 +40265,45 @@
    "last_seen": "2026-12-01"
   },
   {
+   "company": "Chime",
+   "title": "Software Engineer",
+   "location": "San Francisco, CA, USA",
+   "url": "https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002",
+   "source": "Chime careers",
+   "posted": "2026-12-04",
+   "source_id": "Chime",
+   "key": "gr:8944925002",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 34,
+    "skills": 15,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": null,
+   "matched": [
+    "SQL / databases",
+    "Backend / REST APIs (Axum)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 3+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 3,
+   "has_description": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
    "company": "Cisco",
    "title": "Software Engineer",
    "location": "Boston, Massachusetts, US; Milpitas, California, US",
@@ -42993,61 +43301,6 @@
   {
    "company": "Stripe",
    "title": "Software Engineer",
-   "location": "South San Francisco, CA",
-   "url": "https://stripe.com/jobs/search?gh_jid=8421434",
-   "source": "Stripe careers",
-   "posted": "2026-11-27",
-   "source_id": "Stripe",
-   "key": "gr:8421434",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 0,
-    "eligibility": 15,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Must have a Bachelor's degree or foreign equivalent in Computer Science, Software Engineering, or a related field, plus 2 years of experience in Software develo",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [],
-   "related": [],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 2+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 2,
-   "has_description": true,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Stripe",
-   "title": "Software Engineer",
    "location": "South San Francisco, CA ",
    "url": "https://stripe.com/jobs/search?gh_jid=8421452",
    "source": "Stripe careers",
@@ -43696,139 +43949,6 @@
    "years": 3,
    "has_description": true,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Twilio",
-   "title": "Software Engineer Platform Access L3",
-   "location": "Remote - US",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
-   "source": "Twilio careers",
-   "posted": "2026-12-01",
-   "source_id": "Twilio",
-   "key": "gr:8419044",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 36,
-    "skills": 26,
-    "eligibility": 7,
-    "requirements": -10,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Twilio values diverse perspectives and varied backgrounds. If your path hasn't been traditional but you can build and run platform systems at scale, we want to ",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "3-5 years of software, platform or cloud security engineering experience",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "Hands-on depth in AWS multi-account IAM: Organizations, IAM Identity Center, SCPs, permission boundaries",
-      "status": "missing",
-      "why": "Not on the resume: Cloud (AWS / Azure / GCP)"
-     },
-     {
-      "text": "Production experience writing and maintaining reusable Terraform modules, deployed through CI/CD (e.g., Harness, GitHub Actions)",
-      "status": "missing",
-      "why": "Not on the resume: Git / GitHub, CI/CD"
-     },
-     {
-      "text": "Proficiency in Go or Python for building services, CLIs and automation",
-      "status": "met",
-      "why": "Has: Python"
-     },
-     {
-      "text": "Working knowledge of SAML, OIDC and least-privilege access design",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Comfortable using AI-assisted development tools (e.g., Claude Code) as part of your daily workflow",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Azure identity and governance: Entra ID, PIM, Azure RBAC, management groups",
-      "status": "missing",
-      "why": "Not on the resume: Cloud (AWS / Azure / GCP)"
-     },
-     {
-      "text": "GCP identity and governance: Cloud IAM, Workload Identity Federation, Resource Manager hierarchy",
-      "status": "missing",
-      "why": "Not on the resume: Cloud (AWS / Azure / GCP)"
-     },
-     {
-      "text": "Integrating an enterprise IdP (e.g., Okta, Entra ID) with cloud providers via SAML and SCIM",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Building account vending or event-driven identity lifecycle automation",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Policy-as-code (OPA/Rego) or secrets management (Vault, AWS Secrets Manager)",
-      "status": "missing",
-      "why": "Not on the resume: Cloud (AWS / Azure / GCP)"
-     },
-     {
-      "text": "Kubernetes access models (EKS RBAC, IRSA, access entries; GKE/AKS workload identity)",
-      "status": "missing",
-      "why": "Not on the resume: Docker / Kubernetes"
-     },
-     {
-      "text": "Work in regulated environments (SOC 2, ISO 27001, HIPAA)",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 5,
-     "required_met": 2.0,
-     "required_missing": 3,
-     "to_check": 1,
-     "preferred_met": 0,
-     "preferred_total": 4
-    }
-   },
-   "matched": [
-    "Python",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [
-    "Identity And Access (close to Cryptography / secure apps)"
-   ],
-   "gaps": [
-    "Git / GitHub",
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "CI/CD"
-   ],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Remote"
-    },
-    {
-     "kind": "warn",
-     "label": "Asks 3+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "remote",
-   "years": 3,
-   "has_description": true,
-   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -45223,45 +45343,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "CIBC",
-   "title": "Software Engineer Intern",
-   "location": "Chicago, IL",
-   "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-UIUC-City-Scholar_2620135",
-   "source": "Simplify internship list",
-   "posted": "2026-11-30",
-   "source_id": "Simplify internship list",
-   "key": "wd:cibc:2620135",
-   "score": 53,
-   "tier": "look",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-01",
    "last_seen": "2026-12-04"
   },
   {
@@ -47748,13 +47829,13 @@
   },
   {
    "company": "Proofpoint",
-   "title": "Software Engineer Intern",
-   "location": "Pittsburgh, PA",
-   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Software-Engineer-Intern_R15069",
+   "title": "AI GTM Engineer Intern - Marketing Intelligence",
+   "location": "Sunnyvale, CA",
+   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080",
    "source": "Simplify internship list",
-   "posted": "2026-12-01",
+   "posted": "2026-12-03",
    "source_id": "Simplify internship list",
-   "key": "wd:proofpoint:r15069",
+   "key": "wd:proofpoint:r15080",
    "score": 53,
    "tier": "look",
    "parts": {
@@ -47771,7 +47852,7 @@
    "flags": [
     {
      "kind": "info",
-     "label": "Internship"
+     "label": "Internship · Summer 2027"
     },
     {
      "kind": "info",
@@ -47782,7 +47863,7 @@
    "near": "",
    "years": null,
    "has_description": false,
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -47864,57 +47945,14 @@
    "last_seen": "2026-12-04"
   },
   {
-   "company": "RTX",
-   "title": "Software Engineer Co-op",
-   "location": "Remote in USA",
-   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003",
-   "source": "Simplify internship list",
-   "posted": "2026-12-03",
-   "source_id": "Simplify internship list",
-   "key": "wd:globalhr:01893003",
-   "score": 53,
-   "tier": "look",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Remote"
-    },
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "remote",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
-  },
-  {
    "company": "Ralliant",
    "title": "Software Engineer Intern",
    "location": "Beaverton, OR",
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11153",
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320",
    "source": "Simplify internship list",
-   "posted": "2026-11-19",
+   "posted": "2026-11-30",
    "source_id": "Simplify internship list",
-   "key": "url:https://ibwujb.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/11153",
+   "key": "url:https://ibwujb.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/11320",
    "score": 53,
    "tier": "look",
    "parts": {
@@ -47942,7 +47980,7 @@
    "near": "",
    "years": null,
    "has_description": false,
-   "first_seen": "2026-11-20",
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -48918,84 +48956,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "State Street",
-   "title": "Software Engineer Intern - Jan - June 2027",
-   "location": "Quincy, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237",
-   "source": "Simplify internship list",
-   "posted": "2026-11-17",
-   "source_id": "Simplify internship list",
-   "key": "wd:statestreet:r-801237",
-   "score": 53,
-   "tier": "look",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "State Street",
-   "title": "Software Engineer Intern",
-   "location": "Quincy, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238",
-   "source": "Simplify internship list",
-   "posted": "2026-11-17",
-   "source_id": "Simplify internship list",
-   "key": "wd:statestreet:r-801238",
-   "score": 53,
-   "tier": "look",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Winter 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -51928,6 +51888,45 @@
    "last_seen": "2026-12-04"
   },
   {
+   "company": "Huntington Bancshares",
+   "title": "Technology Delivery Analyst",
+   "location": "Columbus, OH",
+   "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Technology-Delivery-Analyst--Elevate-_R0077446",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-04",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:huntington:r0077446",
+   "score": 51,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
    "company": "ID Plans",
    "title": "Field Data Specialist",
    "location": "Columbia, SC",
@@ -53683,14 +53682,14 @@
    "last_seen": "2026-12-04"
   },
   {
-   "company": "United Airlines",
-   "title": "Associate Analyst - Operations Performance & Analytics",
+   "company": "University of Chicago",
+   "title": "Data Science Associate",
    "location": "Chicago, IL",
-   "url": "https://careers.united.com/us/en/job/WHQ00027108",
+   "url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901",
    "source": "Simplify New Grad list",
-   "posted": "2026-11-25",
+   "posted": "2026-12-04",
    "source_id": "Simplify New Grad list",
-   "key": "url:https://careers.united.com/us/en/job/whq00027108",
+   "key": "wd:uchicago:jr35901",
    "score": 51,
    "tier": "look",
    "parts": {
@@ -53718,7 +53717,7 @@
    "near": "",
    "years": null,
    "has_description": false,
-   "first_seen": "2026-11-26",
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -56665,222 +56664,6 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - AI Systems Architecture and Efficient LLM Inference",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557079428",
-   "source": "Microsoft careers",
-   "posted": "2026-11-24",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557079428",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 28,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, STEM, or a relevant field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Experience building and evaluating research prototypes or production systems for LLM inference.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Proficient programming skills in Python and C++/CUDA, with hands-on experience in systems software such as inference engines, GPU kernels or runtime schedulers.",
-      "status": "met",
-      "why": "Has: Python"
-     },
-     {
-      "text": "Speculative decoding: draft-model, self-speculative or multi-token-prediction (MTP) methods.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Sparse or efficient attention: KV-cache selection, long-context attention, and KV-cache compression.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "GPU kernels and performance: CUDA or Triton kernel development, FlashAttention-style kernels, memory hierarchy and bandwidth analysis, CUDA graphs.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "LLM serving systems: vLLM, SGLang, TensorRT-LLM or similar; batching, scheduling, paged KV-cache management and memory budgeting.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Large-scale inference: tensor, expert or pipeline parallelism, Mixture-of-Experts (MoE) inference, and multi-GPU communication.",
-      "status": "soft",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 3,
-     "preferred_total": 3
-    }
-   },
-   "matched": [
-    "Python",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Cryptography",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
-   "source": "Microsoft careers",
-   "posted": "2026-12-03",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557114581",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 30,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science or related STEM field",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Efficient software and hardware implementation of cryptographic systems, with focus on Fully Homomorphic Encryption (FHE) and Post-Quantum Cryptography (PQC)",
-      "status": "met",
-      "why": "Has: Cryptography / secure apps"
-     },
-     {
-      "text": "Efficient zero-knowledge proofs.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Analysis of real-world cryptographic protocols and systems.",
-      "status": "met",
-      "why": "Has: Cryptography / secure apps"
-     },
-     {
-      "text": "Encrypted and authenticated data structures.",
-      "status": "met",
-      "why": "Has: Cryptography / secure apps"
-     },
-     {
-      "text": "Use of end-to-end encryption in communication and other systems.",
-      "status": "met",
-      "why": "Has: Cryptography / secure apps"
-     },
-     {
-      "text": "Formalization and formal verification of cryptography and cryptographic software.",
-      "status": "met",
-      "why": "Has: Cryptography / secure apps"
-     },
-     {
-      "text": "Verifiable election technologies.",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 5,
-     "preferred_total": 5
-    }
-   },
-   "matched": [
-    "Cryptography / secure apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Data structures & algorithms"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Microsoft",
    "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
    "location": "United States, California, Mountain View; United States, Washington, Redmond",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
@@ -56997,18 +56780,18 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - Next-Generation AI Agents",
+   "title": "Research Intern - Machine Learning for Biology and Healthcare",
    "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070079",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
    "source": "Microsoft careers",
-   "posted": "2026-11-09",
+   "posted": "2026-11-25",
    "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557070079",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557097217",
    "score": 50,
    "tier": "look",
    "parts": {
     "role": 40,
-    "skills": 18,
+    "skills": 15,
     "eligibility": 11,
     "requirements": 0,
     "capped": 50
@@ -57016,7 +56799,7 @@
    "quals": {
     "required": [
      {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, Software Engineering, Electrical Engineering, or a related STEM field.",
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, Biomedical Informatics, Computational Biology, and other related STEM fields.",
       "status": "missing",
       "why": "Wants a current student (graduated December 2025)"
      },
@@ -57029,41 +56812,46 @@
       "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
       "status": "check",
       "why": ""
+     },
+     {
+      "text": "Please provide a research statement in your application with one paragraph describing your research aims for the summer program (e.g. areas or topics you would ",
+      "status": "check",
+      "why": ""
      }
     ],
     "preferred": [
      {
-      "text": "At least 1 year of experience in conducting research and authoring peer-reviewed publications.",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "Experience in machine learning, NLP, or related AI areas such as LLMs and AI agents.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Hands-on experience with agent memory, skill or tool learning, RL or post-training, agent evaluation, self-improvement, planning, or multi-agent systems.",
+      "text": "Demonstrated ability to develop an original research agenda.",
       "status": "check",
       "why": ""
      },
      {
-      "text": "Demonstrated coding skills, including building agent systems and rapid prototyping with AI coding agents.",
+      "text": "Track record of publication in conferences or journals within machine learning and/or computational biology.",
       "status": "met",
       "why": "Has: Machine learning / AI (learning)"
      },
      {
-      "text": "Proficient written and verbal communication skills.",
-      "status": "met",
-      "why": "Has: Customer service / communication"
-     },
-     {
-      "text": "Ability to collaborate across research and product teams and apply research to real-world problems.",
+      "text": "Ability to work and learn in a collaborative and diverse environment.",
       "status": "met",
       "why": "Has: Team software project"
      },
      {
-      "text": "Publications in top venues such as NeurIPS, ICML, ICLR, ACL, EMNLP, NAACL, COLM, AAAI, IJCAI, KDD, or SIGIR.",
+      "text": "Design, training, or evaluation of large unimodal or multimodal transformers, autoregressive models and diffusion models.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Design and evaluation of inference strategies, model harnesses, or agentic systems.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Working with real-world biological or health data.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Expertise in our biological applications of interest, including single-cell transcriptomics, (epi)genomics, protein design, microscopy, histology, and/or spatia",
       "status": "check",
       "why": ""
      }
@@ -57073,14 +56861,13 @@
      "required_met": 0.0,
      "required_missing": 1,
      "to_check": 0,
-     "preferred_met": 4,
-     "preferred_total": 5
+     "preferred_met": 2,
+     "preferred_total": 2
     }
    },
    "matched": [
     "Machine learning / AI (learning)",
-    "Team software project",
-    "Customer service / communication"
+    "Team software project"
    ],
    "related": [],
    "gaps": [],
@@ -57098,23 +56885,23 @@
    "near": "",
    "years": null,
    "has_description": true,
-   "first_seen": "2026-11-10",
+   "first_seen": "2026-11-26",
    "last_seen": "2026-12-04"
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - Data Center and AI Networking",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
+   "title": "Research Intern - Research in Software Engineering, ML Systems, Agents",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
    "source": "Microsoft careers",
-   "posted": "2026-11-18",
+   "posted": "2026-11-05",
    "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557075457",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557054069",
    "score": 50,
    "tier": "look",
    "parts": {
     "role": 40,
-    "skills": 20,
+    "skills": 12,
     "eligibility": 11,
     "requirements": 0,
     "capped": 50
@@ -57122,7 +56909,7 @@
    "quals": {
     "required": [
      {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science or a related STEM field.",
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, STEM, or a relevant field.",
       "status": "missing",
       "why": "Wants a current student (graduated December 2025)"
      },
@@ -57139,250 +56926,56 @@
     ],
     "preferred": [
      {
-      "text": "Background in computer networking with a strong understanding of transport protocols, congestion control.",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Experience with C/C++ like languages for network simulations as well as familiarity with network simulation environments (e.g., HTSIM, NS3, OMNET++), including ",
-      "status": "partial",
-      "why": "Close: C++ ≈ Rust"
-     },
-     {
-      "text": "Skilled in Verilog/VHSIC Hardware Description Language (VHDL) and prototyping with FPGAs/ programmable ASICs.",
+      "text": "Experience defining research questions and methods for an academic, professional, or independent research project.",
       "status": "check",
       "why": ""
      },
      {
-      "text": "Experience building networked systems and programming networking hardware, e.g. NICs and/or switches in datacenters.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience with optical switches and related topics such as circuit scheduling algorithms.",
-      "status": "missing",
-      "why": "Not on the resume: Data structures & algorithms"
-     },
-     {
-      "text": "Familiarity with RDMA, storage systems, optical networking, or large-scale AI training/inference infrastructure (e.g., GPU clusters, collective communication).",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Experience with lab experimentation, automation and fault testing, and performance measurement.",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 1,
-     "preferred_met": 1,
-     "preferred_total": 3
-    }
-   },
-   "matched": [
-    "Machine learning / AI (learning)",
-    "Team software project",
-    "Customer service / communication"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Data structures & algorithms"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
-   "location": "Egypt, Cairo, Cairo",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
-   "source": "Microsoft careers",
-   "posted": "2026-11-13",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557073164",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 34,
-    "skills": 9,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Strong interest in technology, technical support, cloud computing, or information technology.",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Currently pursuing or recently completed a Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Strong problem-solving, communication, and collaboration skills.",
+      "text": "Experience collaborating with researchers and/or product development teams on a research or applied project.",
       "status": "met",
       "why": "Has: Team software project"
      },
      {
-      "text": "Willingness to learn new technologies and work in a team-oriented environment.",
+      "text": "Experience collaborating across organizational groups and/or cultural contexts on a research, academic, or applied project.",
+      "status": "met",
+      "why": "Has: Team software project"
+     },
+     {
+      "text": "Experience comparing alternative methods, prototypes, or analytical approaches to address a research or applied problem.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Prior research experience evidenced by publications or research projects.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience designing or conducting experiments and analyzing qualitative or quantitative results.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience communicating research findings through a presentation, poster, report, or publication.",
       "status": "soft",
       "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Relevant coursework, academic projects, certifications, or previous internship experience in a technology-related field are considered a plus.",
-      "status": "met",
-      "why": "Your Lokr project (Rust + React encrypted file sharing)"
-     }
-    ],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 1.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 1,
-     "preferred_total": 1
-    }
-   },
-   "matched": [
-    "Team software project"
-   ],
-   "related": [
-    "Authentication (close to Cryptography / secure apps)"
-   ],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Firmware Security",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
-   "source": "Microsoft careers",
-   "posted": "2026-11-17",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557075140",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 38,
-    "skills": 30,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently pursuing a master’s degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Currently pursuing a master’s or Doctorate Degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "At least one semester/quarter remaining after the completion of the internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience with programming in at least one of the following: Python, C/C++, Rust, or similar, and comfort reading systems-level code (firmware/OS/hardware-adja",
-      "status": "met",
-      "why": "Has: Python, Rust"
-     },
-     {
-      "text": "Familiarity with static analysis concepts and outputs (findings, taint/dataflow, call graphs, rule-based detections) and an interest in improving developer expe",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Exposure to firmware or embedded systems development, secure boot/update pipelines, or security review methods used for privileged code.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Interest in applying LLMs to security engineering problems, including vulnerability discovery and remediation workflows.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
      }
     ],
     "summary": {
      "required_checked": 1,
      "required_met": 0.0,
      "required_missing": 1,
-     "to_check": 1,
+     "to_check": 0,
      "preferred_met": 2,
-     "preferred_total": 3
+     "preferred_total": 2
     }
    },
    "matched": [
-    "Python",
-    "Rust",
     "Machine learning / AI (learning)",
     "Team software project"
    ],
    "related": [],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "C / C++"
-   ],
+   "gaps": [],
    "flags": [
     {
      "kind": "info",
@@ -57397,7 +56990,7 @@
    "near": "",
    "years": null,
    "has_description": true,
-   "first_seen": "2026-11-21",
+   "first_seen": "2026-11-16",
    "last_seen": "2026-12-04"
   },
   {
@@ -57515,128 +57108,18 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - Machine Learning for Biology and Healthcare",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
-   "source": "Microsoft careers",
-   "posted": "2026-11-25",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557097217",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 15,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, Biomedical Informatics, Computational Biology, and other related STEM fields.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Please provide a research statement in your application with one paragraph describing your research aims for the summer program (e.g. areas or topics you would ",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Demonstrated ability to develop an original research agenda.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Track record of publication in conferences or journals within machine learning and/or computational biology.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Ability to work and learn in a collaborative and diverse environment.",
-      "status": "met",
-      "why": "Has: Team software project"
-     },
-     {
-      "text": "Design, training, or evaluation of large unimodal or multimodal transformers, autoregressive models and diffusion models.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Design and evaluation of inference strategies, model harnesses, or agentic systems.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Working with real-world biological or health data.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Expertise in our biological applications of interest, including single-cell transcriptomics, (epi)genomics, protein design, microscopy, histology, and/or spatia",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 2,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI Safety, Alignment, and Post-Training",
+   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
    "location": "United States, Washington, Redmond; United States, California, Mountain View",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076159",
    "source": "Microsoft careers",
    "posted": "2026-11-19",
    "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557076142",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557076159",
    "score": 50,
    "tier": "look",
    "parts": {
     "role": 40,
-    "skills": 15,
+    "skills": 28,
     "eligibility": 11,
     "requirements": 0,
     "capped": 50
@@ -57644,7 +57127,7 @@
    "quals": {
     "required": [
      {
-      "text": "Currently enrolled in a Doctorate Degree program in a relevant field , such as Computer Science, Machine Learning, Artificial Intelligence, or a related technic",
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, Electrical Engineering, or a related STEM field",
       "status": "missing",
       "why": "Wants a current student (graduated December 2025)"
      },
@@ -57661,61 +57144,67 @@
     ],
     "preferred": [
      {
-      "text": "Demonstrated research background in machine learning and foundation models.",
+      "text": "Experience with programming in Python and/or C/C++ .",
+      "status": "met",
+      "why": "Has: Python"
+     },
+     {
+      "text": "Deep and strong understanding of transformer-based model architectures , including attention mechanisms, KV cache behavior, and common training and inference bo",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Experience with modern ML frameworks and runtimes such as PyTorch, Hugging Face Transformers, SGLang, or vLLM .",
       "status": "met",
       "why": "Has: Machine learning / AI (learning)"
      },
      {
-      "text": "Experience conducting empirical research with large language models.",
+      "text": "Expertise in GPU/NPU kernel development using CUDA, Triton, ROCm , or comparable frameworks and fast model bring up on a new stack .",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Working knowledge of low-precision numerics (FP8, INT8/4, MX formats, NVFP4, etc.) , quantization methods , or hardware–software co-design considerations for la",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Practical experience with large-scale model evaluation , including benchmarking state-of-the-art LLMs and fine-tuning (SFT or RL) large models.",
       "status": "met",
       "why": "Has: Machine learning / AI (learning)"
      },
      {
-      "text": "Familiarity with AI alignment, frontier evaluations, red teaming, or post-training .",
+      "text": "Demonstrated analytical and problem-solving skills, with an interest in ML systems and computational performance.",
       "status": "met",
       "why": "Has: Machine learning / AI (learning)"
      },
      {
-      "text": "Demonstrated programming, experimentation, and quantitative analysis skills.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Research experience studying alignment and safety of frontier AI systems .",
+      "text": "Proficient communication and collaboration skills, with the ability to work effectively across research and engineering teams.",
       "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "Experience developing novel evaluations or automated red-teaming methods for advanced models and agents.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience with post-training methods , including reinforcement learning, supervised fine-tuning, or preference-based methods.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Interest in empirically studying emerging behaviors such as deception, sandbagging, reward hacking, and agentic misalignment .",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
+      "why": "Has: Team software project"
      }
     ],
     "summary": {
      "required_checked": 1,
      "required_met": 0.0,
      "required_missing": 1,
-     "to_check": 0,
+     "to_check": 2,
      "preferred_met": 5,
      "preferred_total": 5
     }
    },
    "matched": [
+    "Python",
     "Machine learning / AI (learning)",
     "Team software project"
    ],
-   "related": [],
-   "gaps": [],
+   "related": [
+    "C++ (close to Rust)"
+   ],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "PyTorch / TensorFlow"
+   ],
    "flags": [
     {
      "kind": "info",
@@ -57731,111 +57220,6 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Research in Software Engineering, ML Systems, Agents",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-   "source": "Microsoft careers",
-   "posted": "2026-11-05",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557054069",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 12,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, STEM, or a relevant field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Experience defining research questions and methods for an academic, professional, or independent research project.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience collaborating with researchers and/or product development teams on a research or applied project.",
-      "status": "met",
-      "why": "Has: Team software project"
-     },
-     {
-      "text": "Experience collaborating across organizational groups and/or cultural contexts on a research, academic, or applied project.",
-      "status": "met",
-      "why": "Has: Team software project"
-     },
-     {
-      "text": "Experience comparing alternative methods, prototypes, or analytical approaches to address a research or applied problem.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Prior research experience evidenced by publications or research projects.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience designing or conducting experiments and analyzing qualitative or quantitative results.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience communicating research findings through a presentation, poster, report, or publication.",
-      "status": "soft",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 2,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-16",
    "last_seen": "2026-12-04"
   },
   {
@@ -58056,18 +57440,18 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
-   "location": "United States, Washington, Redmond; United States, California, Mountain View",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076159",
+   "title": "Research Intern - Data Center and AI Networking",
+   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075457",
    "source": "Microsoft careers",
-   "posted": "2026-11-19",
+   "posted": "2026-11-18",
    "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557076159",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557075457",
    "score": 50,
    "tier": "look",
    "parts": {
     "role": 40,
-    "skills": 28,
+    "skills": 20,
     "eligibility": 11,
     "requirements": 0,
     "capped": 50
@@ -58075,7 +57459,7 @@
    "quals": {
     "required": [
      {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, Electrical Engineering, or a related STEM field",
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science or a related STEM field.",
       "status": "missing",
       "why": "Wants a current student (graduated December 2025)"
      },
@@ -58092,53 +57476,159 @@
     ],
     "preferred": [
      {
-      "text": "Experience with programming in Python and/or C/C++ .",
-      "status": "met",
-      "why": "Has: Python"
-     },
-     {
-      "text": "Deep and strong understanding of transformer-based model architectures , including attention mechanisms, KV cache behavior, and common training and inference bo",
+      "text": "Background in computer networking with a strong understanding of transport protocols, congestion control.",
       "status": "check",
       "why": "Coursework or background (check his classes)"
      },
      {
-      "text": "Experience with modern ML frameworks and runtimes such as PyTorch, Hugging Face Transformers, SGLang, or vLLM .",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
+      "text": "Experience with C/C++ like languages for network simulations as well as familiarity with network simulation environments (e.g., HTSIM, NS3, OMNET++), including ",
+      "status": "partial",
+      "why": "Close: C++ ≈ Rust"
      },
      {
-      "text": "Expertise in GPU/NPU kernel development using CUDA, Triton, ROCm , or comparable frameworks and fast model bring up on a new stack .",
+      "text": "Skilled in Verilog/VHSIC Hardware Description Language (VHDL) and prototyping with FPGAs/ programmable ASICs.",
       "status": "check",
       "why": ""
      },
      {
-      "text": "Working knowledge of low-precision numerics (FP8, INT8/4, MX formats, NVFP4, etc.) , quantization methods , or hardware–software co-design considerations for la",
+      "text": "Experience building networked systems and programming networking hardware, e.g. NICs and/or switches in datacenters.",
       "status": "check",
-      "why": "Coursework or background (check his classes)"
+      "why": ""
      },
      {
-      "text": "Practical experience with large-scale model evaluation , including benchmarking state-of-the-art LLMs and fine-tuning (SFT or RL) large models.",
+      "text": "Experience with optical switches and related topics such as circuit scheduling algorithms.",
+      "status": "missing",
+      "why": "Not on the resume: Data structures & algorithms"
+     },
+     {
+      "text": "Familiarity with RDMA, storage systems, optical networking, or large-scale AI training/inference infrastructure (e.g., GPU clusters, collective communication).",
       "status": "met",
       "why": "Has: Machine learning / AI (learning)"
      },
      {
-      "text": "Demonstrated analytical and problem-solving skills, with an interest in ML systems and computational performance.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Proficient communication and collaboration skills, with the ability to work effectively across research and engineering teams.",
-      "status": "met",
-      "why": "Has: Team software project"
+      "text": "Experience with lab experimentation, automation and fault testing, and performance measurement.",
+      "status": "check",
+      "why": ""
      }
     ],
     "summary": {
      "required_checked": 1,
      "required_met": 0.0,
      "required_missing": 1,
-     "to_check": 2,
-     "preferred_met": 5,
-     "preferred_total": 5
+     "to_check": 1,
+     "preferred_met": 1,
+     "preferred_total": 3
+    }
+   },
+   "matched": [
+    "Machine learning / AI (learning)",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [
+    "C++ (close to Rust)"
+   ],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Data structures & algorithms"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI Systems Architecture and Efficient LLM Inference",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557079428",
+   "source": "Microsoft careers",
+   "posted": "2026-11-24",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557079428",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 28,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, STEM, or a relevant field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Experience building and evaluating research prototypes or production systems for LLM inference.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Proficient programming skills in Python and C++/CUDA, with hands-on experience in systems software such as inference engines, GPU kernels or runtime schedulers.",
+      "status": "met",
+      "why": "Has: Python"
+     },
+     {
+      "text": "Speculative decoding: draft-model, self-speculative or multi-token-prediction (MTP) methods.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Sparse or efficient attention: KV-cache selection, long-context attention, and KV-cache compression.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "GPU kernels and performance: CUDA or Triton kernel development, FlashAttention-style kernels, memory hierarchy and bandwidth analysis, CUDA graphs.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "LLM serving systems: vLLM, SGLang, TensorRT-LLM or similar; batching, scheduling, paged KV-cache management and memory budgeting.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Large-scale inference: tensor, expert or pipeline parallelism, Mixture-of-Experts (MoE) inference, and multi-GPU communication.",
+      "status": "soft",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 0.0,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 3,
+     "preferred_total": 3
     }
    },
    "matched": [
@@ -58149,10 +57639,117 @@
    "related": [
     "C++ (close to Rust)"
    ],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "PyTorch / TensorFlow"
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
    ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI Safety, Alignment, and Post-Training",
+   "location": "United States, Washington, Redmond; United States, California, Mountain View",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
+   "source": "Microsoft careers",
+   "posted": "2026-11-19",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557076142",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 15,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently enrolled in a Doctorate Degree program in a relevant field , such as Computer Science, Machine Learning, Artificial Intelligence, or a related technic",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Demonstrated research background in machine learning and foundation models.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Experience conducting empirical research with large language models.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Familiarity with AI alignment, frontier evaluations, red teaming, or post-training .",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Demonstrated programming, experimentation, and quantitative analysis skills.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Research experience studying alignment and safety of frontier AI systems .",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "Experience developing novel evaluations or automated red-teaming methods for advanced models and agents.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with post-training methods , including reinforcement learning, supervised fine-tuning, or preference-based methods.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Interest in empirically studying emerging behaviors such as deception, sandbagging, reward hacking, and agentic misalignment .",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     }
+    ],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 0.0,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 5,
+     "preferred_total": 5
+    }
+   },
+   "matched": [
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [],
    "flags": [
     {
      "kind": "info",
@@ -58172,18 +57769,18 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - MSR Software-Hardware Co-design",
+   "title": "Research Intern - Next-Generation AI Agents",
    "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070079",
    "source": "Microsoft careers",
-   "posted": "2026-11-13",
+   "posted": "2026-11-09",
    "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557073455",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557070079",
    "score": 50,
    "tier": "look",
    "parts": {
     "role": 40,
-    "skills": 15,
+    "skills": 18,
     "eligibility": 11,
     "requirements": 0,
     "capped": 50
@@ -58191,7 +57788,7 @@
    "quals": {
     "required": [
      {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, Computer Engineering, Electrical Engineering or a relevant field.",
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, Software Engineering, Electrical Engineering, or a related STEM field.",
       "status": "missing",
       "why": "Wants a current student (graduated December 2025)"
      },
@@ -58208,37 +57805,143 @@
     ],
     "preferred": [
      {
-      "text": "Experience building and evaluating research prototypes or engineering systems.",
-      "status": "check",
-      "why": ""
+      "text": "At least 1 year of experience in conducting research and authoring peer-reviewed publications.",
+      "status": "partial",
+      "why": "Experience: asks for 1 year; project work may count"
      },
      {
-      "text": "Proficient programming skills and hands-on experience with systems software.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "GPU architecture, memory systems, or hardware performance analysis.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "AI agents, tool-use frameworks, or automated experimentation.",
+      "text": "Experience in machine learning, NLP, or related AI areas such as LLMs and AI agents.",
       "status": "met",
       "why": "Has: Machine learning / AI (learning)"
      },
      {
-      "text": "High-performance interconnects, Direct Memory Access (DMA), or CPU-GPU and GPU-GPU communication.",
-      "status": "soft",
+      "text": "Hands-on experience with agent memory, skill or tool learning, RL or post-training, agent evaluation, self-improvement, planning, or multi-agent systems.",
+      "status": "check",
       "why": ""
      },
      {
-      "text": "LLM inference, distributed systems, or AI workload optimization.",
+      "text": "Demonstrated coding skills, including building agent systems and rapid prototyping with AI coding agents.",
       "status": "met",
       "why": "Has: Machine learning / AI (learning)"
      },
      {
-      "text": "Experience with experimental methodology, performance profiling, and analyzing complex hardware-software interactions.",
+      "text": "Proficient written and verbal communication skills.",
+      "status": "met",
+      "why": "Has: Customer service / communication"
+     },
+     {
+      "text": "Ability to collaborate across research and product teams and apply research to real-world problems.",
+      "status": "met",
+      "why": "Has: Team software project"
+     },
+     {
+      "text": "Publications in top venues such as NeurIPS, ICML, ICLR, ACL, EMNLP, NAACL, COLM, AAAI, IJCAI, KDD, or SIGIR.",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 0.0,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 4,
+     "preferred_total": 5
+    }
+   },
+   "matched": [
+    "Machine learning / AI (learning)",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI-Assisted Hardware Design and Security",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
+   "source": "Microsoft careers",
+   "posted": "2026-12-02",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557113289",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 33,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently enrolled in a Master Degree program in Computer Science, STEM, or a relevant field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Currently enrolled in a Doctorate degree program in Computer Science, STEM, or a relevant field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Experience designing digital hardware in a hardware description language such as SystemVerilog or Verilog.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience applying large language models, AI agents or machine learning to software or hardware engineering tasks.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Classroom or research experience in hardware security, such as security verification, vulnerability analysis, fault injection or side-channel analysis.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with hardware verification methods such as UVM, SystemVerilog assertions or formal verification.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience using Python to build tooling, automation or AI pipelines.",
+      "status": "met",
+      "why": "Has: Python, Machine learning / AI (learning)"
+     },
+     {
+      "text": "Prior research experience shown by publications or research projects.",
       "status": "check",
       "why": ""
      }
@@ -58249,7 +57952,109 @@
      "required_missing": 1,
      "to_check": 0,
      "preferred_met": 2,
-     "preferred_total": 2
+     "preferred_total": 3
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI Coding Agents",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
+   "source": "Microsoft careers",
+   "posted": "2026-11-13",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557073416",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 15,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science or a relevant field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Experience building research or engineering systems in AI or distributed systems",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "AI coding agents or tool-use frameworks",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "KV caching",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Large Language Model (LLM) inference, distributed systems, or AI workload optimization",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "experience with experimental methodology, performance profiling, and analyzing complex software interactions",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Familiarity with relevant state-of-the-art research, demonstrated through research projects, publications, or prior industry experience",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     }
+    ],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 0.0,
+     "required_missing": 1,
+     "to_check": 1,
+     "preferred_met": 3,
+     "preferred_total": 3
     }
    },
    "matched": [
@@ -58258,6 +58063,7 @@
    ],
    "related": [],
    "gaps": [
+    "Git / GitHub",
     "Cloud (AWS / Azure / GCP)"
    ],
    "flags": [
@@ -58425,13 +58231,13 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - AI Coding Agents",
+   "title": "Research Intern - MSR Software-Hardware Co-design",
    "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
    "source": "Microsoft careers",
    "posted": "2026-11-13",
    "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557073416",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557073455",
    "score": 50,
    "tier": "look",
    "parts": {
@@ -58444,7 +58250,7 @@
    "quals": {
     "required": [
      {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science or a relevant field.",
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, Computer Engineering, Electrical Engineering or a relevant field.",
       "status": "missing",
       "why": "Wants a current student (graduated December 2025)"
      },
@@ -58461,43 +58267,48 @@
     ],
     "preferred": [
      {
-      "text": "Experience building research or engineering systems in AI or distributed systems",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "AI coding agents or tool-use frameworks",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "KV caching",
+      "text": "Experience building and evaluating research prototypes or engineering systems.",
       "status": "check",
       "why": ""
      },
      {
-      "text": "Large Language Model (LLM) inference, distributed systems, or AI workload optimization",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "experience with experimental methodology, performance profiling, and analyzing complex software interactions",
+      "text": "Proficient programming skills and hands-on experience with systems software.",
       "status": "check",
       "why": ""
      },
      {
-      "text": "Familiarity with relevant state-of-the-art research, demonstrated through research projects, publications, or prior industry experience",
+      "text": "GPU architecture, memory systems, or hardware performance analysis.",
       "status": "check",
-      "why": "Coursework or background (check his classes)"
+      "why": ""
+     },
+     {
+      "text": "AI agents, tool-use frameworks, or automated experimentation.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "High-performance interconnects, Direct Memory Access (DMA), or CPU-GPU and GPU-GPU communication.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "LLM inference, distributed systems, or AI workload optimization.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Experience with experimental methodology, performance profiling, and analyzing complex hardware-software interactions.",
+      "status": "check",
+      "why": ""
      }
     ],
     "summary": {
      "required_checked": 1,
      "required_met": 0.0,
      "required_missing": 1,
-     "to_check": 1,
-     "preferred_met": 3,
-     "preferred_total": 3
+     "to_check": 0,
+     "preferred_met": 2,
+     "preferred_total": 2
     }
    },
    "matched": [
@@ -58506,7 +58317,6 @@
    ],
    "related": [],
    "gaps": [
-    "Git / GitHub",
     "Cloud (AWS / Azure / GCP)"
    ],
    "flags": [
@@ -58528,18 +58338,18 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - AI-Assisted Hardware Design and Security",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
+   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
+   "location": "Egypt, Cairo, Cairo",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
    "source": "Microsoft careers",
-   "posted": "2026-12-02",
+   "posted": "2026-11-13",
    "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557113289",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557073164",
    "score": 50,
    "tier": "look",
    "parts": {
-    "role": 40,
-    "skills": 33,
+    "role": 34,
+    "skills": 9,
     "eligibility": 11,
     "requirements": 0,
     "capped": 50
@@ -58547,7 +58357,90 @@
    "quals": {
     "required": [
      {
-      "text": "Currently enrolled in a Master Degree program in Computer Science, STEM, or a relevant field.",
+      "text": "Strong interest in technology, technical support, cloud computing, or information technology.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Currently pursuing or recently completed a Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Strong problem-solving, communication, and collaboration skills.",
+      "status": "met",
+      "why": "Has: Team software project"
+     },
+     {
+      "text": "Willingness to learn new technologies and work in a team-oriented environment.",
+      "status": "soft",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Relevant coursework, academic projects, certifications, or previous internship experience in a technology-related field are considered a plus.",
+      "status": "met",
+      "why": "Your Lokr project (Rust + React encrypted file sharing)"
+     }
+    ],
+    "summary": {
+     "required_checked": 2,
+     "required_met": 1.0,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 1,
+     "preferred_total": 1
+    }
+   },
+   "matched": [
+    "Team software project"
+   ],
+   "related": [
+    "Authentication (close to Cryptography / secure apps)"
+   ],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Cryptography",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
+   "source": "Microsoft careers",
+   "posted": "2026-12-03",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557114581",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 30,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science or related STEM field",
       "status": "missing",
       "why": "Wants a current student (graduated December 2025)"
      },
@@ -58564,37 +58457,37 @@
     ],
     "preferred": [
      {
-      "text": "Currently enrolled in a Doctorate degree program in Computer Science, STEM, or a relevant field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Experience designing digital hardware in a hardware description language such as SystemVerilog or Verilog.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience applying large language models, AI agents or machine learning to software or hardware engineering tasks.",
+      "text": "Efficient software and hardware implementation of cryptographic systems, with focus on Fully Homomorphic Encryption (FHE) and Post-Quantum Cryptography (PQC)",
       "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
+      "why": "Has: Cryptography / secure apps"
      },
      {
-      "text": "Classroom or research experience in hardware security, such as security verification, vulnerability analysis, fault injection or side-channel analysis.",
+      "text": "Efficient zero-knowledge proofs.",
       "status": "check",
       "why": ""
      },
      {
-      "text": "Experience with hardware verification methods such as UVM, SystemVerilog assertions or formal verification.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience using Python to build tooling, automation or AI pipelines.",
+      "text": "Analysis of real-world cryptographic protocols and systems.",
       "status": "met",
-      "why": "Has: Python, Machine learning / AI (learning)"
+      "why": "Has: Cryptography / secure apps"
      },
      {
-      "text": "Prior research experience shown by publications or research projects.",
+      "text": "Encrypted and authenticated data structures.",
+      "status": "met",
+      "why": "Has: Cryptography / secure apps"
+     },
+     {
+      "text": "Use of end-to-end encryption in communication and other systems.",
+      "status": "met",
+      "why": "Has: Cryptography / secure apps"
+     },
+     {
+      "text": "Formalization and formal verification of cryptography and cryptographic software.",
+      "status": "met",
+      "why": "Has: Cryptography / secure apps"
+     },
+     {
+      "text": "Verifiable election technologies.",
       "status": "check",
       "why": ""
      }
@@ -58604,18 +58497,19 @@
      "required_met": 0.0,
      "required_missing": 1,
      "to_check": 0,
-     "preferred_met": 2,
-     "preferred_total": 3
+     "preferred_met": 5,
+     "preferred_total": 5
     }
    },
    "matched": [
-    "Python",
-    "React / frontend UI",
+    "Cryptography / secure apps",
     "Machine learning / AI (learning)",
     "Team software project"
    ],
    "related": [],
-   "gaps": [],
+   "gaps": [
+    "Data structures & algorithms"
+   ],
    "flags": [
     {
      "kind": "info",
@@ -58631,6 +58525,111 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Firmware Security",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+   "source": "Microsoft careers",
+   "posted": "2026-11-17",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557075140",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 38,
+    "skills": 30,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently pursuing a master’s degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Currently pursuing a master’s or Doctorate Degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "At least one semester/quarter remaining after the completion of the internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with programming in at least one of the following: Python, C/C++, Rust, or similar, and comfort reading systems-level code (firmware/OS/hardware-adja",
+      "status": "met",
+      "why": "Has: Python, Rust"
+     },
+     {
+      "text": "Familiarity with static analysis concepts and outputs (findings, taint/dataflow, call graphs, rule-based detections) and an interest in improving developer expe",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Exposure to firmware or embedded systems development, secure boot/update pipelines, or security review methods used for privileged code.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Interest in applying LLMs to security engineering problems, including vulnerability discovery and remediation workflows.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     }
+    ],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 0.0,
+     "required_missing": 1,
+     "to_check": 1,
+     "preferred_met": 2,
+     "preferred_total": 3
+    }
+   },
+   "matched": [
+    "Python",
+    "Rust",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "C / C++"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-11-21",
    "last_seen": "2026-12-04"
   },
   {
@@ -60231,6 +60230,145 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-10",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "RTX",
+   "title": "Software Engineer Co-op",
+   "location": "Remote in USA",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003",
+   "source": "Simplify internship list",
+   "posted": "2026-12-03",
+   "source_id": "Simplify internship list",
+   "key": "wd:globalhr:01893003",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 0,
+    "requirements": -15,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "The ability to obtain and maintain a U.S. government issued security clearance is required.​ U.S. citizenship is required, as only U.S. citizens are eligible fo",
+      "status": "check",
+      "why": "U.S. citizenship / U.S. person (set us_citizen in profile.toml)"
+     },
+     {
+      "text": "Must be a Senior or Post-Graduate with graduation / completion of studies in December 2027 in Computer Science or related Science, Technology, Engineering or Ma",
+      "status": "missing",
+      "why": "Grad date rule (2027) doesn't fit December 2025"
+     },
+     {
+      "text": "Must have a minimum of 90 hours of credit by the start of the internship / co-op session.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Experience developing object-oriented software using Java in a Linux environment (Experience may be obtained through on-the-job experience, research, coursework",
+      "status": "met",
+      "why": "Has: Java"
+     },
+     {
+      "text": "Ability to troubleshoot software errors and provide fixes in a modern Integrated Development Environment (IDE) such as Eclipse or VSCode",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with Agile development",
+      "status": "missing",
+      "why": "Not on the resume: Agile / Scrum"
+     },
+     {
+      "text": "Experience developing software using Python, C++ or Javascript",
+      "status": "met",
+      "why": "Has: Python, TypeScript / JavaScript"
+     },
+     {
+      "text": "Experience working with applications in the AWS Cloud",
+      "status": "missing",
+      "why": "Not on the resume: Cloud (AWS / Azure / GCP)"
+     },
+     {
+      "text": "Experience with microservices, Docker, Kubernetes, and containerized applications",
+      "status": "missing",
+      "why": "Not on the resume: Docker / Kubernetes"
+     },
+     {
+      "text": "Excellent verbal and written communication skills",
+      "status": "met",
+      "why": "Has: Customer service / communication"
+     }
+    ],
+    "preferred": [],
+    "summary": {
+     "required_checked": 7,
+     "required_met": 3.0,
+     "required_missing": 4,
+     "to_check": 1,
+     "preferred_met": 0,
+     "preferred_total": 0
+    }
+   },
+   "matched": [
+    "Python",
+    "TypeScript / JavaScript",
+    "Java",
+    "Machine learning / AI (learning)",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [
+    "C++ (close to Rust)"
+   ],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "Linux / shell",
+    "CI/CD",
+    "Data structures & algorithms",
+    "Agile / Scrum"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "good",
+     "label": "No experience required"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    },
+    {
+     "kind": "warn",
+     "label": "Grad window 2027"
+    },
+    {
+     "kind": "info",
+     "label": "U.S. person / ITAR",
+     "id": "citizen"
+    },
+    {
+     "kind": "info",
+     "label": "Clearance",
+     "id": "clearance"
+    }
+   ],
+   "kind": "intern",
+   "near": "remote",
+   "years": 0,
+   "has_description": true,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -64232,6 +64370,45 @@
    "last_seen": "2026-12-04"
   },
   {
+   "company": "Bloomberg Industry Group",
+   "title": "Engineering Intern - News Automation",
+   "location": "Arlington County, Arlington, VA",
+   "url": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017",
+   "source": "Simplify internship list",
+   "posted": "2026-12-04",
+   "source_id": "Simplify internship list",
+   "key": "wd:bloomberg:146017",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
    "company": "Breeze Airways",
    "title": "Data Science Intern",
    "location": "Cottonwood Heights, UT",
@@ -64943,6 +65120,45 @@
    "has_description": true,
    "first_seen": "2026-11-18",
    "last_seen": "2026-12-01"
+  },
+  {
+   "company": "CoStar Group",
+   "title": "Data Science Intern",
+   "location": "Richmond, VA",
+   "url": "https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1",
+   "source": "Simplify internship list",
+   "posted": "2026-12-04",
+   "source_id": "Simplify internship list",
+   "key": "wd:costar:r40140-1",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
   },
   {
    "company": "ConnectPrep",
@@ -66973,45 +67189,6 @@
    "last_seen": "2026-12-04"
   },
   {
-   "company": "PrizePicks",
-   "title": "Data Science Intern",
-   "location": "Atlanta, GA",
-   "url": "https://prizepicks.com/position?gh_jid=8209421003",
-   "source": "Simplify internship list",
-   "posted": "2026-12-02",
-   "source_id": "Simplify internship list",
-   "key": "gr:8209421003",
-   "score": 45,
-   "tier": "look",
-   "parts": {
-    "role": 14,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Spring 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04"
-  },
-  {
    "company": "Publicis Groupe",
    "title": "Identity Analytics Intern",
    "location": "Chicago, IL",
@@ -68923,45 +69100,6 @@
    "last_seen": "2026-12-04"
   },
   {
-   "company": "AECOM",
-   "title": "Entry-Level GIS Specialist",
-   "location": "Honolulu, HI",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000160900745",
-   "source": "Simplify New Grad list",
-   "posted": "2026-11-10",
-   "source_id": "Simplify New Grad list",
-   "key": "sm:744000160900745",
-   "score": 43,
-   "tier": "look",
-   "parts": {
-    "role": 6,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-12-04"
-  },
-  {
    "company": "Advantage Solutions",
    "title": "Category Insights Analyst",
    "location": "Dallas, TX; Chicago, IL; Boise, ID; St. Louis, MO",
@@ -69193,6 +69331,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-19",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Axcelis Technologies",
+   "title": "Business Analyst",
+   "location": "Beverly, MA",
+   "url": "https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Business-Analyst_12204",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-04",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:axcelis:12204",
+   "score": 43,
+   "tier": "look",
+   "parts": {
+    "role": 6,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -69442,45 +69619,6 @@
    "last_seen": "2026-12-04"
   },
   {
-   "company": "Capgemini",
-   "title": "Associate Application Consultant",
-   "location": "NYC",
-   "url": "https://careers.capgemini.com/job/Bridgewater,-NJ-Campus-C&CA-Associate-Application-Consultant-NJ/1462768933/?ats=successfactors",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-02",
-   "source_id": "Simplify New Grad list",
-   "key": "url:https://careers.capgemini.com/job/bridgewater,-nj-campus-c&ca-associate-application-consultant-nj/1462768933",
-   "score": 43,
-   "tier": "look",
-   "parts": {
-    "role": 6,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04"
-  },
-  {
    "company": "Consolidated Edison",
    "title": "Associate – Research & Development",
    "location": "NYC",
@@ -69720,6 +69858,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-23",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "company": "Eyebot",
+   "title": "Junior Vision Engineer",
+   "location": "Boston, MA",
+   "url": "https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc/application?embed=true",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-04",
+   "source_id": "Simplify New Grad list",
+   "key": "as:77547a64-219f-4ed1-8aad-461021514cdc",
+   "score": 43,
+   "tier": "look",
+   "parts": {
+    "role": 6,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -71549,45 +71726,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "company": "Waste Management",
-   "title": "Analyst 1 – Business Intelligence",
-   "location": "Windsor, CT",
-   "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355959",
-   "source": "Simplify New Grad list",
-   "posted": "2026-11-17",
-   "source_id": "Simplify New Grad list",
-   "key": "url:https://emcm.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/wmcareers/job/2355959",
-   "score": 43,
-   "tier": "look",
-   "parts": {
-    "role": 6,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
