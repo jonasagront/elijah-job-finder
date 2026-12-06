@@ -9,7 +9,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1256 matches** as of Dec 5, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1212 matches** as of Dec 6, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -29,6 +29,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 96 | Roblox | Software Engineer, ROS Open Platform & AI Enablement | Full-time | 3.5 of 4 | San Mateo, CA, United States | 2026-11-10 | [Apply](https://careers.roblox.com/jobs/8356764?gh_jid=8356764) |
 | 95 | Intel | Intel Foundry Device Infrastructure Development Engineer | Full-time | 2 of 2 | US, Oregon, Hillsboro | 2026-11-25 | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Intel-Foundry-Device-Infrastructure-Development-Engineer_JR0289598) |
 | 95 | Microsoft | Software Engineer - CTJ - Poly | Full-time | 1 of 2 | United States, Washington, Redmond; Unit | 2026-11-23 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557025694) |
+| 95 | Microsoft | Software Engineer- CTJ - POLY | Full-time | 1 of 2 | United States, Maryland, Annapolis Junct | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
 | 94 | Anthropic | Software Engineer, Datacenter Server Lifecycle | Full-time | 2 of 2 | Remote-Friendly, United States | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5484171008) |
 | 94 | Citi | Product Developer, SVP, New York (Hybrid) | Full-time | 3 of 3 | New York New York United States | 2026-11-20 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Product-Developer--SVP--New-York--Hybrid-_261011511) |
@@ -37,7 +38,6 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 94 | Jabil | EIT - SQE AI Engineer | Full-time | – | Guangzhou Juncheng | 2026-11-24 | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Guangzhou-Juncheng/XMLNAME--E-EIT---SQE_J2471600) |
 | 94 | Leidos | Automation and Orchestration Engineer | Full-time | 1 of 2 | 6314 Remote/Teleworker US | 2026-11-25 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Automation-and-Orchestration-Engineer_R-00197713-1) |
 | 94 | Leidos | Automation and Orchestration Engineer | Full-time | 1 of 2 | Norfolk, VA | 2026-11-25 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Norfolk-VA/Automation-and-Orchestration-Engineer_R-00197698) |
-| 94 | OpenAI | Frontend Software Engineer, Dots | Full-time | – | New York City | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981) |
 <!-- JOBS:END -->
 
 ---
