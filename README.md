@@ -9,7 +9,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1212 matches** as of Dec 6, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1068 matches** as of Dec 7, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -20,24 +20,24 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 100 | NVIDIA | Applied AI Engineer New Grad - Hardware Infrastructure | Full-time | – | United States | 2026-12-03 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766) |
 | 100 | Salesforce | Software Engineering AMTS (College Grad) | Full-time | – | California - San Francisco; California - | 2026-11-11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1) |
 | 100 | Salesforce | Software Engineer New Grad | Full-time | – | Palo Alto, CA; Seattle, WA; Indianapolis | 2026-11-11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047) |
-| 100 | Visa | Associate Data Engineer, AI Studio | Full-time | 9 of 9 | US - Austin, TX | 2026-11-25 | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Associate-Data-Engineer--AI-Studio_REF090692W) |
-| 98 | Cisco | Junior Software Engineer - Webex - Slovakia | Full-time | 1 of 1 | Bratislava, Slovakia | 2026-11-05 | [Apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bratislava-Slovakia/Junior-Software-Engineer---Webex---Slovakia_2030989-1) |
+| 99 | CACI | Systems/Software Engineer - Interface Development | Full-time | 4 of 4 | Remote in USA | 2026-12-04 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Systems-Software-Engineer---Interface-Development_335775) |
 | 98 | Visa | Software Engineer - Oracle ERP - Junior level | Full-time | 1 of 1 | Austin, TX | 2026-12-04 | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W) |
 | 97 | Leidos | Software Developer - EO/IR System Algorithm Development | Full-time | 2.5 of 3 | Huntsville, AL | 2026-12-04 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Developer---EO-IR-System-Algorithm-Development_R-00198228) |
-| 97 | NVIDIA | Research Scientist, Fundamental Generative AI - New College Grad 2026 | Full-time | – | US, CA, Santa Clara | 2026-11-25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698) |
-| 97 | NVIDIA | Research Scientist, Electronic Design Automation - New College Grad 2026 | Full-time | – | US, CA, Santa Clara | 2026-11-25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Electronic-Design-Automation---New-College-Grad-2026_JR2012979) |
 | 96 | Coinbase | Software Engineer | Full-time | 3.5 of 4 | Remote - USA | 2026-12-03 | [Apply](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792) |
 | 96 | Roblox | Software Engineer, ROS Open Platform & AI Enablement | Full-time | 3.5 of 4 | San Mateo, CA, United States | 2026-11-10 | [Apply](https://careers.roblox.com/jobs/8356764?gh_jid=8356764) |
-| 95 | Intel | Intel Foundry Device Infrastructure Development Engineer | Full-time | 2 of 2 | US, Oregon, Hillsboro | 2026-11-25 | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Intel-Foundry-Device-Infrastructure-Development-Engineer_JR0289598) |
 | 95 | Microsoft | Software Engineer - CTJ - Poly | Full-time | 1 of 2 | United States, Washington, Redmond; Unit | 2026-11-23 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557025694) |
-| 95 | Microsoft | Software Engineer- CTJ - POLY | Full-time | 1 of 2 | United States, Maryland, Annapolis Junct | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
 | 94 | Anthropic | Software Engineer, Datacenter Server Lifecycle | Full-time | 2 of 2 | Remote-Friendly, United States | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5484171008) |
-| 94 | Citi | Product Developer, SVP, New York (Hybrid) | Full-time | 3 of 3 | New York New York United States | 2026-11-20 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Product-Developer--SVP--New-York--Hybrid-_261011511) |
-| 94 | Cloudflare | Customer Engineer AI/ Start Up's | Full-time | – | Hybrid | 2026-11-06 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8350836?gh_jid=8350836) |
-| 94 | CrowdStrike | Professional Services Technical Operations Engineer- Agentic AI (Remote) | Full-time | 5.5 of 6 | USA - Remote | 2026-11-30 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Professional-Services-Technical-Operations-Engineer--Agentic-AI--Remote-_R30948) |
-| 94 | Jabil | EIT - SQE AI Engineer | Full-time | – | Guangzhou Juncheng | 2026-11-24 | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Guangzhou-Juncheng/XMLNAME--E-EIT---SQE_J2471600) |
-| 94 | Leidos | Automation and Orchestration Engineer | Full-time | 1 of 2 | 6314 Remote/Teleworker US | 2026-11-25 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Automation-and-Orchestration-Engineer_R-00197713-1) |
+| 94 | OpenAI | Frontend Software Engineer, Dots | Full-time | – | New York City | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981) |
+| 94 | OpenAI | Software Engineer, Full Stack — ChatGPT Voice | Full-time | – | San Francisco | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) |
+| 94 | OpenAI | Full Stack Software Engineer, ChatGPT Finances | Full-time | – | San Francisco | 2026-11-13 | [Apply](https://jobs.ashbyhq.com/openai/26cfb873-f30a-4a13-b7b6-52833ea48ec9) |
+| 94 | OpenAI | Applied AI Engineer, Mid-Market Enterprise | Full-time | – | San Francisco | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4) |
+| 94 | Reddit | Full-Stack Software Engineer, Signals | Full-time | 4 of 4 | Remote - United States | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8415139) |
+| 94 | Robinhood | Software Engineer, Web, Government Products | Full-time | 3 of 3 | Menlo Park, CA; New York, NY | 2026-11-25 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577) |
+| 93 | Affirm | Software Engineer I, Backend (Streaming Infra) | Full-time | – | Remote US | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201469003) |
+| 93 | Affirm | Software Engineer I, Backend | Full-time | – | Remote US | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
+| 92 | Old Republic Title | Associate Developer - C#/.Net | Full-time | 2 of 2 | Orlando, FL | 2026-11-09 | [Apply](https://oldrepublic.wd1.myworkdayjobs.com/oldrepublictitle/job/FL-Orlando-6545-Corporate-Ctr-Blvd/Associate-Developer---C--NET_R-4410) |
+| 92 | OpenAI | Full Stack Software Engineer, Dots for Companies | Full-time | – | San Francisco | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04) |
 <!-- JOBS:END -->
 
 ---
