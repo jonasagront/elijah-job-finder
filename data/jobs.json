@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:56:01+00:00",
+ "updated": "2026-12-08T18:14:47+00:00",
  "jobs": [
   {
    "company": "Affirm",
@@ -1198,138 +1198,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "company": "Anthropic",
-   "title": "Software Engineer, Datacenter Server Lifecycle",
-   "location": "Remote-Friendly, United States",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5484171008",
-   "source": "Anthropic careers",
-   "posted": "2026-11-16",
-   "source_id": "Anthropic",
-   "key": "gr:5484171008",
-   "score": 94,
-   "tier": "strong",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Hands-on experience with server hardware, including rack deployment, cabling, troubleshooting, and understanding failure modes at scale.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "End-to-end understanding of hardware lifecycle management: asset tracking, provisioning workflows, maintenance scheduling, and decommissioning practices.",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Proficiency in at least one programming language (e.g., Python, Rust, Go, or Java).",
-      "status": "met",
-      "why": "Has: Python, Rust, Java"
-     },
-     {
-      "text": "Working knowledge of modern cloud infrastructure, including Kubernetes and large scale cloud providers (e.g. AWS, Azure, GCP).",
-      "status": "check",
-      "why": "Coursework: Cloud (AWS / Azure / GCP), Docker / Kubernetes (check his classes)"
-     },
-     {
-      "text": "Ability to communicate clearly and build consensus with a wide range of stakeholders.",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Comfort navigating ambiguity and making progress on complex, cross-functional problems.",
-      "status": "met",
-      "why": "Has: Team software project"
-     },
-     {
-      "text": "Willingness to travel occasionally to datacenter sites across North America.",
-      "status": "soft",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "8+ years of experience in datacenter infrastructure management, or a closely related discipline.",
-      "status": "missing",
-      "why": "Experience: asks for 8+ years (new grad)"
-     },
-     {
-      "text": "Hands-on experience with GPU or AI accelerator hardware (e.g., NVIDIA A100/H100, Google TPUs, or AWS Trainium) and an understanding of their operational demands",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Familiarity with modern provisioning and OS tooling such as LinuxBoot and NixOS",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Experience building or contributing to datacenter automation or fleet management platforms.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience building and deploying server operating system distributions across large server fleets.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Background in large-scale capacity planning and hardware refresh strategy, ideally at a hyperscaler or large cloud provider.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience with trusted compute and hardware security concepts such as secure boot, TPM, hardware attestation, and firmware verification — or a strong desire to",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 2.0,
-     "required_missing": 0,
-     "to_check": 3,
-     "preferred_met": 1,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "Python",
-    "Rust",
-    "Java",
-    "Machine learning / AI (learning)",
-    "Team software project",
-    "Customer service / communication"
-   ],
-   "related": [],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes"
-   ],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Remote"
-    },
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    }
-   ],
-   "kind": "full-time",
-   "near": "remote",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-08"
-  },
-  {
    "company": "OpenAI",
    "title": "Frontend Software Engineer, Dots",
    "location": "New York City",
@@ -1822,6 +1690,156 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "DHI Group",
+   "title": "Associate Software Engineer",
+   "location": "Des Moines, IA; Remote in USA; Denver, CO",
+   "url": "https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-07",
+   "source_id": "Simplify New Grad list",
+   "key": "gr:8227807003",
+   "score": 92,
+   "tier": "strong",
+   "parts": {
+    "role": 32,
+    "skills": 35,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Curiosity and a willingness to learn new tools, codebases and domains",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Willingness to ask questions to understand the product and what you're building",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Openness to feedback and the ability to apply it",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Clear communication: raising blockers, sharing concerns and explaining your thinking",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Interest in debugging and working through problems step by step",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Comfort using AI coding tools, and the fundamentals to understand and verify the code you ship",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Exposure to a server-side web server and framework",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Basic SQL and familiarity with relational databases such as MySQL",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "Familiarity with Git (commits, branching, pull requests)",
+      "status": "check",
+      "why": "Coursework: Git / GitHub (check his classes)"
+     },
+     {
+      "text": "Familiarity with Linux",
+      "status": "check",
+      "why": "Coursework: Linux / shell (check his classes)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Working knowledge of JavaScript (TypeScript a plus)",
+      "status": "met",
+      "why": "Has: TypeScript / JavaScript"
+     },
+     {
+      "text": "Exposure to a front end framework like React, Vue, or Angular",
+      "status": "met",
+      "why": "Has: React / frontend UI"
+     },
+     {
+      "text": "Familiarity with an ORM and database migrations",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "Experience with unit and E2E testing",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Knowledge of AWS or devops",
+      "status": "check",
+      "why": "Coursework: Cloud (AWS / Azure / GCP) (check his classes)"
+     },
+     {
+      "text": "Exposure to CI/CD pipelines",
+      "status": "missing",
+      "why": "Not on the resume: CI/CD"
+     },
+     {
+      "text": "A portfolio, Github profile, or internship project you could discuss",
+      "status": "met",
+      "why": "Your Lokr project (Rust + React encrypted file sharing)"
+     }
+    ],
+    "summary": {
+     "required_checked": 2,
+     "required_met": 2.0,
+     "required_missing": 0,
+     "to_check": 3,
+     "preferred_met": 4,
+     "preferred_total": 5
+    }
+   },
+   "matched": [
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "SQL / databases",
+    "Backend / REST APIs (Axum)",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Linux / shell",
+    "CI/CD"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "good",
+     "label": "Entry level"
+    }
+   ],
+   "kind": "full-time",
+   "near": "remote",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -6502,87 +6520,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "company": "ElevenLabs",
-   "title": "Full-Stack Engineer - ElevenAPI",
-   "location": "Remote",
-   "url": "https://jobs.ashbyhq.com/ElevenLabs/108c99e6-ba2b-44a0-b830-7d535e14a152",
-   "source": "ElevenLabs careers",
-   "posted": "2026-11-09",
-   "source_id": "ElevenLabs",
-   "key": "as:108c99e6-ba2b-44a0-b830-7d535e14a152",
-   "score": 80,
-   "tier": "strong",
-   "parts": {
-    "role": 34,
-    "skills": 27,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Strong full-stack engineering skills, with particular strength in frontend development and confidence building backend services and APIs.",
-      "status": "met",
-      "why": "Has: React / frontend UI, Backend / REST APIs (Axum), Full-stack web apps"
-     },
-     {
-      "text": "Strong product judgement and attention to UX, with evidence of making complex workflows intuitive for developers.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience using user feedback, product data and experimentation to prioritise work and improve measurable outcomes.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Independent, end-to-end ownership, clear communication and genuine enthusiasm for developer tools and developer experience.",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Experience managing or mentoring a small team of software engineers",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 1.0,
-     "required_missing": 0,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [
-    "React / frontend UI",
-    "Backend / REST APIs (Axum)",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)"
-   ],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Remote"
-    },
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    }
-   ],
-   "kind": "full-time",
-   "near": "remote",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-12-08"
-  },
-  {
    "company": "Notion",
    "title": "Software Engineer, Infrastructure Security",
    "location": "San Francisco, California",
@@ -6905,129 +6842,6 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Elastic",
-   "title": "Site Reliability Engineer - Platform Infrastructure",
-   "location": "United States",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096",
-   "source": "Elastic careers",
-   "posted": "2026-11-30",
-   "source_id": "Elastic",
-   "key": "gr:8412096",
-   "score": 79,
-   "tier": "strong",
-   "parts": {
-    "role": 40,
-    "skills": 20,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "3+ years in SRE, platform engineering or infrastructure engineering, including real-time operating what you built.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience with Terraform at multi-workspace scale.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Strong software engineering fundamentals in Go or Python, the languages most of what we build is written in.",
-      "status": "met",
-      "why": "Has: Python"
-     },
-     {
-      "text": "Extensive experience carrying on-call, resolving incidents under pressure and writing RCAs that hold up under review.",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "The experienc e below helps us decide which team fits you best.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Deep Linux systems knowledge and containerized workloads in production.",
-      "status": "missing",
-      "why": "Not on the resume: Docker / Kubernetes, Linux / shell"
-     },
-     {
-      "text": "Kubernetes in production, including controller and operator development, and GitOps tooling such as ArgoCD, Helm or Kyverno.",
-      "status": "missing",
-      "why": "Not on the resume: Docker / Kubernetes"
-     },
-     {
-      "text": "Cloud provider networking, so VPCs, peering, Private Link and load balancing.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Host and fleet operations at scale, with configuration management such as Puppet or Ansible.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "The Elastic Stack in production, for example debugging a red cluster, a hot-node JVM problem or a shard allocation that went wrong.",
-      "status": "partial",
-      "why": "Close: NODE ≈ TypeScript / JavaScript"
-     },
-     {
-      "text": "Secrets management with Vault, and access tooling such as Teleport.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Regulated environments such as FedRAM or GovCloud.",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 1.0,
-     "required_missing": 0,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 3
-    }
-   },
-   "matched": [
-    "Python",
-    "Machine learning / AI (learning)"
-   ],
-   "related": [
-    "NODE (close to TypeScript / JavaScript)"
-   ],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "Linux / shell",
-    "Spark / big data"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    },
-    {
-     "kind": "info",
-     "label": "U.S. person / ITAR",
-     "id": "citizen"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-01",
    "last_seen": "2026-12-08"
   },
   {
@@ -8229,6 +8043,160 @@
    "last_seen": "2026-12-08"
   },
   {
+   "company": "Leidos",
+   "title": "Java Software Engineer",
+   "location": "San Diego, CA",
+   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Java-Software-Engineer_R-00196797",
+   "source": "Simplify New Grad list",
+   "posted": "2026-11-12",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:leidos:r-00196797",
+   "score": 75,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 15,
+    "requirements": -15,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "BS Degree in Computer Science or relevant degree with 2-4 years of relevant professional experience",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "Must have an Active Secret Security Clearance",
+      "status": "missing",
+      "why": "Needs a clearance you'd already have to hold"
+     },
+     {
+      "text": "Knowledge with GIT or other configuration management tools",
+      "status": "missing",
+      "why": "Not on the resume: Git / GitHub"
+     },
+     {
+      "text": "Familiarity with Spring Framework / Spring Boot or comparable application-development frameworks",
+      "status": "partial",
+      "why": "Close: Spring ≈ Backend / REST APIs (Axum)"
+     },
+     {
+      "text": "Interested in Cybersecurity protocols and secure communications",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Experience in Scrum Methodology or other Agile environments (e.g., SAFe, XP)",
+      "status": "missing",
+      "why": "Not on the resume: Agile / Scrum"
+     },
+     {
+      "text": "Works well in a team environment and has excellent written and communication skills",
+      "status": "met",
+      "why": "Has: Team software project, Customer service / communication"
+     },
+     {
+      "text": "DoD 8570 approved security certification (i.e., Security +) (Will be required 90 days after hire)",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Knowledge with Java Swing GUI",
+      "status": "met",
+      "why": "Has: Java"
+     },
+     {
+      "text": "Knowledge with Networking / Communication Protocols such as TLS Handshake and HTTPS",
+      "status": "partial",
+      "why": "Close: TLS ≈ Cryptography / secure apps"
+     },
+     {
+      "text": "Experience working with Maven",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with web-based (HTML, CSS, JavaScript) in a web-based environment",
+      "status": "met",
+      "why": "Has: TypeScript / JavaScript"
+     },
+     {
+      "text": "Experience with Web Services Architectures (REST, SOAP, AWS)",
+      "status": "met",
+      "why": "Has: Backend / REST APIs (Axum)"
+     },
+     {
+      "text": "Experience with Software CM (e.g., Git, GitHub)",
+      "status": "missing",
+      "why": "Not on the resume: Git / GitHub"
+     },
+     {
+      "text": "Experience with Continuous Integration / Quality, and DevOps concepts and tools / technologies (e.g., Ant / Maven, Jenkins, SonarQube, FishEye, Crucible, Gradle",
+      "status": "missing",
+      "why": "Not on the resume: Testing (unit / integration), CI/CD"
+     },
+     {
+      "text": "Experience with Build Scripts (e.g., Maven, ANT)",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 6,
+     "required_met": 1.5,
+     "required_missing": 4,
+     "to_check": 0,
+     "preferred_met": 3,
+     "preferred_total": 6
+    }
+   },
+   "matched": [
+    "TypeScript / JavaScript",
+    "Cryptography / secure apps",
+    "Java",
+    "SQL / databases",
+    "Backend / REST APIs (Axum)",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "warn",
+     "label": "Asks 2+ years experience"
+    },
+    {
+     "kind": "info",
+     "label": "Clearance",
+     "id": "clearance"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 2,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "company": "OpenAI",
    "title": "Protection Scientist Engineer, Integrity",
    "location": "San Francisco",
@@ -8644,56 +8612,6 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Centene",
-   "title": "Context Data Analyst 1",
-   "location": "Pennsylvania; Iowa; California; Texas; Florida; South Carolina; Georgia; Arizona; Tennessee; Colorado; NYC; Massachusetts; North Carolina; Missouri; Ohio; Indiana; Michigan; Illinois",
-   "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Context-Data-Analyst-I---Wisdom-AI_1679085-1",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-07",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:centene:1679085-1",
-   "score": 73,
-   "tier": "strong",
-   "parts": {
-    "role": 30,
-    "skills": 18,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [
-    "SQL / databases",
-    "Machine learning / AI (learning)"
-   ],
-   "related": [],
-   "gaps": [
-    "Git / GitHub",
-    "Data structures & algorithms",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Florida"
-    },
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "good",
-     "label": "No experience required"
-    }
-   ],
-   "kind": "full-time",
-   "near": "home",
-   "years": 0,
-   "has_description": true,
-   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -11788,135 +11706,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "company": "Capital One",
-   "title": "Associate, Tech Operations",
-   "location": "Plano, TX",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Associate--Tech-Operations_R1006642-1",
-   "source": "Capital One careers",
-   "posted": "2026-12-01",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1006642-1",
-   "score": 65,
-   "tier": "good",
-   "parts": {
-    "role": 28,
-    "skills": 16,
-    "eligibility": 21,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "High School Diploma, GED, or equivalent certification",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "At least 1 year of Technical Operations experience",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "At least 1 year of experience with IT systems and infrastructure",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "At least 1 year of experience with desktop platforms and operating systems",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "At least 1 year of experience with incident management and reporting tools",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "At least 1 year of experience with networking fundamentals (DNS, DHCP, TCP/IP)",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "At least 1 year of experience with scripting languages (PowerShell, Python, or Bash) for automating routine operational tasks",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Bachelor’s Degree in Business, Information Systems, or Computer Science",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "1+ years of experience with defining, implementing, and leveraging process (change, incident, problem) management functions",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "1+ years of experience with CMDB and incident management technologies",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "ITIL Certification",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "CompTIA A+ or Network+ certification",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience tracking and improving support metrics",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Familiarity with cloud-based productivity tools or virtualization technologies (e.g., AWS, GCP, Azure, or VMware)",
-      "status": "check",
-      "why": "Coursework: Cloud (AWS / Azure / GCP) (check his classes)"
-     }
-    ],
-    "summary": {
-     "required_checked": 6,
-     "required_met": 3.0,
-     "required_missing": 0,
-     "to_check": 1,
-     "preferred_met": 1,
-     "preferred_total": 3
-    }
-   },
-   "matched": [
-    "Python",
-    "Team software project",
-    "Customer service / communication"
-   ],
-   "related": [],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Linux / shell"
-   ],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Asks 1+ year experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 1,
-   "has_description": true,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
-  },
-  {
    "company": "Chewy",
    "title": "Software Engineer 2",
    "location": "Boston, MA",
@@ -11953,6 +11742,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-01",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Dell Technologies",
+   "title": "Software Engineer 1",
+   "location": "Hopkinton, MA",
+   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://iawmqy.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/careers/job/297772",
+   "score": 65,
+   "tier": "good",
+   "parts": {
+    "role": 28,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -13057,6 +12885,91 @@
    "last_seen": "2026-12-08"
   },
   {
+   "company": "Cloudflare",
+   "title": "Community Engineer, AI & Developer Experience",
+   "location": "Hybrid",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8406907?gh_jid=8406907",
+   "source": "Cloudflare careers",
+   "posted": "2026-12-01",
+   "source_id": "Cloudflare",
+   "key": "gr:8406907",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 34,
+    "skills": 10,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [],
+    "preferred": [
+     {
+      "text": "You have scaled a contributor program or creator network that helped members teach, support, or inspire other developers.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "You have a public portfolio of technical social content, videos, tutorials, or open-source projects.",
+      "status": "met",
+      "why": "Your Lokr project (Rust + React encrypted file sharing)"
+     },
+     {
+      "text": "You have built AI applications.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "You have built and deployed applications on Cloudflare’s developer platform.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "You have worked on organic discovery through search and AI assistants, or built tools that support community and content operations.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "You bring depth in Internet infrastructure or another technical domain that helps you understand and solve developer problems.",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 0,
+     "required_met": 0.0,
+     "required_missing": 0,
+     "to_check": 0,
+     "preferred_met": 3,
+     "preferred_total": 3
+    }
+   },
+   "matched": [
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    },
+    {
+     "kind": "info",
+     "label": "U.S. person / ITAR",
+     "id": "citizen"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "company": "Cummins",
    "title": "Electronic Systems Engineer - Software",
    "location": "Columbus, IN",
@@ -13416,6 +13329,45 @@
    "last_seen": "2026-12-08"
   },
   {
+   "company": "Finastra",
+   "title": "Associate AI Engineer",
+   "location": "Atlanta, GA",
+   "url": "https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:finastra:0038595",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "company": "Fortinet",
    "title": "Early Careers Software Developer",
    "location": "Sunnyvale, CA",
@@ -13650,6 +13602,45 @@
    "last_seen": "2026-12-08"
   },
   {
+   "company": "Grant PUD",
+   "title": "Software Developer Engineer 1",
+   "location": "Ephrata, WA",
+   "url": "https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://recruiting2.ultipro.com/pub1006publ/jobboard/ab2dad24-7911-4792-a444-fc8e7f128834/opportunitydetail",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "company": "Hewlett Packard Enterprise",
    "title": "AI Automation Engineer Graduate",
    "location": "Spring, TX",
@@ -13686,6 +13677,84 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-28",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "ION Group",
+   "title": "Software Developer - 2027 Leadership Development Program",
+   "location": "Houston, TX",
+   "url": "https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify New Grad list",
+   "key": "le:3ce4e48e-ad33-4492-8109-25b34f34ee41",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Iowa State University",
+   "title": "Software Developer 1",
+   "location": "Ames, IA",
+   "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20304",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:isu:r20304",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -14483,6 +14552,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-02",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Relativity Space",
+   "title": "Software Engineer 1 - Factory Platform",
+   "location": "Long Beach, CA",
+   "url": "https://boards.greenhouse.io/relativity/jobs/8949325002",
+   "source": "Simplify New Grad list",
+   "posted": "2026-11-17",
+   "source_id": "Simplify New Grad list",
+   "key": "gr:8949325002",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -16485,6 +16593,121 @@
    "last_seen": "2026-12-08"
   },
   {
+   "company": "OpenAI",
+   "title": "2026 Data Center OpenHouse, Eastland, Texas",
+   "location": "US - Remote",
+   "url": "https://jobs.ashbyhq.com/openai/c3c752e9-e996-40b0-b0d3-be58aa209d26",
+   "source": "OpenAI careers",
+   "posted": "2026-12-08",
+   "source_id": "OpenAI",
+   "key": "as:c3c752e9-e996-40b0-b0d3-be58aa209d26",
+   "score": 61,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 16,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Have experience building, scaling, or operating complex technical systems.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Enjoy working on ambiguous, high-impact problems where the path forward is not always defined.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Are comfortable collaborating across disciplines, including software, hardware, operations, and physical infrastructure.",
+      "status": "met",
+      "why": "Has: Team software project"
+     },
+     {
+      "text": "Have strong technical judgment and a bias toward execution.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Care deeply about reliability, speed, safety, and operational excellence.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Are excited by the challenge of building infrastructure at unprecedented scale.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Want your work to directly support the development and deployment of frontier AI.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Have experience with AI infrastructure, high-performance computing, distributed systems, GPU clusters, or cloud-scale platforms.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Have worked on hardware systems, manufacturing, supply chain, data center development, or large capital infrastructure projects.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Have domain expertise in civil, controls, mechanical, hardware, electrical, thermal, power, networking, or facilities engineering.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Have helped bring new technical platforms, data centers, factories, or large-scale systems from concept to production.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Have experience operating in fast-moving environments where technical depth and execution speed both matter.",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 2,
+     "required_met": 2.0,
+     "required_missing": 0,
+     "to_check": 0,
+     "preferred_met": 1,
+     "preferred_total": 1
+    }
+   },
+   "matched": [
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    }
+   ],
+   "kind": "full-time",
+   "near": "remote",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "company": "Ramp",
    "title": "Technical Consultant | Strategic",
    "location": "Remote (US)",
@@ -17261,68 +17484,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "company": "University of Miami",
-   "title": "Medical Intelligence Analyst 1",
-   "location": "Miami, FL",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Medical-Intelligence-Analyst-I_R100103704",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-01",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:umiami:r100103704",
-   "score": 60,
-   "tier": "good",
-   "parts": {
-    "role": 20,
-    "skills": 15,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Experience in data analysis, business intelligence, or reporting either through employment, internships or academic projects is strongly encouraged. A master's ",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     }
-    ],
-    "preferred": [],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [
-    "SQL / databases",
-    "Machine learning / AI (learning)"
-   ],
-   "related": [],
-   "gaps": [
-    "Tableau / Power BI",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Florida"
-    },
-    {
-     "kind": "good",
-     "label": "Entry level"
-    }
-   ],
-   "kind": "full-time",
-   "near": "home",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-08"
-  },
-  {
    "company": "AFL",
    "title": "Power BI Developer",
    "location": "Duncan, SC",
@@ -17635,14 +17796,14 @@
    "last_seen": "2026-12-08"
   },
   {
-   "company": "Aurora Innovation",
-   "title": "Software Engineer - Customer Experience",
-   "location": "Dallas, TX",
-   "url": "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e/application?embed=true",
+   "company": "Baba",
+   "title": "Software Engineer",
+   "location": "NYC",
+   "url": "https://jobs.ashbyhq.com/baba/a9fb1a9c-88c6-4c39-903f-37dc19696018/application?embed=true",
    "source": "Simplify New Grad list",
-   "posted": "2026-12-03",
+   "posted": "2026-12-07",
    "source_id": "Simplify New Grad list",
-   "key": "as:dff3de6a-d620-46ce-88b6-347f433f370e",
+   "key": "as:a9fb1a9c-88c6-4c39-903f-37dc19696018",
    "score": 59,
    "tier": "good",
    "parts": {
@@ -17670,7 +17831,7 @@
    "near": "",
    "years": null,
    "has_description": false,
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -18389,6 +18550,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-10",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "DMC Engineering",
+   "title": "Entry Level Software Engineer",
+   "location": "Seattle, WA; Chicago, IL",
+   "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008",
+   "source": "Simplify New Grad list",
+   "posted": "2026-11-12",
+   "source_id": "Simplify New Grad list",
+   "key": "gr:5397642008",
+   "score": 59,
+   "tier": "good",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -20543,6 +20743,45 @@
    "last_seen": "2026-12-08"
   },
   {
+   "company": "Nike",
+   "title": "Software Engineer 1",
+   "location": "Beaverton, OR",
+   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:nike:r-97294",
+   "score": 59,
+   "tier": "good",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "company": "Northmarq",
    "title": "Junior Full Stack Engineer",
    "location": "Bloomington, MN",
@@ -21716,11 +21955,11 @@
    "company": "Silna Health",
    "title": "AI Deployment Analyst",
    "location": "NYC",
-   "url": "https://jobs.ashbyhq.com/silnahealth.com/61222b3c-70fd-4e80-8903-468d96070833/application?embed=true",
+   "url": "https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11/application?embed=true",
    "source": "Simplify New Grad list",
-   "posted": "2026-11-16",
+   "posted": "2026-12-08",
    "source_id": "Simplify New Grad list",
-   "key": "as:61222b3c-70fd-4e80-8903-468d96070833",
+   "key": "as:c851be4c-3216-4880-abe9-68da78bbed11",
    "score": 59,
    "tier": "good",
    "parts": {
@@ -21748,7 +21987,7 @@
    "near": "",
    "years": null,
    "has_description": false,
-   "first_seen": "2026-11-17",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -22797,6 +23036,45 @@
    "last_seen": "2026-12-08"
   },
   {
+   "company": "Zscaler",
+   "title": "Software Development Engineer",
+   "location": "Santa Clara, CA",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
+   "source": "Simplify New Grad list",
+   "posted": "2026-11-20",
+   "source_id": "Simplify New Grad list",
+   "key": "gr:5283494007",
+   "score": 59,
+   "tier": "good",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "company": "edmentum",
    "title": "Software Engineer 1",
    "location": "Bloomington, MN",
@@ -23184,6 +23462,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-02",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "ByteDance",
+   "title": "Software Engineer Intern - Infrastructure Distributed Storage",
+   "location": "San Jose, CA",
+   "url": "https://jobs.bytedance.com/en/position/7714139341548554501/detail",
+   "source": "Simplify internship list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify internship list",
+   "key": "url:https://jobs.bytedance.com/en/position/7714139341548554501/detail",
+   "score": 58,
+   "tier": "good",
+   "parts": {
+    "role": 32,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 58
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -23890,45 +24207,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Lucid Motors",
-   "title": "AI & Data Intern - Applied AI/Machine Learning",
-   "location": "Newark, CA",
-   "url": "https://lucidmotors.com/careers/search/5290919007?gh_jid=5290919007",
-   "source": "Simplify internship list",
-   "posted": "2026-11-19",
-   "source_id": "Simplify internship list",
-   "key": "gr:5290919007",
-   "score": 58,
-   "tier": "good",
-   "parts": {
-    "role": 30,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 58
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-11-20",
    "last_seen": "2026-12-08"
   },
   {
@@ -24763,6 +25041,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Samsung",
+   "title": "Generative AI Software Engineer Intern",
+   "location": "San Jose, CA",
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+   "source": "Simplify internship list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify internship list",
+   "key": "gr:8227801003",
+   "score": 58,
+   "tier": "good",
+   "parts": {
+    "role": 30,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 58
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -26136,45 +26453,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "company": "DriveWealth",
-   "title": "AI Consulting Associate Program People Analytics Intern",
-   "location": "Chicago, IL; NYC",
-   "url": "https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec/application?embed=true",
-   "source": "Simplify internship list",
-   "posted": "2026-11-18",
-   "source_id": "Simplify internship list",
-   "key": "as:85147395-3dfa-4c16-880f-8c7522a538ec",
-   "score": 57,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-08"
-  },
-  {
    "company": "ECM Tek",
    "title": "Developer Intern - Python Development",
    "location": "Nashville, TN",
@@ -26850,6 +27128,84 @@
    "last_seen": "2026-12-08"
   },
   {
+   "company": "Innovative Defense Technologies",
+   "title": "AI Software Engineer Intern",
+   "location": "Mt Laurel Township, NJ; Arlington County, Arlington, VA",
+   "url": "https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq",
+   "source": "Simplify internship list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify internship list",
+   "key": "url:https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "International",
+   "title": "Artificial Intelligence/Machine Learning Intern",
+   "location": "Lisle, IL",
+   "url": "https://careers.international.com/jobs/60456?icims=1&lang=en-us",
+   "source": "Simplify internship list",
+   "posted": "2026-11-10",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.international.com/jobs/60456",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "company": "Johns Hopkins Applied Physics Laboratory",
    "title": "Artificial Intelligence and Complex Systems Intern",
    "location": "Laurel, MD",
@@ -27159,6 +27515,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-20",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Marmon Holdings",
+   "title": "AI Development Intern - Data Services",
+   "location": "Chicago, IL",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
+   "source": "Simplify internship list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify internship list",
+   "key": "wd:marmon:jr0000047460-1",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -27675,6 +28070,45 @@
    "posted": "2026-12-07",
    "source_id": "Simplify internship list",
    "key": "wd:proofpoint:r15099",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "QTS",
+   "title": "Software Engineering & DevOps Intern",
+   "location": "Ashburn, VA",
+   "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591",
+   "source": "Simplify internship list",
+   "posted": "2026-12-01",
+   "source_id": "Simplify internship list",
+   "key": "wd:qtsdatacenters:r2026-2591",
    "score": 57,
    "tier": "good",
    "parts": {
@@ -28611,45 +29045,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "company": "Zebra Technologies",
-   "title": "Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing",
-   "location": "Holtsville, NY",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
-   "source": "Simplify internship list",
-   "posted": "2026-12-03",
-   "source_id": "Simplify internship list",
-   "key": "wd:zebra:jr103933",
-   "score": 57,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08"
-  },
-  {
    "company": "GitLab",
    "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
    "location": "Remote, United States",
@@ -28870,11 +29265,11 @@
    "company": "MongoDB",
    "title": "2027 - AI and People Transformation Intern, NYC",
    "location": "New York City",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8346138",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
    "source": "MongoDB careers",
-   "posted": "2026-11-19",
+   "posted": "2026-12-08",
    "source_id": "MongoDB",
-   "key": "gr:8346138",
+   "key": "gr:8462940",
    "score": 56,
    "tier": "good",
    "parts": {
@@ -28914,7 +29309,7 @@
    "near": "",
    "years": null,
    "has_description": true,
-   "first_seen": "2026-11-19",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -29003,11 +29398,11 @@
    "company": "Bloom Ads",
    "title": "Data Analytics Coordinator",
    "location": "Woodland Hills, LA",
-   "url": "https://bloomadsglobalmedia.bamboohr.com/careers/141/",
+   "url": "https://bloomadsglobalmedia.bamboohr.com/careers/142/",
    "source": "Simplify New Grad list",
-   "posted": "2026-11-18",
+   "posted": "2026-12-08",
    "source_id": "Simplify New Grad list",
-   "key": "url:https://bloomadsglobalmedia.bamboohr.com/careers/141",
+   "key": "url:https://bloomadsglobalmedia.bamboohr.com/careers/142",
    "score": 55,
    "tier": "look",
    "parts": {
@@ -29035,7 +29430,138 @@
    "near": "",
    "years": null,
    "has_description": false,
-   "first_seen": "2026-11-18",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Machine Learning Engineer 4",
+   "location": "Plano, TX",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Machine-Learning-Engineer-4_R1006322-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1006322-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science, Machine Learning or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathem",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience programming with Python, Java, Golang, or C++",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 4 years of Machine Learning experience using industry standard frameworks PyTorch or Tensorflow and libraries (Pandas, NumPy, Scikit-learn)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 4 years of experience using and operating large scale distributed systems (Spark, Ray) to prepare AI or Machine Learning data",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience deploying and operating Machine Learning solutions in production and operating production services in the cloud (AWS, GCP, Azure)",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master's or Doctoral Degree in Computer Science, Electrical Engineering, Mathematics, or related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "3+ years of experience optimizing ML algorithms, configurations, and infrastructure",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with GenAI frameworks (e.g., LangChain, LangGraph, LlamaIndex) and Vector Databases",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience building, scaling, and optimizing Large Language Model (LLM) or GenAI orchestration systems in production",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "2+ years of experience building automated evaluations (Evals) and observability pipelines for LLMs",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "3+ years of on-the-job experience with an industry-recognized ML framework such as scikit-learn, PyTorch, Dask, Spark, or TensorFlow",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience following software development best practices including source control, testing, code reviews, CI/CD, etc.",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience building resilient software solutions with pre-production testing, advanced deployment techniques (one-box, blue/green, gradual dial-up),",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 5,
+     "required_met": 1.0,
+     "required_missing": 4,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "Java",
+    "SQL / databases",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [
+    "C++ (close to Rust)"
+   ],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "PyTorch / TensorFlow",
+    "pandas / NumPy / scikit-learn",
+    "CI/CD",
+    "Data structures & algorithms",
+    "Agile / Scrum",
+    "Spark / big data",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-11-24",
    "last_seen": "2026-12-08"
   },
   {
@@ -29256,137 +29782,6 @@
    "years": 4,
    "has_description": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Capital One",
-   "title": "Machine Learning Engineer 4",
-   "location": "Plano, TX",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Machine-Learning-Engineer-4_R1006322-1",
-   "source": "Capital One careers",
-   "posted": "2026-11-24",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1006322-1",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science, Machine Learning or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathem",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of experience programming with Python, Java, Golang, or C++",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 4 years of Machine Learning experience using industry standard frameworks PyTorch or Tensorflow and libraries (Pandas, NumPy, Scikit-learn)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 4 years of experience using and operating large scale distributed systems (Spark, Ray) to prepare AI or Machine Learning data",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 2 years of experience deploying and operating Machine Learning solutions in production and operating production services in the cloud (AWS, GCP, Azure)",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master's or Doctoral Degree in Computer Science, Electrical Engineering, Mathematics, or related field",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "3+ years of experience optimizing ML algorithms, configurations, and infrastructure",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with GenAI frameworks (e.g., LangChain, LangGraph, LlamaIndex) and Vector Databases",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience building, scaling, and optimizing Large Language Model (LLM) or GenAI orchestration systems in production",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "2+ years of experience building automated evaluations (Evals) and observability pipelines for LLMs",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     },
-     {
-      "text": "3+ years of on-the-job experience with an industry-recognized ML framework such as scikit-learn, PyTorch, Dask, Spark, or TensorFlow",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience following software development best practices including source control, testing, code reviews, CI/CD, etc.",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience building resilient software solutions with pre-production testing, advanced deployment techniques (one-box, blue/green, gradual dial-up),",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     }
-    ],
-    "summary": {
-     "required_checked": 5,
-     "required_met": 1.0,
-     "required_missing": 4,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 8
-    }
-   },
-   "matched": [
-    "Python",
-    "Java",
-    "SQL / databases",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "PyTorch / TensorFlow",
-    "pandas / NumPy / scikit-learn",
-    "CI/CD",
-    "Data structures & algorithms",
-    "Agile / Scrum",
-    "Spark / big data",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-11-24",
    "last_seen": "2026-12-08"
   },
   {
@@ -29781,6 +30176,1645 @@
   },
   {
    "company": "Capital One",
+   "title": "Full Stack Engineer 4 (Bank Tech)",
+   "location": "McLean, VA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1004091-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1004091-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full Stack Engineer 4 (Python, React, Networking)",
+   "location": "McLean, VA; Richmond, VA; San Francisco,  CA; Plano, TX; New York, NY",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Python--React--Networking-_R1003849-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1003849-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full-stack Engineer 4",
+   "location": "McLean, VA; Richmond, VA; Chicago, IL",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1005930-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1005930-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Data Engineer 4 (Bank Tech)",
+   "location": "McLean, VA; New York, NY",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Engineer-4--Bank-Tech-_R1006967-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1006967-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in application development (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience in distributed data",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with SQL",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with one programming language (Python, Java, or Scala)",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience in data pipeline design and development",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 1 year of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems",
+      "status": "partial",
+      "why": "Experience: asks for 1 year; project work may count"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "7+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "4+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google Clou",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience designing, implementing, and operating real-time or streaming data pipelines",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "2+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "2+ years of experience working in an Agile development environment",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 7,
+     "required_met": 1.5,
+     "required_missing": 5,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "Cryptography / secure apps",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Agile / Scrum",
+    "Spark / big data",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full-stack Engineer 4 (Backend)(Global Payment Network)",
+   "location": "Riverwoods, IL",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1006518-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1006518-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with Apache Spark",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Backend / REST APIs (Axum)",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Spark / big data",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full Stack Engineer 4 (Global Payment Network)",
+   "location": "Riverwoods, IL; McLean, VA; Chicago, IL",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1007086-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1007086-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full-stack Engineer 4",
+   "location": "Richmond, VA; McLean, VA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006789-2",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1006789-2",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full-stack Engineer 4",
+   "location": "Richmond, VA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006768-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1006768-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Data Engineer 4, Real-time Data Platform",
+   "location": "Plano, TX",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Data-Engineer-4--Real-time-Data-Platform_R1005590-2",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1005590-2",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in application development (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience in distributed data",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with SQL",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with one programming language (Python, Java, or Scala)",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience in data pipeline design and development",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 1 year of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems",
+      "status": "partial",
+      "why": "Experience: asks for 1 year; project work may count"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "7+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "4+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google Clou",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience designing, implementing, and operating real-time or streaming data pipelines",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "2+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "2+ years of experience working in an Agile development environment",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 7,
+     "required_met": 1.5,
+     "required_missing": 5,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "Cryptography / secure apps",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Agile / Scrum",
+    "Spark / big data",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full-stack Engineer 4",
+   "location": "McLean, VA; Richmond, VA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Python--AWS-_R1001336-2",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1001336-2",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Data Engineer 4",
+   "location": "Chicago, IL; McLean, VA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Data-Engineer-4_R1001533-2",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1001533-2",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in application development (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience in distributed data",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with SQL",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with one programming language (Python, Java, or Scala)",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience in data pipeline design and development",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 1 year of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems",
+      "status": "partial",
+      "why": "Experience: asks for 1 year; project work may count"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "7+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "4+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google Clou",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience designing, implementing, and operating real-time or streaming data pipelines",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "2+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "2+ years of experience working in an Agile development environment",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 7,
+     "required_met": 1.5,
+     "required_missing": 5,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "Cryptography / secure apps",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Agile / Scrum",
+    "Spark / big data",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full-stack Engineer 4",
+   "location": "San Francisco,  CA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/Full-stack-Engineer-4_R1007058",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1007058",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full-stack Engineer 4 (AWS, Java & Python) (Enterprise Platforms Technology)",
+   "location": "McLean, VA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--AWS--Java---Python---Enterprise-Platforms-Technology-_R1002409",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1002409",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, JavaScript/TypeScript, Python, or Rust",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
    "title": "Full-stack Engineer 4 (Go & Kubernetes) (Enterprise Platforms Technology)",
    "location": "Plano, TX",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Go---Kubernetes---Cloud-Operations-Resilience-Engineering-_R1002300-1",
@@ -30011,116 +32045,6 @@
     "Agile / Scrum",
     "Spark / big data",
     "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Capital One",
-   "title": "AI Engineer 4 (AI Foundations, Agentic Systems and Personalization)",
-   "location": "New York, NY; McLean, VA; Cambridge, MA; San Jose, CA",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/AI-Engineer-4--AI-Foundations--Agentic-Systems-and-Personalization-_R1007157",
-   "source": "Capital One careers",
-   "posted": "2026-12-07",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1007157",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree in Computer Science, AI, Electrical Engineering, Computer Engineering, or related fields plus at least 4 years of experience developing AI and",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 4 years of experience programming with Python, Go, Scala, CUDA, or Java",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Experience leading development AI systems with tradeoff decisions around cost, latency, throughput and accuracy",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "6+ years of experience deploying scalable and responsible AI solutions on cloud platforms (e.g. AWS, Google Cloud, Azure, or equivalent private cloud)",
-      "status": "missing",
-      "why": "Experience: asks for 6+ years (new grad)"
-     },
-     {
-      "text": "Experience designing, developing, delivering, and supporting AI services",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Experience developing AI and ML algorithms or technologies (e.g. LLM Inference, Similarity Search and VectorDBs, Guardrails, Memory) using Python, C++, C#, Java",
-      "status": "met",
-      "why": "Has: Python, Java, Machine learning / AI (learning)"
-     },
-     {
-      "text": "Experience developing and applying state-of-the-art techniques for optimizing training and inference software to improve hardware utilization, latency, throughp",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience in building agentic AI systems and agentic workflows",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Passion for staying abreast of the latest AI research and AI systems, and judiciously apply novel techniques in production",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Proficiency in designing distributed systems for model training, evaluation, and online inference at petabyte scale",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 0.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 5,
-     "preferred_total": 6
-    }
-   },
-   "matched": [
-    "Python",
-    "Java",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "C# / .NET",
-    "PyTorch / TensorFlow",
-    "Data structures & algorithms"
    ],
    "flags": [
     {
@@ -30403,129 +32327,6 @@
    "posted": "2026-12-07",
    "source_id": "Capital One",
    "key": "wd:capitalone:r1007024-1",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master’s Degree in Computer Science or a related field",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
-      "status": "missing",
-      "why": "Experience: asks for 7+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with database and database management systems",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience contributing to open source frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience creating synchronous and asynchronous APIs",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 8
-    }
-   },
-   "matched": [
-    "Python",
-    "React / frontend UI",
-    "TypeScript / JavaScript",
-    "Rust",
-    "Java",
-    "SQL / databases",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Git / GitHub",
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "C# / .NET",
-    "Node.js",
-    "Testing (unit / integration)",
-    "CI/CD",
-    "Agile / Scrum",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Capital One",
-   "title": "Full-stack Engineer 4",
-   "location": "McLean, VA; Richmond, VA",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Manager-IC-_R1001256-1",
-   "source": "Capital One careers",
-   "posted": "2026-12-07",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1001256-1",
    "score": 55,
    "tier": "look",
    "parts": {
@@ -31134,129 +32935,6 @@
   },
   {
    "company": "Capital One",
-   "title": "Full-stack Engineer 4",
-   "location": "McLean, VA; Richmond, VA; Chicago, IL",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1005930-1",
-   "source": "Capital One careers",
-   "posted": "2026-12-04",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1005930-1",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master’s Degree in Computer Science or a related field",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
-      "status": "missing",
-      "why": "Experience: asks for 7+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with database and database management systems",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience contributing to open source frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience creating synchronous and asynchronous APIs",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 8
-    }
-   },
-   "matched": [
-    "Python",
-    "React / frontend UI",
-    "TypeScript / JavaScript",
-    "Rust",
-    "Java",
-    "SQL / databases",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Git / GitHub",
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "C# / .NET",
-    "Node.js",
-    "Testing (unit / integration)",
-    "CI/CD",
-    "Agile / Scrum",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Capital One",
    "title": "Full Stack Engineer 4",
    "location": "Richmond, VA",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1006441-1",
@@ -31499,129 +33177,6 @@
    "years": 4,
    "has_description": true,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Capital One",
-   "title": "Full-stack Engineer 4",
-   "location": "Richmond, VA; McLean, VA",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006840-2",
-   "source": "Capital One careers",
-   "posted": "2026-12-04",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1006840-2",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master’s Degree in Computer Science or a related field",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
-      "status": "missing",
-      "why": "Experience: asks for 7+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with database and database management systems",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience contributing to open source frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience creating synchronous and asynchronous APIs",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 8
-    }
-   },
-   "matched": [
-    "Python",
-    "React / frontend UI",
-    "TypeScript / JavaScript",
-    "Rust",
-    "Java",
-    "SQL / databases",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Git / GitHub",
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "C# / .NET",
-    "Node.js",
-    "Testing (unit / integration)",
-    "CI/CD",
-    "Agile / Scrum",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-05",
    "last_seen": "2026-12-08"
   },
   {
@@ -32261,129 +33816,6 @@
    "posted": "2026-12-03",
    "source_id": "Capital One",
    "key": "wd:capitalone:r1001273-1",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master’s Degree in Computer Science or a related field",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
-      "status": "missing",
-      "why": "Experience: asks for 7+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with database and database management systems",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience contributing to open source frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience creating synchronous and asynchronous APIs",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 8
-    }
-   },
-   "matched": [
-    "Python",
-    "React / frontend UI",
-    "TypeScript / JavaScript",
-    "Rust",
-    "Java",
-    "SQL / databases",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Git / GitHub",
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "C# / .NET",
-    "Node.js",
-    "Testing (unit / integration)",
-    "CI/CD",
-    "Agile / Scrum",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Capital One",
-   "title": "Full Stack Engineer 4 (Global Payment Network)",
-   "location": "Riverwoods, IL; McLean, VA; Chicago, IL",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1006844-1",
-   "source": "Capital One careers",
-   "posted": "2026-12-03",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1006844-1",
    "score": 55,
    "tier": "look",
    "parts": {
@@ -33721,130 +35153,6 @@
   },
   {
    "company": "Capital One",
-   "title": "Full-stack Engineer 4 (Backend)(Global Payment Network)",
-   "location": "Riverwoods, IL",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1005589-1",
-   "source": "Capital One careers",
-   "posted": "2026-12-01",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1005589-1",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master’s Degree in Computer Science or a related field",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
-      "status": "missing",
-      "why": "Experience: asks for 7+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with database and database management systems",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience contributing to open source frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience creating synchronous and asynchronous APIs",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 8
-    }
-   },
-   "matched": [
-    "Python",
-    "React / frontend UI",
-    "TypeScript / JavaScript",
-    "Rust",
-    "Java",
-    "SQL / databases",
-    "Backend / REST APIs (Axum)",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Git / GitHub",
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "C# / .NET",
-    "Node.js",
-    "Testing (unit / integration)",
-    "CI/CD",
-    "Agile / Scrum",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Capital One",
    "title": "Full-stack Engineer 4 - Intelligent Foundations and Experiences (IFX)",
    "location": "New York, NY; McLean, VA; Cambridge, MA; Richmond, VA",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001578-1",
@@ -33948,237 +35256,6 @@
     "Docker / Kubernetes",
     "C# / .NET",
     "Node.js",
-    "Testing (unit / integration)",
-    "CI/CD",
-    "Agile / Scrum",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Capital One",
-   "title": "Mobile Engineer 4 - Enterprise Technology - (Android, Kotlin)",
-   "location": "McLean, VA",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Mobile-Engineer-4---Enterprise-Technology----Android--Kotlin-_R1006485-1",
-   "source": "Capital One careers",
-   "posted": "2026-12-01",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1006485-1",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 21,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of professional software engineering experience (internship experience does not apply)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 3 years of experience building native mobile applications for Android (Kotlin) or iOS (Swift)",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "4+ years of experience building native mobile applications for Android (Kotlin)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "Demonstrated experience with modern native UI frameworks (e.g. Jetpack Compose)",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Demonstrated experience designing and building automated testing suites for mobile (e.g. JUnit, Espresso)",
-      "status": "missing",
-      "why": "Not on the resume: Testing (unit / integration)"
-     },
-     {
-      "text": "Proven experience with performance tuning and optimization on native mobile platforms",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Demonstrated experience designing scalable mobile architectures and reusable component libraries",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience implementing and maintaining comprehensive automated testing",
-      "status": "missing",
-      "why": "Not on the resume: Testing (unit / integration)"
-     },
-     {
-      "text": "Demonstrated experience with modular architecture and modern state management patterns",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Demonstrated experience designing and developing client Backend-for-Frontends (BFFs) to orchestrate data for mobile clients using technologies like GraphQL and ",
-      "status": "met",
-      "why": "Has: Backend / REST APIs (Axum)"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 1,
-     "preferred_total": 4
-    }
-   },
-   "matched": [
-    "Backend / REST APIs (Axum)",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [
-    "Kotlin (close to Java)"
-   ],
-   "gaps": [
-    "PyTorch / TensorFlow",
-    "Testing (unit / integration)",
-    "Agile / Scrum",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Capital One",
-   "title": "Full-Stack Engineer 4 (Java, Python, SRE, AWS, AI) (Cloud Operations Resilience Engineering)",
-   "location": "Plano, TX; McLean, VA; Richmond, VA",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-Stack-Engineer-4--Java--Python--SRE--AWS--AI---Cloud-Operations-Resilience-Engineering-_R1006551-1",
-   "source": "Capital One careers",
-   "posted": "2026-12-01",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1006551-1",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master’s Degree in Computer Science or a related field",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "7+ years of experience coding with Java or Python",
-      "status": "missing",
-      "why": "Experience: asks for 7+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience contributing to open source frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience troubleshooting technical issues within cloud environments",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "Experience leveraging modern AI-based coding tools and IDE copilots",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "1+ year of experience mentoring engineers and driving professional development within technical teams",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 1,
-     "preferred_total": 8
-    }
-   },
-   "matched": [
-    "Python",
-    "Java",
-    "SQL / databases",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
     "Testing (unit / integration)",
     "CI/CD",
     "Agile / Scrum",
@@ -35816,6 +36893,45 @@
    "last_seen": "2026-12-08"
   },
   {
+   "company": "PNC Financial Services",
+   "title": "Data Modeling and Analytics Development Program Analyst/Associate",
+   "location": "Tysons, VA; Pittsburgh, PA; East Brunswick, NJ",
+   "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Development-Program-Analyst-Associate_R243874",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:pnc:r243874",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 18,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "company": "Pfizer",
    "title": "Data Science Associate - Global Commercial Analytics",
    "location": "NYC",
@@ -35852,6 +36968,47 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-02",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Ramp",
+   "title": "AI Solutions Strategist",
+   "location": "New York, NY (HQ)",
+   "url": "https://jobs.ashbyhq.com/ramp/cbdf2857-1675-4b68-8cb5-2f92a20faa75",
+   "source": "Ramp careers",
+   "posted": "2026-12-08",
+   "source_id": "Ramp",
+   "key": "as:cbdf2857-1675-4b68-8cb5-2f92a20faa75",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 32,
+    "skills": 18,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": null,
+   "matched": [
+    "SQL / databases",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Spark / big data"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -36301,67 +37458,6 @@
    "years": 3,
    "has_description": true,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Stripe",
-   "title": "Software Engineer",
-   "location": "South San Francisco, CA ",
-   "url": "https://stripe.com/jobs/search?gh_jid=8421452",
-   "source": "Stripe careers",
-   "posted": "2026-11-27",
-   "source_id": "Stripe",
-   "key": "gr:8421452",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 28,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Must have a Bachelor's degree or foreign equivalent in Computer Science, Software Engineering, Computer Engineering, Data Science, or a related field, plus 4 ye",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     }
-    ],
-    "preferred": [],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [
-    "Python",
-    "Java",
-    "SQL / databases"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-11-27",
    "last_seen": "2026-12-08"
   },
   {
@@ -39473,6 +40569,45 @@
    "last_seen": "2026-12-08"
   },
   {
+   "company": "Innovative Defense Technologies",
+   "title": "Tactical Software Engineer Intern",
+   "location": "Mt Laurel Township, NJ",
+   "url": "https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4?ats=pinpointhq",
+   "source": "Simplify internship list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify internship list",
+   "key": "url:https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "company": "Integration Innovation (i3)",
    "title": "Software Engineering Intern",
    "location": "Huntsville, AL",
@@ -39903,6 +41038,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-05",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Medpace",
+   "title": "Software Development Co-op",
+   "location": "Cincinnati, OH",
+   "url": "https://careers.medpace.com/jobs/14082?icims=1&lang=en-us",
+   "source": "Simplify internship list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.medpace.com/jobs/14082",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -40881,45 +42055,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "company": "Sallie Mae",
-   "title": "Software Engineer Intern",
-   "location": "Newark, DE",
-   "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Software-Engineering-Intern_R26_000688",
-   "source": "Simplify internship list",
-   "posted": "2026-11-18",
-   "source_id": "Simplify internship list",
-   "key": "wd:sallie-mae:000688",
-   "score": 53,
-   "tier": "look",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-11-23",
-   "last_seen": "2026-12-08"
-  },
-  {
    "company": "Samsung",
    "title": "Software Development Engineer Intern",
    "location": "Mountain View, CA",
@@ -41396,6 +42531,84 @@
    "posted": "2026-12-07",
    "source_id": "Simplify internship list",
    "key": "gr:8443526",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Smartsheet",
+   "title": "Software Engineer Intern - Find Team",
+   "location": "Bellevue, WA",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665",
+   "source": "Simplify internship list",
+   "posted": "2026-12-07",
+   "source_id": "Simplify internship list",
+   "key": "gr:8460665",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Smartsheet",
+   "title": "Software Engineering Intern - Vsactual",
+   "location": "Bellevue, WA",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
+   "source": "Simplify internship list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify internship list",
+   "key": "gr:8460760",
    "score": 53,
    "tier": "look",
    "parts": {
@@ -43293,13 +44506,50 @@
   },
   {
    "company": "OpenAI",
+   "title": "Technical Sourcer, Applied Engineering Leadership",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/openai/3e3389b0-c723-4500-b154-f329fee00e74",
+   "source": "OpenAI careers",
+   "posted": "2026-12-03",
+   "source_id": "OpenAI",
+   "key": "as:3e3389b0-c723-4500-b154-f329fee00e74",
+   "score": 52,
+   "tier": "look",
+   "parts": {
+    "role": 24,
+    "skills": 9,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [
+    "Machine learning / AI (learning)"
+   ],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "OpenAI",
    "title": "Geotechnical Engineer, Data Center Development",
    "location": "US - Remote",
-   "url": "https://jobs.ashbyhq.com/openai/c389205c-b163-402f-ab8f-674b7f260c9d",
+   "url": "https://jobs.ashbyhq.com/openai/a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9",
    "source": "OpenAI careers",
-   "posted": "2026-11-18",
+   "posted": "2026-12-07",
    "source_id": "OpenAI",
-   "key": "as:c389205c-b163-402f-ab8f-674b7f260c9d",
+   "key": "as:a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9",
    "score": 52,
    "tier": "look",
    "parts": {
@@ -43402,44 +44652,7 @@
    "near": "remote",
    "years": null,
    "has_description": true,
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "OpenAI",
-   "title": "Technical Sourcer, Applied Engineering Leadership",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/openai/3e3389b0-c723-4500-b154-f329fee00e74",
-   "source": "OpenAI careers",
-   "posted": "2026-12-03",
-   "source_id": "OpenAI",
-   "key": "as:3e3389b0-c723-4500-b154-f329fee00e74",
-   "score": 52,
-   "tier": "look",
-   "parts": {
-    "role": 24,
-    "skills": 9,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [
-    "Machine learning / AI (learning)"
-   ],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-03",
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -44532,6 +45745,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-07",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Harvard University",
+   "title": "Data Analyst",
+   "location": "Cambridge, MA",
+   "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017306026",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify New Grad list",
+   "key": "sm:3743990017306026",
+   "score": 51,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -45959,6 +47211,45 @@
    "last_seen": "2026-12-08"
   },
   {
+   "company": "Thorlabs",
+   "title": "Analytics Engineer 1",
+   "location": "Lafayette, CO; Newton, NJ",
+   "url": "https://apply.workable.com/thorlabs/j/40BC2A67B2/apply",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://apply.workable.com/thorlabs/j/40bc2a67b2",
+   "score": 51,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "company": "Thrivent",
    "title": "Associate Investment Data Integrity Analyst",
    "location": "Minneapolis, MN",
@@ -46479,6 +47770,142 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-19",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Bristol Myers Squibb",
+   "title": "Agentic AI & Enterprise Workflow Automation Intern",
+   "location": "Remote in USA; Princeton, NJ",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336",
+   "source": "Simplify internship list",
+   "posted": "2026-12-07",
+   "source_id": "Simplify internship list",
+   "key": "wd:bristolmyerssquibb:r1609336",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 11,
+    "requirements": -5,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "· Currently enrolled in a degree program at one of these levels: Undergraduate; Master’s; PhD.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "· Currently pursuing a degree in informatics, computer science, the sciences or a related technical field",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "· Familiarity with Python (functions, classes, data structures)",
+      "status": "met",
+      "why": "Has: Python"
+     },
+     {
+      "text": "· Basic understanding of REST APIs, HTTP requests and JSON",
+      "status": "met",
+      "why": "Has: Backend / REST APIs (Axum)"
+     },
+     {
+      "text": "· Familiarity with SQL basics and relational databases",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "· Exposure to Git (commits, branches, pull requests)",
+      "status": "missing",
+      "why": "Not on the resume: Git / GitHub"
+     },
+     {
+      "text": "· Clear written communication and strong documentation habits",
+      "status": "soft",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "· Exposure to large language models, prompt engineering or agentic systems",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "· Familiarity with MCP or agent frameworks (e.g., Claude Agent SDK, LangGraph)",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "· Experience with web frameworks or dashboarding tools",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "· Interest in cybersecurity, compliance or process automation",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "· Systems thinking, curiosity, and comfort working in an exploratory environment where requirements change",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Python, REST APIs and JSON, SQL, git, LLMs and agentic AI, Model Context Protocol (MCP), dashboard development (Streamlit), technical documentation",
+      "status": "met",
+      "why": "Has: Python, SQL / databases, Backend / REST APIs (Axum)"
+     },
+     {
+      "text": "We hire for skills and capabilities, not just credentials – if this role excites you, but doesn’t perfectly match your resume, we encourage you to apply anyway.",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 6,
+     "required_met": 3.0,
+     "required_missing": 3,
+     "to_check": 1,
+     "preferred_met": 2,
+     "preferred_total": 2
+    }
+   },
+   "matched": [
+    "Python",
+    "Cryptography / secure apps",
+    "SQL / databases",
+    "Backend / REST APIs (Axum)",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Data structures & algorithms"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "remote",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -53036,117 +54463,6 @@
   {
    "company": "Oscar Health",
    "title": "Associate, Payment Integrity",
-   "location": "Tempe, Arizona, United States",
-   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8448211",
-   "source": "Oscar Health careers",
-   "posted": "2026-12-04",
-   "source_id": "Oscar Health",
-   "key": "gr:8448211",
-   "score": 47,
-   "tier": "look",
-   "parts": {
-    "role": 18,
-    "skills": 22,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "A bachelor's degree or 4+ years of commensurate experience",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "4+ years of experience in claims processing, coding, auditing or health care operations",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "Experience using SQL",
-      "status": "met",
-      "why": "Has: SQL / databases"
-     },
-     {
-      "text": "3+ years of experience working with large data sets using excel or a database language",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "Experience with reimbursement methodologies, provider contract concepts and common claims processing/resolution practices",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "4+ years experience in medical coding",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "Medical coding certification through AAPC (CPC, COC) or AHIMA (CCS, RHIT, RHIA)",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "3+ years experience in a technical role (QA analyst, PM, operations analyst, finance, consulting, industrial engineering) or a process improvement role (Six Sig",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "Experience in a professional healthcare claims organization",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Knowledge management, training, or content development in operational settings",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Process Improvement or Lean Six Sigma training",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 4,
-     "required_met": 2.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "SQL / databases",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Oscar Health",
-   "title": "Associate, Payment Integrity",
    "location": "Remote",
    "url": "https://oscarhealth.com/careers/jobs?gh_jid=8412428",
    "source": "Oscar Health careers",
@@ -53254,6 +54570,117 @@
    ],
    "kind": "full-time",
    "near": "remote",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Oscar Health",
+   "title": "Associate, Payment Integrity",
+   "location": "Tempe, Arizona, United States",
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8448211",
+   "source": "Oscar Health careers",
+   "posted": "2026-12-04",
+   "source_id": "Oscar Health",
+   "key": "gr:8448211",
+   "score": 47,
+   "tier": "look",
+   "parts": {
+    "role": 18,
+    "skills": 22,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "A bachelor's degree or 4+ years of commensurate experience",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "4+ years of experience in claims processing, coding, auditing or health care operations",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "Experience using SQL",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "3+ years of experience working with large data sets using excel or a database language",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "Experience with reimbursement methodologies, provider contract concepts and common claims processing/resolution practices",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "4+ years experience in medical coding",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "Medical coding certification through AAPC (CPC, COC) or AHIMA (CCS, RHIT, RHIA)",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "3+ years experience in a technical role (QA analyst, PM, operations analyst, finance, consulting, industrial engineering) or a process improvement role (Six Sig",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "Experience in a professional healthcare claims organization",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Knowledge management, training, or content development in operational settings",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Process Improvement or Lean Six Sigma training",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 4,
+     "required_met": 2.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 2
+    }
+   },
+   "matched": [
+    "SQL / databases",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
    "years": 4,
    "has_description": true,
    "first_seen": "2026-12-05",
@@ -53870,6 +55297,45 @@
    "last_seen": "2026-12-08"
   },
   {
+   "company": "Axcelis Technologies",
+   "title": "Data Scientist Co-op",
+   "location": "Beverly, MA",
+   "url": "https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184",
+   "source": "Simplify internship list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify internship list",
+   "key": "wd:axcelis:12184",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "company": "Baltimore Aircoil Company",
    "title": "HVAC Applications Engineer Intern",
    "location": "Jessup, MD",
@@ -54062,6 +55528,119 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-20",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Capital One",
+   "title": "Integration Engineer 4 (Email / Proofpoint)",
+   "location": "McLean, VA; Richmond, VA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Integration-Engineer-4--Email---Proofpoint-_R1004847-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-08",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1004847-1",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 24,
+    "skills": 14,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience designing and maintaining cross-platform or cloud integrations",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 3 years of experience automating system configuration or data workflows",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "5+ years of experience working in a cloud-based environment (AWS, Azure, GCP)",
+      "status": "missing",
+      "why": "Experience: asks for 5+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience developing or supporting API-based integrations using scripting or orchestration tools (AWS Lambda, Step Functions, MuleSoft)",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "5+ years of experience with deployment tooling (Jenkins, GitHub, Artifactory)",
+      "status": "missing",
+      "why": "Experience: asks for 5+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience in Agile practices",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "Experience managing identity and access within systems",
+      "status": "partial",
+      "why": "Close: Identity And Access ≈ Cryptography / secure apps"
+     },
+     {
+      "text": "5+ years of experience implementing large-scale integration solutions or data pipelines in cloud environments",
+      "status": "missing",
+      "why": "Experience: asks for 5+ years (new grad)"
+     },
+     {
+      "text": "1+ years of experience configuring and administering enterprise Secure Email Gateways",
+      "status": "partial",
+      "why": "Experience: asks for 1 year; project work may count"
+     },
+     {
+      "text": "Experience developing integration frameworks or reusable components used across multiple teams or applications",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 7
+    }
+   },
+   "matched": [
+    "Full-stack web apps",
+    "Team software project"
+   ],
+   "related": [
+    "Identity And Access (close to Cryptography / secure apps)"
+   ],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "CI/CD",
+    "Agile / Scrum"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -55629,6 +57208,45 @@
    "last_seen": "2026-12-08"
   },
   {
+   "company": "Madison International Realty",
+   "title": "Business Analytics Intern",
+   "location": "NYC",
+   "url": "https://madisonint.bamboohr.com/careers/21/",
+   "source": "Simplify internship list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify internship list",
+   "key": "url:https://madisonint.bamboohr.com/careers/21",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Spring 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "company": "Maersk",
    "title": "Insights & Analytics Intern",
    "location": "Santa Fe Springs, CA",
@@ -55654,6 +57272,45 @@
     {
      "kind": "info",
      "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "Marmon Holdings",
+   "title": "ERP Data Reporting Intern",
+   "location": "Chicago, IL",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1",
+   "source": "Simplify internship list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify internship list",
+   "key": "wd:marmon:jr0000047462-1",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
     },
     {
      "kind": "info",
@@ -55860,6 +57517,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-01",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "National Life",
+   "title": "Data Science Intern - Summer 2027",
+   "location": "Montpelier, VT; Addison, TX",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
+   "source": "Simplify internship list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify internship list",
+   "key": "gr:4489020009",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
@@ -56835,45 +58531,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "company": "Skanska",
-   "title": "Data Intern",
-   "location": "Charlotte, NC",
-   "url": "https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false",
-   "source": "Simplify internship list",
-   "posted": "2026-12-04",
-   "source_id": "Simplify internship list",
-   "key": "url:https://careers-skanska.icims.com/jobs/10788/job",
-   "score": 45,
-   "tier": "look",
-   "parts": {
-    "role": 14,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-05",
    "last_seen": "2026-12-08"
   },
   {
@@ -58530,45 +60187,6 @@
    "last_seen": "2026-12-08"
   },
   {
-   "company": "Consolidated Edison",
-   "title": "Associate – Research & Development",
-   "location": "NYC",
-   "url": "https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000518",
-   "source": "Simplify New Grad list",
-   "posted": "2026-11-24",
-   "source_id": "Simplify New Grad list",
-   "key": "url:https://ejcu.fa.us6.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1033/job/1000518",
-   "score": 43,
-   "tier": "look",
-   "parts": {
-    "role": 6,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-08"
-  },
-  {
    "company": "Cushman & Wakefield",
    "title": "Research Associate - Multiple Teams",
    "location": "Indianapolis, IN; Houston, TX; Nashville, TN; Austin, TX; Chicago, IL; St. Louis, MO; Phoenix, AZ; Denver, CO; Atlanta, GA",
@@ -58886,6 +60504,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-21",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "company": "General Dynamics Mission Systems",
+   "title": "Operations Analyst",
+   "location": "Pittsburgh, PA",
+   "url": "https://careers-gdms.icims.com/jobs/87050/job?mobile=true&needsRedirect=false",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://careers-gdms.icims.com/jobs/87050/job",
+   "score": 43,
+   "tier": "look",
+   "parts": {
+    "role": 6,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
   {
