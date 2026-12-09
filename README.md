@@ -9,11 +9,10 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1130 matches** as of Dec 8, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1160 matches** as of Dec 9, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
-| 100 | Affirm | Software Engineer I, Backend (Continuous Delivery) | Full-time | – | Remote US | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8181183003) |
 | 100 | Affirm | Software Engineer I, Fullstack (Disputes Platform) | Full-time | – | Remote US | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) |
 | 100 | CareSource | Software Engineer Intern | Internship | 3 of 4 | Remote in USA | 2026-11-30 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137) |
 | 100 | FedEx Freight | Full Stack Developer 1 | Full-time | 2 of 2 | Remote in USA | 2026-12-03 | [Apply](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650) |
@@ -25,7 +24,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 97 | NVIDIA | C++ Software Engineer New Grad - Chip Design Tools | Full-time | – | United States | 2026-12-03 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661) |
 | 96 | Coinbase | Software Engineer | Full-time | 3.5 of 4 | Remote - USA | 2026-12-03 | [Apply](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792) |
 | 96 | Roblox | Software Engineer, ROS Open Platform & AI Enablement | Full-time | 3.5 of 4 | San Mateo, CA, United States | 2026-11-10 | [Apply](https://careers.roblox.com/jobs/8356764?gh_jid=8356764) |
-| 95 | Microsoft | Software Engineer - CTJ - Poly | Full-time | 1 of 2 | United States, Washington, Redmond; Unit | 2026-11-23 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557025694) |
+| 95 | Microsoft | Software Engineer - CTJ - POLY | Full-time | 1 of 2 | United States, Maryland, Annapolis Junct | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
 | 94 | OpenAI | Frontend Software Engineer, Dots | Full-time | – | New York City | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981) |
 | 94 | OpenAI | Software Engineer, Full Stack — ChatGPT Voice | Full-time | – | San Francisco | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) |
@@ -35,7 +34,8 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 94 | Robinhood | Software Engineer, Web, Government Products | Full-time | 3 of 3 | Menlo Park, CA; New York, NY | 2026-11-25 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577) |
 | 93 | Affirm | Software Engineer I, Backend (Streaming Infra) | Full-time | – | Remote US | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201469003) |
 | 93 | Affirm | Software Engineer I, Backend | Full-time | – | Remote US | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| 92 | DHI Group | Associate Software Engineer 🆕 | Full-time | 2 of 2 | Des Moines, IA; Remote in USA; Denver, C | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) |
+| 92 | DHI Group | Associate Software Engineer | Full-time | 2 of 2 | Des Moines, IA; Remote in USA; Denver, C | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) |
+| 92 | GitLab | Intermediate Backend Engineer 🆕 | Full-time | 6 of 6 | Remote, Canada; Remote, United States | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) |
 | 92 | Old Republic Title | Associate Developer - C#/.Net | Full-time | 2 of 2 | Orlando, FL | 2026-11-09 | [Apply](https://oldrepublic.wd1.myworkdayjobs.com/oldrepublictitle/job/FL-Orlando-6545-Corporate-Ctr-Blvd/Associate-Developer---C--NET_R-4410) |
 | 92 | OpenAI | Full Stack Software Engineer, Dots for Companies | Full-time | – | San Francisco | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04) |
 <!-- JOBS:END -->
