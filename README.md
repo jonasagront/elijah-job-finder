@@ -9,20 +9,19 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1166 matches** as of Dec 9, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1165 matches** as of Dec 10, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
 | 100 | Affirm | Software Engineer I, Fullstack (Disputes Platform) | Full-time | – | Remote US | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) |
 | 100 | Salesforce | Software Engineering AMTS (College Grad) | Full-time | – | California - San Francisco; California - | 2026-11-11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1) |
 | 100 | Salesforce | Software Engineer New Grad | Full-time | – | Palo Alto, CA; Seattle, WA; Indianapolis | 2026-11-11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047) |
-| 100 | Salesforce | AI Builder New Grad - Emerging Talent 🆕 | Full-time | 3 of 3 | SF; Chicago, IL; NYC | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) |
-| 100 | Salesforce | AI Builder, Emerging Talent 🆕 | Full-time | 3 of 3 | California - San Francisco; Illinois - C | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
+| 100 | Salesforce | AI Builder New Grad - Emerging Talent | Full-time | 3 of 3 | SF; Chicago, IL; NYC | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) |
+| 100 | Salesforce | AI Builder, Emerging Talent | Full-time | 3 of 3 | California - San Francisco; Illinois - C | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
 | 97 | Leidos | Software Developer - EO/IR System Algorithm Development | Full-time | 2.5 of 3 | Huntsville, AL | 2026-12-04 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Developer---EO-IR-System-Algorithm-Development_R-00198228) |
 | 97 | NVIDIA | C++ Software Engineer New Grad - Chip Design Tools | Full-time | – | United States | 2026-12-03 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661) |
 | 96 | Coinbase | Software Engineer | Full-time | 3.5 of 4 | Remote - USA | 2026-12-03 | [Apply](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792) |
 | 96 | Roblox | Software Engineer, ROS Open Platform & AI Enablement | Full-time | 3.5 of 4 | San Mateo, CA, United States | 2026-11-10 | [Apply](https://careers.roblox.com/jobs/8356764?gh_jid=8356764) |
-| 95 | Microsoft | Software Engineer - CTJ - POLY | Full-time | 1 of 2 | United States, Maryland, Annapolis Junct | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
 | 94 | OpenAI | Frontend Software Engineer, Dots | Full-time | – | New York City | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981) |
 | 94 | OpenAI | Software Engineer, Full Stack — ChatGPT Voice | Full-time | – | San Francisco | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) |
@@ -33,11 +32,12 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 93 | Affirm | Software Engineer I, Backend (Streaming Infra) | Full-time | – | Remote US | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201469003) |
 | 93 | Affirm | Software Engineer I, Backend | Full-time | – | Remote US | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
 | 92 | DHI Group | Associate Software Engineer | Full-time | 2 of 2 | Des Moines, IA; Remote in USA; Denver, C | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) |
-| 92 | GitLab | Intermediate Backend Engineer 🆕 | Full-time | 6 of 6 | Remote, Canada; Remote, United States | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) |
-| 92 | Old Republic Title | Associate Developer - C#/.Net | Full-time | 2 of 2 | Orlando, FL | 2026-11-09 | [Apply](https://oldrepublic.wd1.myworkdayjobs.com/oldrepublictitle/job/FL-Orlando-6545-Corporate-Ctr-Blvd/Associate-Developer---C--NET_R-4410) |
+| 92 | GitLab | Intermediate Backend Engineer | Full-time | 6 of 6 | Remote, Canada; Remote, United States | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) |
 | 92 | OpenAI | Full Stack Software Engineer, Dots for Companies | Full-time | – | San Francisco | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04) |
 | 92 | Supabase | Developer Relations Engineer | Full-time | 1 of 1 | Remote, Global | 2026-11-11 | [Apply](https://jobs.ashbyhq.com/supabase/26f7817d-ca92-4094-a2b5-f22e07a218c4) |
-| 91 | Anthropic | GTM Support & Automation Analyst 🆕 | Full-time | – | San Francisco, CA | New York City, NY; S | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5448733008) |
+| 91 | Anthropic | GTM Support & Automation Analyst | Full-time | – | San Francisco, CA | New York City, NY; S | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5448733008) |
+| 91 | Notion | Software Engineer, Collections Infra | Full-time | 3 of 3 | San Francisco, California | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/notion/0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f) |
+| 91 | Verkada | Backend Engineer - Connectivity | Full-time | 2.5 of 4 | San Mateo, CA United States | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5296748007) |
 <!-- JOBS:END -->
 
 ---
