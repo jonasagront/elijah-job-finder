@@ -9,7 +9,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1115 matches** as of Dec 12, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1081 matches** as of Dec 13, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -25,11 +25,11 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 94 | OpenAI | Software Engineer, Full Stack — ChatGPT Voice | Full-time | – | San Francisco | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) |
 | 94 | OpenAI | Full Stack Software Engineer, ChatGPT Finances | Full-time | – | San Francisco | 2026-11-13 | [Apply](https://jobs.ashbyhq.com/openai/26cfb873-f30a-4a13-b7b6-52833ea48ec9) |
 | 94 | OpenAI | Applied AI Engineer, Mid-Market Enterprise | Full-time | – | San Francisco | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4) |
-| 94 | OpenAI | Software Engineer, Workplace Systems 🆕 | Full-time | – | Mountain View | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f) |
+| 94 | OpenAI | Software Engineer, Workplace Systems | Full-time | – | Mountain View | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f) |
 | 94 | Reddit | Full-Stack Software Engineer, Signals | Full-time | 4 of 4 | Remote - United States | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8415139) |
 | 94 | Robinhood | Software Engineer, Web, Government Products | Full-time | 3 of 3 | Menlo Park, CA; New York, NY | 2026-11-25 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577) |
 | 93 | Affirm | Software Engineer I, Backend | Full-time | – | Remote US | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| 93 | Salesforce | Research Scientist - Salesforce AI Research 🆕 | Full-time | – | California - Palo Alto; California - San | 2026-12-11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR365307-1) |
+| 93 | Salesforce | Research Scientist - Salesforce AI Research | Full-time | – | California - Palo Alto; California - San | 2026-12-11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR365307-1) |
 | 92 | DHI Group | Associate Software Engineer | Full-time | 2 of 2 | Des Moines, IA; Remote in USA; Denver, C | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) |
 | 92 | GitLab | Intermediate Backend Engineer | Full-time | 6 of 6 | Remote, Canada; Remote, United States | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) |
 | 92 | OpenAI | Full Stack Software Engineer, Dots for Companies | Full-time | – | San Francisco | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04) |
@@ -37,7 +37,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 91 | Notion | Software Engineer, Collections Infra | Full-time | 3 of 3 | San Francisco, California | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/notion/0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f) |
 | 91 | Verkada | Backend Engineer - Connectivity | Full-time | 2.5 of 4 | San Mateo, CA United States | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5296748007) |
 | 90 | Cloudflare | Security Research Analyst, WAF Managed Rules | Full-time | 6 of 6 | Hybrid | 2026-12-07 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8457916?gh_jid=8457916) |
-| 90 | Justworks | Associate GTM Engineer | Full-time | 3 of 3 | New York, New York | 2026-11-12 | [Apply](https://boards.greenhouse.io/justworks/jobs/8383270?gh_jid=8383270) |
+| 90 | Microsoft | Software Engineer 2 (Frontend Focused, Full-Stack) - CoreAI | Full-time | 0 of 1 | United States, Washington, Redmond | 2026-12-03 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114471) |
 <!-- JOBS:END -->
 
 ---
