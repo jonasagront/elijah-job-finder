@@ -9,13 +9,12 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1081 matches** as of Dec 13, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1046 matches** as of Dec 14, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
 | 100 | Salesforce | AI Builder New Grad - Emerging Talent | Full-time | 3 of 3 | SF; Chicago, IL; NYC | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) |
 | 100 | Salesforce | AI Builder, Emerging Talent | Full-time | 3 of 3 | California - San Francisco; Illinois - C | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
-| 100 | Visa | Software Engineer - Agentic Developer | Full-time | 1 of 1 | Denver, CO | 2026-11-23 | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W) |
 | 97 | Leidos | Software Developer - EO/IR System Algorithm Development | Full-time | 2.5 of 3 | Huntsville, AL | 2026-12-04 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Developer---EO-IR-System-Algorithm-Development_R-00198228) |
 | 96 | Coinbase | Software Engineer | Full-time | 3.5 of 4 | Remote - USA | 2026-12-03 | [Apply](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792) |
 | 95 | AeroVironment | Software Quality Assurance Engineering Intern | Internship | 3 of 5 | Melbourne, FL | 2026-12-10 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) |
@@ -23,13 +22,11 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
 | 94 | OpenAI | Frontend Software Engineer, Dots | Full-time | – | New York City | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981) |
 | 94 | OpenAI | Software Engineer, Full Stack — ChatGPT Voice | Full-time | – | San Francisco | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) |
-| 94 | OpenAI | Full Stack Software Engineer, ChatGPT Finances | Full-time | – | San Francisco | 2026-11-13 | [Apply](https://jobs.ashbyhq.com/openai/26cfb873-f30a-4a13-b7b6-52833ea48ec9) |
 | 94 | OpenAI | Applied AI Engineer, Mid-Market Enterprise | Full-time | – | San Francisco | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4) |
 | 94 | OpenAI | Software Engineer, Workplace Systems | Full-time | – | Mountain View | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f) |
 | 94 | Reddit | Full-Stack Software Engineer, Signals | Full-time | 4 of 4 | Remote - United States | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8415139) |
 | 94 | Robinhood | Software Engineer, Web, Government Products | Full-time | 3 of 3 | Menlo Park, CA; New York, NY | 2026-11-25 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577) |
 | 93 | Affirm | Software Engineer I, Backend | Full-time | – | Remote US | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| 93 | Salesforce | Research Scientist - Salesforce AI Research | Full-time | – | California - Palo Alto; California - San | 2026-12-11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR365307-1) |
 | 92 | DHI Group | Associate Software Engineer | Full-time | 2 of 2 | Des Moines, IA; Remote in USA; Denver, C | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) |
 | 92 | GitLab | Intermediate Backend Engineer | Full-time | 6 of 6 | Remote, Canada; Remote, United States | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) |
 | 92 | OpenAI | Full Stack Software Engineer, Dots for Companies | Full-time | – | San Francisco | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04) |
@@ -38,6 +35,9 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 91 | Verkada | Backend Engineer - Connectivity | Full-time | 2.5 of 4 | San Mateo, CA United States | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5296748007) |
 | 90 | Cloudflare | Security Research Analyst, WAF Managed Rules | Full-time | 6 of 6 | Hybrid | 2026-12-07 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8457916?gh_jid=8457916) |
 | 90 | Microsoft | Software Engineer 2 (Frontend Focused, Full-Stack) - CoreAI | Full-time | 0 of 1 | United States, Washington, Redmond | 2026-12-03 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114471) |
+| 90 | Supabase | Software Engineer - Spark (APAC) | Full-time | – | Remote, APAC | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113) |
+| 89 | Anthropic | Web Designer | Full-time | 3 of 3 | San Francisco, CA | New York City, NY | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5503196008) |
+| 88 | Motorola Solutions | Web Interface Software Engineer | Full-time | 0.5 of 1 | LA | 2026-11-18 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Web-Interface-Software-Engineer_R70910) |
 <!-- JOBS:END -->
 
 ---
