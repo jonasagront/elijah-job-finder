@@ -9,7 +9,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1141 matches** as of Dec 16, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1129 matches** as of Dec 16, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -24,7 +24,6 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 95 | AeroVironment | Software Quality Assurance Engineering Intern | Internship | 3 of 5 | Melbourne, FL | 2026-12-10 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) |
 | 95 | Leidos | Software Developer | Full-time | 3 of 4 | Eagan, MN | 2026-12-14 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173) |
 | 95 | Microsoft | Software Engineer - CTJ - Poly 🆕 | Full-time | 1 of 2 | United States, Washington, Redmond; Unit | 2026-12-15 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557025694) |
-| 95 | Microsoft | Software Engineer - CTJ - POLY | Full-time | 1 of 2 | United States, Maryland, Annapolis Junct | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | 95 | Roblox | [2027] Security Software Engineer, Early Career 🆕 | Full-time | 3.5 of 4 | San Mateo, CA, United States | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
 | 94 | OpenAI | Software Engineer, Youth Well-Being 🆕 | Full-time | – | San Francisco | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f) |
@@ -38,6 +37,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 92 | DHI Group | Associate Software Engineer | Full-time | 2 of 2 | Des Moines, IA; Remote in USA; Denver, C | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) |
 | 92 | GitLab | Intermediate Backend Engineer | Full-time | 6 of 6 | Remote, Canada; Remote, United States | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) |
 | 92 | OpenAI | Full Stack Software Engineer, Dots for Companies | Full-time | – | San Francisco | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04) |
+| 91 | Anthropic | GTM Support & Automation Analyst | Full-time | – | San Francisco, CA | New York City, NY; S | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5448733008) |
 <!-- JOBS:END -->
 
 ---
