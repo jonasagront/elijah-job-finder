@@ -9,24 +9,26 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1192 matches** as of Dec 17, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1155 matches** as of Dec 18, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
-| 100 | Capital One | Associate, Data Scientist - US Card 🆕 | Full-time | 1 of 1 | McLean, VA | 2026-12-17 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1) |
-| 100 | Gauntlet Networks | Software Engineer – Early Career 🆕 | Full-time | 6 of 6 | SF; LA; Remote in USA; NYC; Remote in Ca | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
+| 100 | Capital One | Associate, Data Scientist - US Card | Full-time | 1 of 1 | McLean, VA | 2026-12-17 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1) |
+| 100 | Gauntlet Networks | Software Engineer – Early Career | Full-time | 6 of 6 | SF; LA; Remote in USA; NYC; Remote in Ca | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
 | 100 | Impiricus | Software Engineer | Full-time | 4 of 4 | Remote in USA; NYC; Atlanta, GA | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) |
+| 100 | Microsoft | Software Engineer IDNA 🆕 | Full-time | 1 of 1 | United States, Washington, Redmond | 2026-12-17 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556932425) |
 | 100 | Salesforce | AI Builder New Grad - Emerging Talent | Full-time | 3 of 3 | SF; Chicago, IL; NYC | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) |
 | 100 | Salesforce | AI Builder, Emerging Talent | Full-time | 3 of 3 | California - San Francisco; Illinois - C | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
 | 100 | Snap | Software Engineer 3 - Augmented Reality | Full-time | 1.5 of 2 | SF; LA; Sunnyvale, CA | 2026-12-11 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766) |
 | 99 | Roblox | [2027] Machine Learning Engineer, Early Career | Full-time | – | San Mateo, CA, United States | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
 | 97 | Leidos | Software Developer - EO/IR System Algorithm Development | Full-time | 2.5 of 3 | Huntsville, AL | 2026-12-04 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Developer---EO-IR-System-Algorithm-Development_R-00198228) |
 | 96 | Coinbase | Software Engineer | Full-time | 3.5 of 4 | Remote - USA | 2026-12-03 | [Apply](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792) |
-| 96 | Evio | Associate AI Software Engineer 🆕 | Full-time | – | Remote in USA | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/evio/jobs/4765515005) |
+| 96 | Evio | Associate AI Software Engineer | Full-time | – | Remote in USA | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/evio/jobs/4765515005) |
 | 96 | MongoDB | Software Engineer 2, Atlas Growth Partner Integrations | Full-time | 2.5 of 3 | New York City | 2026-12-15 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8383896) |
 | 95 | AeroVironment | Software Quality Assurance Engineering Intern | Internship | 3 of 5 | Melbourne, FL | 2026-12-10 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) |
 | 95 | Leidos | Software Developer | Full-time | 3 of 4 | Eagan, MN | 2026-12-14 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173) |
 | 95 | Microsoft | Software Engineer - CTJ - Poly | Full-time | 1 of 2 | United States, Washington, Redmond; Unit | 2026-12-15 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557025694) |
+| 95 | Microsoft | Software Engineer - CTJ - POLY | Full-time | 1 of 2 | United States, Maryland, Annapolis Junct | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | 95 | Roblox | [2027] Security Software Engineer, Early Career | Full-time | 3.5 of 4 | San Mateo, CA, United States | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | 95 | Vermeer | IT Software Engineer | Full-time | 5 of 6 | Remote in USA | 2026-12-15 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) |
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
@@ -36,8 +38,6 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 94 | OpenAI | Applied AI Engineer, Mid-Market Enterprise | Full-time | – | San Francisco | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4) |
 | 94 | OpenAI | Software Engineer, Workplace Systems | Full-time | – | Mountain View | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f) |
 | 94 | Reddit | Full-Stack Software Engineer, Signals | Full-time | 4 of 4 | Remote - United States | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8415139) |
-| 94 | Robinhood | Software Engineer, Web, Government Products | Full-time | 3 of 3 | Menlo Park, CA; New York, NY | 2026-11-25 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577) |
-| 93 | Affirm | Software Engineer I, Backend | Full-time | – | Remote US | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
 <!-- JOBS:END -->
 
 ---
