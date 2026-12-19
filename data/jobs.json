@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:03:51+00:00",
+ "updated": "2026-12-19T11:57:39+00:00",
  "jobs": [
   {
    "company": "Anthropic",
@@ -378,6 +378,142 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-16",
+   "last_seen": "2026-12-19"
+  },
+  {
+   "company": "Mastercard",
+   "title": "Software Engineer 1",
+   "location": "O'Fallon, MO",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-18",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:mastercard:r-296725",
+   "score": 100,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Strong understanding of programming fundamentals, data structures, algorithms, and object-oriented design concepts.",
+      "status": "check",
+      "why": "Coursework: Data structures & algorithms (check his classes)"
+     },
+     {
+      "text": "Knowledge of software design principles and the ability to develop maintainable, scalable, and reusable software solutions.",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Understanding common architectural concepts and patterns such as layered architectures, microservices, event-driven systems, and distributed applications.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Working knowledge of Java, Golang, Kotlin, C#, or similar programming languages.",
+      "status": "met",
+      "why": "Has: Java"
+     },
+     {
+      "text": "Familiarity with Spring Boot, Spring, Hibernate, or similar frameworks.",
+      "status": "partial",
+      "why": "Close: Spring ≈ Backend / REST APIs (Axum)"
+     },
+     {
+      "text": "Understanding REST APIs, microservices, relational databases, SQL, and software testing practices.",
+      "status": "met",
+      "why": "Has: SQL / databases, Backend / REST APIs (Axum)"
+     },
+     {
+      "text": "Familiarity with unit testing frameworks and automated testing methodologies.",
+      "status": "check",
+      "why": "Coursework: Testing (unit / integration) (check his classes)"
+     },
+     {
+      "text": "Familiarity with Git, CI/CD pipelines, cloud platforms, DevOps practices, and Agile software development methodologies.",
+      "status": "check",
+      "why": "Coursework: Git / GitHub, Cloud (AWS / Azure / GCP) (check his classes)"
+     },
+     {
+      "text": "Basic understanding of application performance, scalability, monitoring, and observability concepts.",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Understanding troubleshooting methodologies, root cause analysis, and problem-solving techniques.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Basic understanding of secure coding principles, OWASP guidelines, and application security best practices.",
+      "status": "met",
+      "why": "Has: Cryptography / secure apps"
+     },
+     {
+      "text": "Strong analytical thinking, problem-solving, communication, collaboration, and continuous learning skills.",
+      "status": "met",
+      "why": "Has: Team software project"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Bachelor's degree in computer science, engineering, information technology, or a related field, or equivalent practical experience in Software Development throu",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "Exposure to JavaScript, Angular, or similar front-end technologies is a plus.",
+      "status": "met",
+      "why": "Has: React / frontend UI, TypeScript / JavaScript"
+     }
+    ],
+    "summary": {
+     "required_checked": 5,
+     "required_met": 4.5,
+     "required_missing": 0,
+     "to_check": 5,
+     "preferred_met": 2,
+     "preferred_total": 2
+    }
+   },
+   "matched": [
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Cryptography / secure apps",
+    "Java",
+    "SQL / databases",
+    "Backend / REST APIs (Axum)",
+    "Team software project"
+   ],
+   "related": [
+    "Golang (close to Rust)"
+   ],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "C# / .NET",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Data structures & algorithms",
+    "Agile / Scrum"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-18",
    "last_seen": "2026-12-19"
   },
   {
@@ -14993,45 +15129,6 @@
    "last_seen": "2026-12-19"
   },
   {
-   "company": "Mastercard",
-   "title": "Software Engineer 1",
-   "location": "O'Fallon, MO",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-18",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:mastercard:r-296725",
-   "score": 65,
-   "tier": "good",
-   "parts": {
-    "role": 28,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19"
-  },
-  {
    "company": "Microsoft",
    "title": "Software Engineer",
    "location": "United States",
@@ -16776,49 +16873,6 @@
    "last_seen": "2026-12-19"
   },
   {
-   "company": "EUROPEAN DYNAMICS",
-   "title": "Junior Java Web Developer with German",
-   "location": "Remote in Finland; Remote in Poland; Remote in Portugal; Remote in Russia; Remote in Czechia; Remote in Slovenia; Remote in Germany; Remote in Belgium; Remote in North Macedonia; Remote in Norway; Remote in Slovakia; Remote in Belarus; Remote in Iceland; Remote in Monaco; Remote in Guernsey; Remote in Jersey; Remote in UK; Remote in Ireland; Remote in Ukraine; Remote in Greece; Remote in Faroe Islands; Remote in Andorra; Remote in Netherlands; Remote in Svalbard and Jan Mayen; Remote in Liechtenstein; Remote in Hungary; Remote in San Marino; Remote in Holy See (Vatican City State); Remote in Bulgaria; Remote in Denmark; Remote in Malta; Remote in Albania; Remote in Serbia; Remote in Moldova; Remote in Isle of Man; Remote in Spain; Remote in Luxembourg; Remote in Sweden; Remote in Switzerland; Remote in Åland Islands; Remote in Gibraltar; Remote in Croatia; Remote in Montenegro; Remote in Romania; Remote in Latvia; Remote in Bosnia and Herzegovina; Remote in Austria; Remote in Italy; Remote in Lithuania; Remote in Estonia; Remote in France",
-   "url": "https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-14",
-   "source_id": "Simplify New Grad list",
-   "key": "url:https://apply.workable.com/european-dynamics/j/fb5feab4d8",
-   "score": 63,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Remote"
-    },
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "remote",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
-  },
-  {
    "company": "EXL",
    "title": "Junior Software Developer",
    "location": "Remote in USA",
@@ -17123,6 +17177,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-21",
+   "last_seen": "2026-12-19"
+  },
+  {
+   "company": "General Dynamics Information Technology",
+   "title": "AI Engineer Associate",
+   "location": "Falls Church, VA",
+   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-19",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:gdit:rq232954-1",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-19",
    "last_seen": "2026-12-19"
   },
   {
@@ -18413,45 +18506,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-19"
-  },
-  {
-   "company": "Northrop Grumman",
-   "title": "Associate Software Systems Engineer - Engineering Knowledge Systems",
-   "location": "Linthicum Heights, MD",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-14",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:ngc:r10264117",
-   "score": 63,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-15",
    "last_seen": "2026-12-19"
   },
   {
@@ -19818,45 +19872,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19"
-  },
-  {
-   "company": "Tyson Foods",
-   "title": "Data Engineer 1",
-   "location": "Springdale, AR",
-   "url": "https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-17",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:tysonfoods:r0501358",
-   "score": 63,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-18",
    "last_seen": "2026-12-19"
   },
   {
@@ -24852,12 +24867,12 @@
   {
    "company": "STR",
    "title": "Software Engineer",
-   "location": "Arlington County, Arlington, VA",
-   "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727237006",
+   "location": "Woburn, MA",
+   "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727235006",
    "source": "Simplify New Grad list",
    "posted": "2026-11-20",
    "source_id": "Simplify New Grad list",
-   "key": "gr:4727237006",
+   "key": "gr:4727235006",
    "score": 59,
    "tier": "good",
    "parts": {
@@ -24885,7 +24900,7 @@
    "near": "",
    "years": null,
    "has_description": false,
-   "first_seen": "2026-11-21",
+   "first_seen": "2026-12-19",
    "last_seen": "2026-12-19"
   },
   {
@@ -33029,6 +33044,45 @@
    "posted": "2026-12-18",
    "source_id": "Simplify internship list",
    "key": "url:https://www.tesla.com/careers/search/job/293388",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  {
+   "company": "Tesla",
+   "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+   "location": "Palo Alto, CA",
+   "url": "https://www.tesla.com/careers/search/job/293527",
+   "source": "Simplify internship list",
+   "posted": "2026-12-19",
+   "source_id": "Simplify internship list",
+   "key": "url:https://www.tesla.com/careers/search/job/293527",
    "score": 57,
    "tier": "good",
    "parts": {
@@ -50450,6 +50504,45 @@
    "last_seen": "2026-12-19"
   },
   {
+   "company": "JP Morgan Chase",
+   "title": "Market Risk Time Series Analytics Analyst",
+   "location": "Jersey City, NJ",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-19",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://jpmc.fa.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1001/job/210817076",
+   "score": 51,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  {
    "company": "Kiss Products",
    "title": "Category Data Analyst",
    "location": "Port Washington, NY",
@@ -56998,45 +57091,6 @@
    "last_seen": "2026-12-19"
   },
   {
-   "company": "Propio Language Services",
-   "title": "Data Analytics Intern",
-   "location": "Overland Park, KS",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158",
-   "source": "Simplify internship list",
-   "posted": "2026-12-09",
-   "source_id": "Simplify internship list",
-   "key": "url:https://recruiting.paylocity.com/recruiting/jobs/details/4527158",
-   "score": 49,
-   "tier": "look",
-   "parts": {
-    "role": 18,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
-  },
-  {
    "company": "RTX",
    "title": "Statistics & Data Analytics Intern",
    "location": "East Hartford, CT",
@@ -57905,12 +57959,12 @@
   {
    "company": "Oscar Health",
    "title": "Associate, Payment Integrity",
-   "location": "New York, New York, United States",
-   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8394175",
+   "location": "Tempe, Arizona, United States",
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8448211",
    "source": "Oscar Health careers",
-   "posted": "2026-11-23",
+   "posted": "2026-12-04",
    "source_id": "Oscar Health",
-   "key": "gr:8394175",
+   "key": "gr:8448211",
    "score": 47,
    "tier": "look",
    "parts": {
@@ -58016,12 +58070,12 @@
   {
    "company": "Oscar Health",
    "title": "Associate, Payment Integrity",
-   "location": "Tempe, Arizona, United States",
-   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8448211",
+   "location": "New York, New York, United States",
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8394175",
    "source": "Oscar Health careers",
-   "posted": "2026-12-04",
+   "posted": "2026-11-23",
    "source_id": "Oscar Health",
-   "key": "gr:8448211",
+   "key": "gr:8394175",
    "score": 47,
    "tier": "look",
    "parts": {
@@ -64048,45 +64102,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-19"
-  },
-  {
-   "company": "Clemson University",
-   "title": "Business Intelligence Analyst",
-   "location": "Clemson, SC",
-   "url": "https://clemson.wd12.myworkdayjobs.com/Clemson_Careers/job/CLEMSON-SC/Business-Intelligence-Analyst_JR-11208",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-16",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:clemson:jr-11208",
-   "score": 43,
-   "tier": "look",
-   "parts": {
-    "role": 6,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-17",
    "last_seen": "2026-12-19"
   },
   {

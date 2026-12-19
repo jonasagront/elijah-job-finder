@@ -9,13 +9,14 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1172 matches** as of Dec 19, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1170 matches** as of Dec 19, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
 | 100 | Anthropic | Associate Applied AI, Rotational Program | Full-time | 1 of 1 | San Francisco, CA | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) |
 | 100 | Gauntlet Networks | Software Engineer – Early Career | Full-time | 6 of 6 | SF; LA; Remote in USA; NYC; Remote in Ca | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
 | 100 | Impiricus | Software Engineer | Full-time | 4 of 4 | Remote in USA; NYC; Atlanta, GA | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) |
+| 100 | Mastercard | Software Engineer 1 | Full-time | 4.5 of 5 | O'Fallon, MO | 2026-12-18 | [Apply](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725) |
 | 100 | Microsoft | Software Engineer IDNA | Full-time | 1 of 1 | United States, Washington, Redmond | 2026-12-17 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556932425) |
 | 100 | Salesforce | AI Builder New Grad - Emerging Talent | Full-time | 3 of 3 | SF; Chicago, IL; NYC | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) |
 | 100 | Salesforce | AI Builder, Emerging Talent | Full-time | 3 of 3 | California - San Francisco; Illinois - C | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
@@ -37,7 +38,6 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 94 | OpenAI | Software Engineer, Full Stack — ChatGPT Voice | Full-time | – | San Francisco | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) |
 | 94 | OpenAI | Applied AI Engineer, Mid-Market Enterprise | Full-time | – | San Francisco | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4) |
 | 94 | OpenAI | Software Engineer, Workplace Systems | Full-time | – | Mountain View | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f) |
-| 94 | Reddit | Full-Stack Software Engineer, Signals | Full-time | 4 of 4 | Remote - United States | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8415139) |
 <!-- JOBS:END -->
 
 ---
