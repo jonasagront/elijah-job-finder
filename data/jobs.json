@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:58:50+00:00",
+ "updated": "2026-12-19T21:13:13+00:00",
  "jobs": [
   {
    "company": "Anthropic",
@@ -50968,45 +50968,6 @@
    "last_seen": "2026-12-19"
   },
   {
-   "company": "NewsBreak",
-   "title": "Data Infra Engineer New Grad",
-   "location": "Mountain View, CA",
-   "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4735080006",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-09",
-   "source_id": "Simplify New Grad list",
-   "key": "gr:4735080006",
-   "score": 51,
-   "tier": "look",
-   "parts": {
-    "role": 14,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-19"
-  },
-  {
    "company": "Northwestern Medicine",
    "title": "Analytics Support Analyst",
    "location": "Chicago, IL",
@@ -52021,6 +51982,114 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-11",
+   "last_seen": "2026-12-19"
+  },
+  {
+   "company": "Biogen",
+   "title": "Real World Data Analytics Intern",
+   "location": "Remote in USA",
+   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
+   "source": "Simplify internship list",
+   "posted": "2026-12-18",
+   "source_id": "Simplify internship list",
+   "key": "wd:biibhr:req24750",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 36,
+    "skills": 27,
+    "eligibility": 11,
+    "requirements": -5,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Interest in working within the biotechnology / healthcare industry",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Strong coding skills (preferably SQL, Python, SAS, or R).",
+      "status": "met",
+      "why": "Has: Python, SQL / databases"
+     },
+     {
+      "text": "Ability to clean, manipulate, and then translate big datasets into business insights.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Prefer experience with using computing platforms like Databricks.",
+      "status": "missing",
+      "why": "Not on the resume: Spark / big data"
+     },
+     {
+      "text": "Experience with study design, observational data and data analysis.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Comfortable experimenting with AI tools in a responsible manner.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Curious, adaptable and eager to learn new skills in a cross-disciplinary environment.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Currently enrolled in a Bachelors (junior or senior year), Masters, or PhD program.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Majoring in Data Science, Biostatistics, Epidemiology, Computer Science, Engineering, or other related fields.",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     }
+    ],
+    "preferred": [],
+    "summary": {
+     "required_checked": 5,
+     "required_met": 3.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 0
+    }
+   },
+   "matched": [
+    "Python",
+    "SQL / databases",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Spark / big data",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "remote",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-18",
    "last_seen": "2026-12-19"
   },
   {
@@ -55953,49 +56022,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-19"
-  },
-  {
-   "company": "Biogen",
-   "title": "Real World Data Analytics Intern",
-   "location": "Remote in USA",
-   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
-   "source": "Simplify internship list",
-   "posted": "2026-12-18",
-   "source_id": "Simplify internship list",
-   "key": "wd:biibhr:req24750",
-   "score": 49,
-   "tier": "look",
-   "parts": {
-    "role": 18,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Remote"
-    },
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "remote",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-18",
    "last_seen": "2026-12-19"
   },
   {
