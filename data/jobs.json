@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:17:16+00:00",
+ "updated": "2026-12-20T21:31:33+00:00",
  "jobs": [
   {
    "company": "Anthropic",
@@ -1724,6 +1724,143 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-18",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Software Engineer - CTJ - POLY",
+   "location": "United States, Maryland, Annapolis Junction",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+   "source": "Microsoft careers",
+   "posted": "2026-12-04",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557113844",
+   "score": 95,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 25,
+    "requirements": -5,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree in Computer Science, or related technical discipline with proven experience coding in languages including, but not limited to, C, C++, C#, Jav",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "OR equivalent experience.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "The successful candidate must have an active U.S. Government Top Secret Clearance with access to Sensitive Compartmented Information (SCI) based on a Single Sco",
+      "status": "missing",
+      "why": "Needs a clearance you'd already have to hold"
+     },
+     {
+      "text": "Clearance Verification: This position requires successful verification of the stated security clearance to meet federal government customer requirements. You wi",
+      "status": "check",
+      "why": "U.S. citizenship / U.S. person (set us_citizen in profile.toml)"
+     },
+     {
+      "text": "Microsoft Cloud Background Check: This position will be required to pass the Microsoft Cloud background check upon hire/transfer and every two years thereafter.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Citizenship & Citizenship Verification: This position requires verification of U.S. citizenship due to citizenship-based legal restrictions. Specifically, this ",
+      "status": "check",
+      "why": "U.S. citizenship / U.S. person (set us_citizen in profile.toml)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Experience working on large-scale distributed services with on-call responsibilities.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "4+ years of experience with PowerShell, C#, or C++ (or similar tech)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "Understanding and experience with CI/CD concepts, including Azure DevOps and GitHub (or similar tech)",
+      "status": "missing",
+      "why": "Not on the resume: Git / GitHub, Cloud (AWS / Azure / GCP), CI/CD"
+     },
+     {
+      "text": "Ability to build and influence broadly towards common goals and priorities.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Ownership of end-to-end project lifecycle with solid project management and communication skills.",
+      "status": "met",
+      "why": "Has: Customer service / communication"
+     },
+     {
+      "text": "Ability to thrive with the ambiguity associated with working in a fast-paced and changing environment.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Demonstrated communication skills and ability to collaborate in a multi-disciplinary team consisting of Software Engineers, Program Managers, Security Researche",
+      "status": "met",
+      "why": "Has: Team software project, Customer service / communication"
+     }
+    ],
+    "summary": {
+     "required_checked": 2,
+     "required_met": 1.0,
+     "required_missing": 1,
+     "to_check": 2,
+     "preferred_met": 2,
+     "preferred_total": 4
+    }
+   },
+   "matched": [
+    "Python",
+    "TypeScript / JavaScript",
+    "Cryptography / secure apps",
+    "Java",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [
+    "C++ (close to Rust)"
+   ],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "C# / .NET",
+    "CI/CD"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "U.S. person / ITAR",
+     "id": "citizen"
+    },
+    {
+     "kind": "info",
+     "label": "Clearance",
+     "id": "clearance"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-20"
   },
   {
@@ -14948,45 +15085,6 @@
   },
   {
    "company": "Microsoft",
-   "title": "Software Engineer",
-   "location": "Annapolis Junction, MD",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-04",
-   "source_id": "Simplify New Grad list",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557113844",
-   "score": 65,
-   "tier": "good",
-   "parts": {
-    "role": 28,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-20"
-  },
-  {
-   "company": "Microsoft",
    "title": "Software Engineering - CoreAI",
    "location": "United States",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
@@ -20448,80 +20546,6 @@
    "has_description": true,
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Digital Security Engineer",
-   "location": "United States, Multiple Locations, Multiple Locations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557136849",
-   "source": "Microsoft careers",
-   "posted": "2026-12-14",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557136849",
-   "score": 62,
-   "tier": "good",
-   "parts": {
-    "role": 34,
-    "skills": 9,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree in Computer Science, Information Technology, Engineering or related field AND 4+ years technical pre-sales or technical consulting experience ",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Bachelor's Degree in Computer Science, Information Technology, Engineering or related field AND 8+ years technical pre-sales or technical consulting experience ",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "4+ years experience with cloud and hybrid, or on premises infrastructures, architecture designs, migrations, industry standards, and/or technology management.",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "Certification in relevant (Microsoft or industry) technologies or disciplines (e.g., Microsoft Office 365; Power BI; Azure Administrator, Architecture, and Deve",
-      "status": "missing",
-      "why": "Not on the resume: Cloud (AWS / Azure / GCP), Tableau / Power BI"
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 1.0,
-     "required_missing": 0,
-     "to_check": 0,
-     "preferred_met": 1,
-     "preferred_total": 3
-    }
-   },
-   "matched": [
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Tableau / Power BI"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20"
   },
   {
    "company": "OpenAI",
@@ -27035,84 +27059,6 @@
    "posted": "2026-12-15",
    "source_id": "Simplify internship list",
    "key": "url:https://www.metacareers.com/jobs/1209043004893414",
-   "score": 58,
-   "tier": "good",
-   "parts": {
-    "role": 28,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 58
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Software Engineer Intern - CoreAI",
-   "location": "SF; Redmond, WA; NYC",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-   "source": "Simplify internship list",
-   "posted": "2026-12-07",
-   "source_id": "Simplify internship list",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557114913",
-   "score": 58,
-   "tier": "good",
-   "parts": {
-    "role": 28,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 58
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-20"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI GPU Optimization for Inference",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
-   "source": "Simplify internship list",
-   "posted": "2026-12-15",
-   "source_id": "Simplify internship list",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557138831",
    "score": 58,
    "tier": "good",
    "parts": {
@@ -40644,45 +40590,6 @@
    "last_seen": "2026-12-20"
   },
   {
-   "company": "PNC Financial Services",
-   "title": "Data Modeling and Analytics Development Program Analyst/Associate",
-   "location": "Tysons, VA; Pittsburgh, PA; East Brunswick, NJ",
-   "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Development-Program-Analyst-Associate_R243874",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-08",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:pnc:r243874",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 18,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-20"
-  },
-  {
    "company": "Palantir",
    "title": "Software Engineer - Connectivity Platform and Product",
    "location": "New York, NY",
@@ -49837,82 +49744,6 @@
   },
   {
    "company": "Microsoft",
-   "title": "Technology Consultant-CTJ-Poly",
-   "location": "United States, Virginia, Reston",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556756089",
-   "source": "Microsoft careers",
-   "posted": "2026-12-02",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393556756089",
-   "score": 51,
-   "tier": "look",
-   "parts": {
-    "role": 34,
-    "skills": 3,
-    "eligibility": 19,
-    "requirements": -5,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Required/minimum qualifications Bachelor's Degree in Computer Science, Engineering, Finance, Business, or related field AND 1+ year(s) work experience in releva",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "The successful candidate must have an active U.S. Government Top Secret/SCI Polygraph Security Clearance . Ability to meet Microsoft, customer and/or government",
-      "status": "missing",
-      "why": "Needs a clearance you'd already have to hold"
-     },
-     {
-      "text": "Clearance Verification: This position requires successful verification of the stated security clearance to meet federal government customer requirements. You wi",
-      "status": "check",
-      "why": "U.S. citizenship / U.S. person (set us_citizen in profile.toml)"
-     },
-     {
-      "text": "Microsoft Cloud Background Check: This position will be required to pass the Microsoft Cloud background check upon hire/transfer and every two years thereafter.",
-      "status": "soft",
-      "why": ""
-     }
-    ],
-    "preferred": [],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 1.0,
-     "required_missing": 1,
-     "to_check": 1,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    },
-    {
-     "kind": "info",
-     "label": "Clearance",
-     "id": "clearance"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-20"
-  },
-  {
-   "company": "Microsoft",
    "title": "Technology Consultant - CTJ - TS/SCI",
    "location": "United States, Virginia, Reston",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557109181",
@@ -50024,6 +49855,82 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-13",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Technology Consultant-CTJ-Poly",
+   "location": "United States, Virginia, Reston",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556756089",
+   "source": "Microsoft careers",
+   "posted": "2026-12-02",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393556756089",
+   "score": 51,
+   "tier": "look",
+   "parts": {
+    "role": 34,
+    "skills": 3,
+    "eligibility": 19,
+    "requirements": -5,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Required/minimum qualifications Bachelor's Degree in Computer Science, Engineering, Finance, Business, or related field AND 1+ year(s) work experience in releva",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "The successful candidate must have an active U.S. Government Top Secret/SCI Polygraph Security Clearance . Ability to meet Microsoft, customer and/or government",
+      "status": "missing",
+      "why": "Needs a clearance you'd already have to hold"
+     },
+     {
+      "text": "Clearance Verification: This position requires successful verification of the stated security clearance to meet federal government customer requirements. You wi",
+      "status": "check",
+      "why": "U.S. citizenship / U.S. person (set us_citizen in profile.toml)"
+     },
+     {
+      "text": "Microsoft Cloud Background Check: This position will be required to pass the Microsoft Cloud background check upon hire/transfer and every two years thereafter.",
+      "status": "soft",
+      "why": ""
+     }
+    ],
+    "preferred": [],
+    "summary": {
+     "required_checked": 2,
+     "required_met": 1.0,
+     "required_missing": 1,
+     "to_check": 1,
+     "preferred_met": 0,
+     "preferred_total": 0
+    }
+   },
+   "matched": [
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    },
+    {
+     "kind": "info",
+     "label": "Clearance",
+     "id": "clearance"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-20"
   },
   {
@@ -51549,6 +51456,259 @@
   },
   {
    "company": "Microsoft",
+   "title": "UX Engineer: Intern Opportunities for University Students",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
+   "source": "Microsoft careers",
+   "posted": "2026-12-01",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557078228",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 24,
+    "skills": 27,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently pursuing a Bachelor's Degree in Computer Science, Software Engineering, Graphic Design, Product Design, Visual Design, Human Computer Interaction, or ",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Must have at least one additional quarter/semester of school remaining following the completion of the internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Candidate must be enrolled in a full time bachelor's, masters, MBA, or PhD program in area relevant for the role during the academic term immediately before the",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     }
+    ],
+    "preferred": [],
+    "summary": {
+     "required_checked": 2,
+     "required_met": 1.0,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 0
+    }
+   },
+   "matched": [
+    "React / frontend UI",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "source": "Microsoft careers",
+   "posted": "2026-12-07",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 22,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently pursuing Bachelor’s Degree in Computer Science or related technical field with at least one semester/term remaining following the completion of the in",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "OR currently pursuing Master’s Degree in Computer Science or related technical field with at least one semester/term remaining following the completion of the i",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "One year of programming experience in an object-oriented language.",
+      "status": "missing",
+      "why": "Not on the resume: Data structures & algorithms"
+     },
+     {
+      "text": "Ability to demonstrate an understanding of computer science fundamentals, including data structures and algorithms and AI/machine learning concepts.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Experience with AI/ML projects, such as developing machine learning models, working with large datasets, or implementing AI solutions in real-world applications",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Familiarity with AI frameworks and libraries like TensorFlow, PyTorch, or scikit-learn.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Experience using AI tools such as GitHub Copilot, Claude Code, and Microsoft Roo Code, with an understanding of their strengths and limitations.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     }
+    ],
+    "summary": {
+     "required_checked": 2,
+     "required_met": 0.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 4,
+     "preferred_total": 5
+    }
+   },
+   "matched": [
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "PyTorch / TensorFlow",
+    "pandas / NumPy / scikit-learn",
+    "Data structures & algorithms"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI GPU Optimization for Inference",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+   "source": "Microsoft careers",
+   "posted": "2026-12-15",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557138831",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 12,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently enrolled in a Doctorate degree program in Computer Science, Computer Engineering, Electrical Engineering, or a related field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Experience in one or more areas of GPU kernel development or compilation, such as writing kernels in Triton, Gluon, or CuTe DSL, or working on compiler lowering",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience working with inference engine internals, such as request scheduling, batching, or model execution in vLLM, SGLang, or a similar engine.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience using GPU profiles and reproducible benchmarks to explain performance bottlenecks and determine whether kernel-level gains translate into end-to-end ",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 0.0,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 0
+    }
+   },
+   "matched": [
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Data structures & algorithms"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "company": "Microsoft",
    "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
    "location": "United States, Washington, Redmond",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
@@ -51792,6 +51952,331 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-11-21",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
+   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
+   "source": "Microsoft careers",
+   "posted": "2026-11-20",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557076215",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 28,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, Electrical Engineering, or a related STEM field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Experience with programming in Python and/or C/C++ .",
+      "status": "met",
+      "why": "Has: Python"
+     },
+     {
+      "text": "Deep and strong understanding of transformer-based model architectures , including attention mechanisms, KV cache behavior, and common training and inference bo",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Experience with modern ML frameworks and runtimes such as PyTorch, Hugging Face Transformers, SGLang, or vLLM .",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Expertise in GPU/NPU kernel development using CUDA, Triton, ROCm , or comparable frameworks and fast model bring up on a new stack.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Working knowledge of low-precision numerics (FP8, INT8/4, MX formats, NVFP4, etc.) , quantization methods , or hardware–software co-design considerations for la",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Practical experience with large-scale model evaluation , including benchmarking state-of-the-art LLMs and fine-tuning (SFT or RL) large models.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Demonstrated analytical and problem-solving skills, with an interest in ML systems and computational performance.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Proficient communication and collaboration skills, with the ability to work effectively across research and engineering teams.",
+      "status": "met",
+      "why": "Has: Team software project"
+     }
+    ],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 0.0,
+     "required_missing": 1,
+     "to_check": 2,
+     "preferred_met": 5,
+     "preferred_total": 5
+    }
+   },
+   "matched": [
+    "Python",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [
+    "C++ (close to Rust)"
+   ],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "PyTorch / TensorFlow"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Quantum Applications",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
+   "source": "Microsoft careers",
+   "posted": "2026-11-20",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557076525",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 26,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently enrolled in a Doctorate Degree program in computer science, physics, chemistry, applied mathematics, electrical engineering, or a related STEM field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Research experience in one or more of quantum algorithms, quantum information, computational physics or chemistry, numerical methods, machine learning, or scien",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Experience developing and analyzing mathematical or computational methods for scientific problems.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Programming experience with a scientific computing language such as Python, C++, or Julia.",
+      "status": "met",
+      "why": "Has: Python"
+     },
+     {
+      "text": "Demonstrated ability to formulate research questions, work independently, and collaborate effectively with researchers and engineers from different technical ba",
+      "status": "met",
+      "why": "Has: Team software project"
+     }
+    ],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 0.0,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 3,
+     "preferred_total": 3
+    }
+   },
+   "matched": [
+    "Python",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [
+    "C++ (close to Rust)"
+   ],
+   "gaps": [
+    "Data structures & algorithms"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-20"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI System Architecture Modeling and Performance",
+   "location": "United States, Washington, Redmond; United States, Oregon, Hillsboro",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
+   "source": "Microsoft careers",
+   "posted": "2026-12-04",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557115280",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 15,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently enrolled in a Doctorate degree program in Computer Science or related STEM field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "At least 1 year of experience with performance analysis tools and methodologies, optimization and modeling.",
+      "status": "partial",
+      "why": "Experience: asks for 1 year; project work may count"
+     },
+     {
+      "text": "Proficiency with frameworks such as PyTorch, SGLang, Dynamo, and AI accelerator programming models/compilers such as CUDA and Triton.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Deep understanding of GPU and AI architectures including memory hierarchies, compute-communication interplay, kernel scheduling and interconnect properties.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Familiarity with CPU/server architectures including understanding of PCIe topologies and accelerator/NIC/peripheral demand. Solid understanding of CPU involveme",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Hands-on experience with benchmarking, profiling, identifying perf bottlenecks and performance analysis and optimization, including trace generation, event moni",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Familiarity with roofline performance modeling, detailed performance simulations and awareness of speed vs accuracy tradeoffs in various performance modeling me",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Ability to apply the appropriate performance analysis methodology including devising new or combinatorial approaches in evaluating complex system architecture w",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Solid verbal and written communication skills.",
+      "status": "met",
+      "why": "Has: Customer service / communication"
+     }
+    ],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 0.0,
+     "required_missing": 1,
+     "to_check": 1,
+     "preferred_met": 4,
+     "preferred_total": 5
+    }
+   },
+   "matched": [
+    "Machine learning / AI (learning)",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "PyTorch / TensorFlow"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-06",
    "last_seen": "2026-12-20"
   },
   {
@@ -52121,18 +52606,18 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
+   "title": "Research Intern - Data Accelerator Pathfinding",
+   "location": "United States, Oregon, Hillsboro; United States, California, Mountain View",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
    "source": "Microsoft careers",
-   "posted": "2026-11-20",
+   "posted": "2026-12-14",
    "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557076215",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557138196",
    "score": 50,
    "tier": "look",
    "parts": {
-    "role": 40,
-    "skills": 28,
+    "role": 36,
+    "skills": 22,
     "eligibility": 11,
     "requirements": 0,
     "capped": 50
@@ -52140,7 +52625,7 @@
    "quals": {
     "required": [
      {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, Electrical Engineering, or a related STEM field.",
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, STEM, or a relevant field.",
       "status": "missing",
       "why": "Wants a current student (graduated December 2025)"
      },
@@ -52157,44 +52642,29 @@
     ],
     "preferred": [
      {
-      "text": "Experience with programming in Python and/or C/C++ .",
+      "text": "Background in computer architecture, memory systems, operating systems or databases.",
       "status": "met",
-      "why": "Has: Python"
+      "why": "Has: SQL / databases"
      },
      {
-      "text": "Deep and strong understanding of transformer-based model architectures , including attention mechanisms, KV cache behavior, and common training and inference bo",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Experience with modern ML frameworks and runtimes such as PyTorch, Hugging Face Transformers, SGLang, or vLLM .",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Expertise in GPU/NPU kernel development using CUDA, Triton, ROCm , or comparable frameworks and fast model bring up on a new stack.",
+      "text": "Experience with performance benchmarking.",
       "status": "check",
       "why": ""
      },
      {
-      "text": "Working knowledge of low-precision numerics (FP8, INT8/4, MX formats, NVFP4, etc.) , quantization methods , or hardware–software co-design considerations for la",
+      "text": "C/C++, Python and Linux.",
+      "status": "met",
+      "why": "Has: Python"
+     },
+     {
+      "text": "Familiarity with tools like vtune, emon, uprof, etc. is a plus",
       "status": "check",
       "why": "Coursework or background (check his classes)"
      },
      {
-      "text": "Practical experience with large-scale model evaluation , including benchmarking state-of-the-art LLMs and fine-tuning (SFT or RL) large models.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Demonstrated analytical and problem-solving skills, with an interest in ML systems and computational performance.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Proficient communication and collaboration skills, with the ability to work effectively across research and engineering teams.",
-      "status": "met",
-      "why": "Has: Team software project"
+      "text": "Familiarity with both Windows and Linux environments is a plus.",
+      "status": "check",
+      "why": "Coursework: Linux / shell (check his classes)"
      }
     ],
     "summary": {
@@ -52202,13 +52672,13 @@
      "required_met": 0.0,
      "required_missing": 1,
      "to_check": 2,
-     "preferred_met": 5,
-     "preferred_total": 5
+     "preferred_met": 2,
+     "preferred_total": 2
     }
    },
    "matched": [
     "Python",
-    "Machine learning / AI (learning)",
+    "SQL / databases",
     "Team software project"
    ],
    "related": [
@@ -52216,7 +52686,7 @@
    ],
    "gaps": [
     "Cloud (AWS / Azure / GCP)",
-    "PyTorch / TensorFlow"
+    "Linux / shell"
    ],
    "flags": [
     {
@@ -52232,102 +52702,7 @@
    "near": "",
    "years": null,
    "has_description": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-20"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Quantum Applications",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076525",
-   "source": "Microsoft careers",
-   "posted": "2026-11-20",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557076525",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 26,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate Degree program in computer science, physics, chemistry, applied mathematics, electrical engineering, or a related STEM field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Research experience in one or more of quantum algorithms, quantum information, computational physics or chemistry, numerical methods, machine learning, or scien",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Experience developing and analyzing mathematical or computational methods for scientific problems.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Programming experience with a scientific computing language such as Python, C++, or Julia.",
-      "status": "met",
-      "why": "Has: Python"
-     },
-     {
-      "text": "Demonstrated ability to formulate research questions, work independently, and collaborate effectively with researchers and engineers from different technical ba",
-      "status": "met",
-      "why": "Has: Team software project"
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 3,
-     "preferred_total": 3
-    }
-   },
-   "matched": [
-    "Python",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [
-    "Data structures & algorithms"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-11-21",
+   "first_seen": "2026-12-16",
    "last_seen": "2026-12-20"
   },
   {
@@ -52438,441 +52813,6 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Data Accelerator Pathfinding",
-   "location": "United States, Oregon, Hillsboro; United States, California, Mountain View",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
-   "source": "Microsoft careers",
-   "posted": "2026-12-14",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557138196",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 36,
-    "skills": 22,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, STEM, or a relevant field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Background in computer architecture, memory systems, operating systems or databases.",
-      "status": "met",
-      "why": "Has: SQL / databases"
-     },
-     {
-      "text": "Experience with performance benchmarking.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "C/C++, Python and Linux.",
-      "status": "met",
-      "why": "Has: Python"
-     },
-     {
-      "text": "Familiarity with tools like vtune, emon, uprof, etc. is a plus",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Familiarity with both Windows and Linux environments is a plus.",
-      "status": "check",
-      "why": "Coursework: Linux / shell (check his classes)"
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 2,
-     "preferred_met": 2,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "Python",
-    "SQL / databases",
-    "Team software project"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Linux / shell"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI System Architecture Modeling and Performance",
-   "location": "United States, Washington, Redmond; United States, Oregon, Hillsboro",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
-   "source": "Microsoft careers",
-   "posted": "2026-12-04",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557115280",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 15,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate degree program in Computer Science or related STEM field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "At least 1 year of experience with performance analysis tools and methodologies, optimization and modeling.",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "Proficiency with frameworks such as PyTorch, SGLang, Dynamo, and AI accelerator programming models/compilers such as CUDA and Triton.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Deep understanding of GPU and AI architectures including memory hierarchies, compute-communication interplay, kernel scheduling and interconnect properties.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Familiarity with CPU/server architectures including understanding of PCIe topologies and accelerator/NIC/peripheral demand. Solid understanding of CPU involveme",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Hands-on experience with benchmarking, profiling, identifying perf bottlenecks and performance analysis and optimization, including trace generation, event moni",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Familiarity with roofline performance modeling, detailed performance simulations and awareness of speed vs accuracy tradeoffs in various performance modeling me",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Ability to apply the appropriate performance analysis methodology including devising new or combinatorial approaches in evaluating complex system architecture w",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Solid verbal and written communication skills.",
-      "status": "met",
-      "why": "Has: Customer service / communication"
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 1,
-     "preferred_met": 4,
-     "preferred_total": 5
-    }
-   },
-   "matched": [
-    "Machine learning / AI (learning)",
-    "Team software project",
-    "Customer service / communication"
-   ],
-   "related": [],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "PyTorch / TensorFlow"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-20"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
-   "source": "Microsoft careers",
-   "posted": "2026-12-10",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557132582",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 28,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science or related field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Experience with GPU programming and performance optimization (for example CUDA, Triton, or similar accelerator programming models).",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience in compiler development or compiler-based optimization (such as LLVM/MLIR, graph/lowering passes, code generation, or scheduling).",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Hands-on work optimizing LLM inference or related Machine Learning (ML) systems, including latency/throughput/cost tradeoff analysis.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Strong systems background in runtime design, parallel/distributed execution, and performance profiling/debugging.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Proficiency in C++ and Python for prototyping, benchmarking, and production-oriented implementation.",
-      "status": "met",
-      "why": "Has: Python"
-     },
-     {
-      "text": "Experience designing and running rigorous performance experiments, including statistical analysis and clear communication of results.",
-      "status": "missing",
-      "why": "Not on the resume: Statistics"
-     },
-     {
-      "text": "Demonstrated research ability through publications, open-source contributions, or equivalent projects in ML systems, compilers, or high-performance computing.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 3,
-     "preferred_total": 4
-    }
-   },
-   "matched": [
-    "Python",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI Systems Architecture & Codesign",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
-   "source": "Microsoft careers",
-   "posted": "2026-12-18",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557140508",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 28,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, STEM, or a relevant field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Experience building and evaluating research prototypes or production systems for LLM inference.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Proficient programming skills in Python and C++/CUDA, with hands-on experience in systems software such as inference engines, GPU kernels or runtime schedulers.",
-      "status": "met",
-      "why": "Has: Python"
-     },
-     {
-      "text": "ML compiler tooling and operator optimization, CUDA kernels & Pytorch model graphs, roofline performance analysis",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "LLM serving stack within vLLM, TRT-LLM or SGLang or similar; Batching, paged KV management & memory budgeting, workload simulation, and memory systems knowledge",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "AI-assisted agentic flows, preferably in the HW design space will be a major plus.",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "Working knowledge of attention optimization schemes like Sparse attention, KV management and long context processing.",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Large-scale inference: tensor, expert or pipeline parallelism, Mixture-of-Experts (MoE) inference, and multi-GPU communication.",
-      "status": "soft",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 1,
-     "preferred_met": 5,
-     "preferred_total": 5
-    }
-   },
-   "matched": [
-    "Python",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [
-    "PyTorch / TensorFlow"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-20",
    "last_seen": "2026-12-20"
   },
   {
@@ -63345,45 +63285,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-20"
-  },
-  {
-   "company": "Microsoft",
-   "title": "UX Engineer Intern",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
-   "source": "Simplify internship list",
-   "posted": "2026-12-01",
-   "source_id": "Simplify internship list",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557078228",
-   "score": 43,
-   "tier": "look",
-   "parts": {
-    "role": 12,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-02",
    "last_seen": "2026-12-20"
   },
   {
