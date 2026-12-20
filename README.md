@@ -9,7 +9,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1169 matches** as of Dec 19, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1144 matches** as of Dec 20, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -17,7 +17,6 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 100 | Gauntlet Networks | Software Engineer – Early Career | Full-time | 6 of 6 | SF; LA; Remote in USA; NYC; Remote in Ca | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
 | 100 | Impiricus | Software Engineer | Full-time | 4 of 4 | Remote in USA; NYC; Atlanta, GA | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) |
 | 100 | Mastercard | Software Engineer 1 | Full-time | 4.5 of 5 | O'Fallon, MO | 2026-12-18 | [Apply](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725) |
-| 100 | Microsoft | Software Engineer IDNA | Full-time | 1 of 1 | United States, Washington, Redmond | 2026-12-17 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556932425) |
 | 100 | Salesforce | AI Builder New Grad - Emerging Talent | Full-time | 3 of 3 | SF; Chicago, IL; NYC | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) |
 | 100 | Salesforce | AI Builder, Emerging Talent | Full-time | 3 of 3 | California - San Francisco; Illinois - C | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
 | 100 | Snap | Software Engineer 3 - Augmented Reality | Full-time | 1.5 of 2 | SF; LA; Sunnyvale, CA | 2026-12-11 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766) |
@@ -30,6 +29,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 95 | AeroVironment | Software Quality Assurance Engineering Intern | Internship | 3 of 5 | Melbourne, FL | 2026-12-10 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) |
 | 95 | Leidos | Software Developer | Full-time | 3 of 4 | Eagan, MN | 2026-12-14 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173) |
 | 95 | Microsoft | Software Engineer - CTJ - Poly | Full-time | 1 of 2 | United States, Washington, Redmond; Unit | 2026-12-15 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557025694) |
+| 95 | Microsoft | Software Engineer - CTJ - POLY | Full-time | 1 of 2 | United States, Maryland, Annapolis Junct | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | 95 | Roblox | [2027] Security Software Engineer, Early Career | Full-time | 3.5 of 4 | San Mateo, CA, United States | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | 95 | Vermeer | IT Software Engineer | Full-time | 5 of 6 | Remote in USA | 2026-12-15 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) |
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
