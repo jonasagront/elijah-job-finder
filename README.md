@@ -9,7 +9,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1142 matches** as of Dec 20, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1066 matches** as of Dec 21, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -29,7 +29,6 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 95 | AeroVironment | Software Quality Assurance Engineering Intern | Internship | 3 of 5 | Melbourne, FL | 2026-12-10 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) |
 | 95 | Leidos | Software Developer | Full-time | 3 of 4 | Eagan, MN | 2026-12-14 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173) |
 | 95 | Microsoft | Software Engineer - CTJ - Poly | Full-time | 1 of 2 | United States, Washington, Redmond; Unit | 2026-12-15 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557025694) |
-| 95 | Microsoft | Software Engineer - CTJ - POLY | Full-time | 1 of 2 | United States, Maryland, Annapolis Junct | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | 95 | Roblox | [2027] Security Software Engineer, Early Career | Full-time | 3.5 of 4 | San Mateo, CA, United States | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | 95 | Vermeer | IT Software Engineer | Full-time | 5 of 6 | Remote in USA | 2026-12-15 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) |
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
@@ -38,6 +37,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 94 | OpenAI | Software Engineer, Full Stack — ChatGPT Voice | Full-time | – | San Francisco | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) |
 | 94 | OpenAI | Applied AI Engineer, Mid-Market Enterprise | Full-time | – | San Francisco | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4) |
 | 94 | OpenAI | Software Engineer, Workplace Systems | Full-time | – | Mountain View | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f) |
+| 94 | Reddit | Full-Stack Software Engineer, Signals | Full-time | 4 of 4 | Remote - United States | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8415139) |
 <!-- JOBS:END -->
 
 ---
