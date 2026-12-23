@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:55:11+00:00",
+ "updated": "2026-12-23T13:40:45+00:00",
  "jobs": [
   {
    "company": "Anthropic",
@@ -10199,108 +10199,6 @@
    "last_seen": "2026-12-23"
   },
   {
-   "company": "Humana",
-   "title": "Big Data Software Engineer",
-   "location": "Louisville, KY; Nashville, TN; Tampa, FL; Dallas, TX",
-   "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/Big-Data-Software-Engineer_R-436474",
-   "source": "Simplify New Grad list",
-   "posted": "2026-11-25",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:humana:r-436474",
-   "score": 76,
-   "tier": "strong",
-   "parts": {
-    "role": 40,
-    "skills": 20,
-    "eligibility": 21,
-    "requirements": -5,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor’s Degree in Computer Science or related field.",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "1-2 years of experience in systems analysis or application programming development internships.",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "Experience participating in continuous improvement efforts, with examples of measurable improvements to customer outcomes, quality, efficiency, or satisfaction ",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience in Cloud-based data ELT/ETL or classroom training.",
-      "status": "missing",
-      "why": "Not on the resume: Spark / big data"
-     },
-     {
-      "text": "Experience in PySpark or Python development.",
-      "status": "met",
-      "why": "Has: Python"
-     },
-     {
-      "text": "Experience in SQL writing and tuning.",
-      "status": "met",
-      "why": "Has: SQL / databases"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master’s Degree in Computer Science, Software Engineering or related field.",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "Experience in Databricks development.",
-      "status": "missing",
-      "why": "Not on the resume: Spark / big data"
-     }
-    ],
-    "summary": {
-     "required_checked": 5,
-     "required_met": 3.5,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "Python",
-    "SQL / databases",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Spark / big data"
-   ],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Florida"
-    },
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Asks 1+ year experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "home",
-   "years": 1,
-   "has_description": true,
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-23"
-  },
-  {
    "company": "OpenAI",
    "title": "Technical Threat Investigator (Violent Activities)",
    "location": "New York City",
@@ -12621,6 +12519,49 @@
    "last_seen": "2026-12-23"
   },
   {
+   "company": "Aflac",
+   "title": "IT Data Engineer 1 - AI/LLM",
+   "location": "Remote in USA; United States",
+   "url": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-23",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://careers.aflac.com/job/it-data-engineer-i-(aillm's)-ga-31999/1459299500",
+   "score": 67,
+   "tier": "good",
+   "parts": {
+    "role": 30,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "remote",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
    "company": "Anthropic",
    "title": "Procurement Operations Business Partner, Compute Infrastructure",
    "location": "San Francisco, CA; Seattle, WA",
@@ -13581,84 +13522,6 @@
    "posted": "2026-12-17",
    "source_id": "Simplify New Grad list",
    "key": "url:https://ejhp.fa.us6.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_2/job/2631559",
-   "score": 67,
-   "tier": "good",
-   "parts": {
-    "role": 30,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "company": "Texas A&M University - College Station",
-   "title": "Software Applications Developer 1",
-   "location": "College Station, TX",
-   "url": "https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-21",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:tamus:r-099752-2",
-   "score": 67,
-   "tier": "good",
-   "parts": {
-    "role": 30,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "company": "Texas A&M University System",
-   "title": "Software Applications Developer 1",
-   "location": "College Station, TX",
-   "url": "https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-21",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:tamus:r-099752-1",
    "score": 67,
    "tier": "good",
    "parts": {
@@ -16035,45 +15898,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "company": "Dakota Kitchen & Bath",
-   "title": "Visual Basic Developer & Systems Support Specialist",
-   "location": "Sioux Falls, SD",
-   "url": "https://dakotakitchen.bamboohr.com/careers/215/",
-   "source": "Simplify New Grad list",
-   "posted": "2026-11-24",
-   "source_id": "Simplify New Grad list",
-   "key": "url:https://dakotakitchen.bamboohr.com/careers/215",
-   "score": 63,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-11-24",
    "last_seen": "2026-12-23"
   },
   {
@@ -18558,45 +18382,6 @@
    "last_seen": "2026-12-23"
   },
   {
-   "company": "Triumph Labs",
-   "title": "Data Engineer",
-   "location": "SF",
-   "url": "https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-17",
-   "source_id": "Simplify New Grad list",
-   "key": "as:ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88",
-   "score": 63,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23"
-  },
-  {
    "company": "UMRF Ventures Website",
    "title": "Associate AI Solutions Developer",
    "location": "Memphis, TN",
@@ -20670,45 +20455,6 @@
    "last_seen": "2026-12-23"
   },
   {
-   "company": "Centific",
-   "title": "AI Research & Development Trainee",
-   "location": "Redmond, WA",
-   "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-22",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:centific:jr108741-1",
-   "score": 59,
-   "tier": "good",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
-  },
-  {
    "company": "CenturyLink",
    "title": "Software Engineer 2",
    "location": "San Jose, CA",
@@ -21099,6 +20845,45 @@
    "last_seen": "2026-12-23"
   },
   {
+   "company": "Dow Chemical Company",
+   "title": "Associate Software Engineer",
+   "location": "Houston, TX; Midland, MI",
+   "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-22",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:dow:r2069479",
+   "score": 59,
+   "tier": "good",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
    "company": "GHD",
    "title": "Graduate Developer",
    "location": "Farmington Hills, MI; King of Prussia, PA; Houston, TX; Dallas, TX; Philadelphia, PA; Rosemont, IL; Chicago, IL; Golden, CO",
@@ -21369,6 +21154,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-19",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "company": "Immersion Consulting",
+   "title": "Analyst – Junior Software Engineer",
+   "location": "Annapolis, MD",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-16",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://recruiting.paylocity.com/recruiting/jobs/details/4738154",
+   "score": 59,
+   "tier": "good",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-23",
    "last_seen": "2026-12-23"
   },
   {
@@ -29919,45 +29743,6 @@
    "last_seen": "2026-12-23"
   },
   {
-   "company": "T-Mobile",
-   "title": "AI Engineering Intern",
-   "location": "Overland Park, KS",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419",
-   "source": "Simplify internship list",
-   "posted": "2026-12-16",
-   "source_id": "Simplify internship list",
-   "key": "wd:tmobile:req385419",
-   "score": 57,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23"
-  },
-  {
    "company": "Tampa International Forest Products",
    "title": "AI & Business Systems Development Intern",
    "location": "Tampa, FL",
@@ -36943,49 +36728,6 @@
    "last_seen": "2026-12-23"
   },
   {
-   "company": "Centene",
-   "title": "Data Analyst 1 Healthcare Analytics",
-   "location": "Florida; Remote in USA; North Carolina; Missouri",
-   "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Data-Analyst-I-Healthcare-Analytics_1676622-1",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-22",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:centene:1676622-1",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 18,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Florida"
-    },
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "home",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23"
-  },
-  {
    "company": "Chime",
    "title": "Software Engineer, Deposits & Insights",
    "location": "San Francisco, CA, USA",
@@ -38798,47 +38540,6 @@
    "last_seen": "2026-12-23"
   },
   {
-   "company": "Salesforce",
-   "title": "Systems Engineering Engineer",
-   "location": "California - San Francisco",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Systems-Engineering-Engineer_JR373283",
-   "source": "Salesforce careers",
-   "posted": "2026-12-18",
-   "source_id": "Salesforce",
-   "key": "wd:salesforce:jr373283",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 34,
-    "skills": 18,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": null,
-   "matched": [
-    "Python",
-    "Machine learning / AI (learning)"
-   ],
-   "related": [],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Agile / Scrum"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 3+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 3,
-   "has_description": true,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23"
-  },
-  {
    "company": "Supabase",
    "title": "Platform Engineer - Database",
    "location": "Remote, EMEA",
@@ -40228,49 +39929,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "company": "Arthrex",
-   "title": "3D Application Developer Intern",
-   "location": "Naples, FL",
-   "url": "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors",
-   "source": "Simplify internship list",
-   "posted": "2026-12-16",
-   "source_id": "Simplify internship list",
-   "key": "url:https://careers.arthrex.com/northamerica/job/naples-3d-application-developer-intern-fl-34108/1373643257",
-   "score": 53,
-   "tier": "look",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Florida"
-    },
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "home",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-16",
    "last_seen": "2026-12-23"
   },
   {
@@ -43325,45 +42983,6 @@
    "last_seen": "2026-12-23"
   },
   {
-   "company": "Micron Technology",
-   "title": "Product Development AI Intern",
-   "location": "Boise, ID",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871",
-   "source": "Simplify internship list",
-   "posted": "2026-11-29",
-   "source_id": "Simplify internship list",
-   "key": "wd:micron:jr116871",
-   "score": 53,
-   "tier": "look",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-23"
-  },
-  {
    "company": "Moloco",
    "title": "Machine Learning Engineer Intern",
    "location": "Seattle, WA; Menlo Park, CA",
@@ -45499,45 +45118,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "company": "University of Arkansas",
-   "title": "Student Cloud Data Integration and Infrastructure Analytics Intern",
-   "location": "Fayetteville, AR",
-   "url": "https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1",
-   "source": "Simplify internship list",
-   "posted": "2026-12-15",
-   "source_id": "Simplify internship list",
-   "key": "wd:uasys:r0094768-1",
-   "score": 53,
-   "tier": "look",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-16",
    "last_seen": "2026-12-23"
   },
   {
@@ -52167,45 +51747,6 @@
    "last_seen": "2026-12-23"
   },
   {
-   "company": "Henry Ford Health",
-   "title": "College Intern Data Analytics",
-   "location": "Troy, MI",
-   "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686",
-   "source": "Simplify internship list",
-   "posted": "2026-12-21",
-   "source_id": "Simplify internship list",
-   "key": "sm:3743990017565686",
-   "score": 49,
-   "tier": "look",
-   "parts": {
-    "role": 18,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
-  },
-  {
    "company": "Jones Lang LaSalle",
    "title": "Data Analytics Intern",
    "location": "Atlanta, GA",
@@ -56941,45 +56482,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "company": "National Life",
-   "title": "Data Science Intern - Summer 2027",
-   "location": "Montpelier, VT; Addison, TX",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
-   "source": "Simplify internship list",
-   "posted": "2026-12-08",
-   "source_id": "Simplify internship list",
-   "key": "gr:4489020009",
-   "score": 45,
-   "tier": "look",
-   "parts": {
-    "role": 14,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-08",
    "last_seen": "2026-12-23"
   },
   {
