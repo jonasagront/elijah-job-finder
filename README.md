@@ -9,7 +9,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1074 matches** as of Dec 24, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1085 matches** as of Dec 24, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -31,13 +31,13 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 96 | Roblox | Software Engineer, Account Authentication | Full-time | 2.5 of 3 | San Mateo, CA, United States | 2026-12-18 | [Apply](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) |
 | 95 | AeroVironment | Software Quality Assurance Engineering Intern | Internship | 3 of 5 | Melbourne, FL | 2026-12-10 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) |
 | 95 | Leidos | Software Developer | Full-time | 3 of 4 | Eagan, MN | 2026-12-14 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173) |
+| 95 | Microsoft | Software Engineer - CTJ - POLY | Full-time | 1 of 2 | United States, Maryland, Annapolis Junct | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | 95 | Roblox | [2027] Security Software Engineer, Early Career | Full-time | 3.5 of 4 | San Mateo, CA, United States | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | 95 | Vermeer | IT Software Engineer | Full-time | 5 of 6 | Remote in USA | 2026-12-15 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) |
 | 94 | Anthropic | Safeguards Enforcement Analyst, Cryptography | Full-time | 3 of 3 | Boston, MA; New York City, NY; San Franc | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) |
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
 | 94 | Chime | Software Engineer, Membership Experience | Full-time | – | San Francisco, CA, USA | 2026-12-22 | [Apply](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) |
 | 94 | OpenAI | Software Engineer, Youth Well-Being | Full-time | – | San Francisco | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f) |
-| 94 | OpenAI | Frontend Software Engineer, Dots | Full-time | – | New York City | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981) |
 <!-- JOBS:END -->
 
 ---
