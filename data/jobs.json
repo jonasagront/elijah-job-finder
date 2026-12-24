@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:58:12+00:00",
+ "updated": "2026-12-24T13:46:16+00:00",
  "jobs": [
   {
    "company": "Anthropic",
@@ -1813,143 +1813,6 @@
    "last_seen": "2026-12-24"
   },
   {
-   "company": "Microsoft",
-   "title": "Software Engineer - CTJ - POLY",
-   "location": "United States, Maryland, Annapolis Junction",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-   "source": "Microsoft careers",
-   "posted": "2026-12-04",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557113844",
-   "score": 95,
-   "tier": "strong",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 25,
-    "requirements": -5,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree in Computer Science, or related technical discipline with proven experience coding in languages including, but not limited to, C, C++, C#, Jav",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "OR equivalent experience.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "The successful candidate must have an active U.S. Government Top Secret Clearance with access to Sensitive Compartmented Information (SCI) based on a Single Sco",
-      "status": "missing",
-      "why": "Needs a clearance you'd already have to hold"
-     },
-     {
-      "text": "Clearance Verification: This position requires successful verification of the stated security clearance to meet federal government customer requirements. You wi",
-      "status": "check",
-      "why": "U.S. citizenship / U.S. person (set us_citizen in profile.toml)"
-     },
-     {
-      "text": "Microsoft Cloud Background Check: This position will be required to pass the Microsoft Cloud background check upon hire/transfer and every two years thereafter.",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Citizenship & Citizenship Verification: This position requires verification of U.S. citizenship due to citizenship-based legal restrictions. Specifically, this ",
-      "status": "check",
-      "why": "U.S. citizenship / U.S. person (set us_citizen in profile.toml)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Experience working on large-scale distributed services with on-call responsibilities.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "4+ years of experience with PowerShell, C#, or C++ (or similar tech)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "Understanding and experience with CI/CD concepts, including Azure DevOps and GitHub (or similar tech)",
-      "status": "missing",
-      "why": "Not on the resume: Git / GitHub, Cloud (AWS / Azure / GCP), CI/CD"
-     },
-     {
-      "text": "Ability to build and influence broadly towards common goals and priorities.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Ownership of end-to-end project lifecycle with solid project management and communication skills.",
-      "status": "met",
-      "why": "Has: Customer service / communication"
-     },
-     {
-      "text": "Ability to thrive with the ambiguity associated with working in a fast-paced and changing environment.",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Demonstrated communication skills and ability to collaborate in a multi-disciplinary team consisting of Software Engineers, Program Managers, Security Researche",
-      "status": "met",
-      "why": "Has: Team software project, Customer service / communication"
-     }
-    ],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 1.0,
-     "required_missing": 1,
-     "to_check": 2,
-     "preferred_met": 2,
-     "preferred_total": 4
-    }
-   },
-   "matched": [
-    "Python",
-    "TypeScript / JavaScript",
-    "Cryptography / secure apps",
-    "Java",
-    "Team software project",
-    "Customer service / communication"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [
-    "Git / GitHub",
-    "Cloud (AWS / Azure / GCP)",
-    "C# / .NET",
-    "CI/CD"
-   ],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "U.S. person / ITAR",
-     "id": "citizen"
-    },
-    {
-     "kind": "info",
-     "label": "Clearance",
-     "id": "clearance"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24"
-  },
-  {
    "company": "Roblox",
    "title": "[2027] Security Software Engineer, Early Career",
    "location": "San Mateo, CA, United States",
@@ -3654,6 +3517,147 @@
    "years": 2,
    "has_description": true,
    "first_seen": "2026-12-17",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "company": "General Dynamics Information Technology",
+   "title": "Software Engineer Junior",
+   "location": "Tampa, FL",
+   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379-1",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-24",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:gdit:rq234379-1",
+   "score": 90,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 25,
+    "requirements": -10,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Proficient in JavaScript / TypeScript React or Python",
+      "status": "met",
+      "why": "Has: Python, React / frontend UI, TypeScript / JavaScript"
+     },
+     {
+      "text": "Proficient in Flask or FastAPI",
+      "status": "partial",
+      "why": "Close: Flask ≈ Python"
+     },
+     {
+      "text": "Proficient with Git",
+      "status": "missing",
+      "why": "Not on the resume: Git / GitHub"
+     },
+     {
+      "text": "Proficient with SQL Alchemy",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "Proficient in JavaScript / TypeScript React and Python",
+      "status": "met",
+      "why": "Has: Python, React / frontend UI, TypeScript / JavaScript"
+     },
+     {
+      "text": "Proficient leveraging pre-built React components using MUI",
+      "status": "met",
+      "why": "Has: React / frontend UI"
+     },
+     {
+      "text": "Familiarity working with CI/CD pipelines",
+      "status": "check",
+      "why": "Coursework: CI/CD (check his classes)"
+     },
+     {
+      "text": "Familiarity with Platform One (P1)",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Familiarity with Docker",
+      "status": "check",
+      "why": "Coursework: Docker / Kubernetes (check his classes)"
+     },
+     {
+      "text": "Familiarity with AWS",
+      "status": "check",
+      "why": "Coursework: Cloud (AWS / Azure / GCP) (check his classes)"
+     },
+     {
+      "text": "Clearance: Active TS-SCI Clearance is required",
+      "status": "missing",
+      "why": "Needs a clearance you'd already have to hold"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Certifications: None required; technical certifications a plus",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 7,
+     "required_met": 4.5,
+     "required_missing": 2,
+     "to_check": 4,
+     "preferred_met": 0,
+     "preferred_total": 0
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Cryptography / secure apps",
+    "SQL / databases",
+    "Backend / REST APIs (Axum)",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "CI/CD",
+    "Agile / Scrum"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Florida"
+    },
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "good",
+     "label": "No experience required"
+    },
+    {
+     "kind": "info",
+     "label": "U.S. person / ITAR",
+     "id": "citizen"
+    },
+    {
+     "kind": "info",
+     "label": "Clearance",
+     "id": "clearance"
+    }
+   ],
+   "kind": "full-time",
+   "near": "home",
+   "years": 0,
+   "has_description": true,
+   "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
   },
   {
@@ -14809,6 +14813,45 @@
   },
   {
    "company": "Microsoft",
+   "title": "Software Engineer",
+   "location": "Annapolis Junction, MD",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-04",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557113844",
+   "score": 65,
+   "tier": "good",
+   "parts": {
+    "role": 28,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "company": "Microsoft",
    "title": "Software Engineering - CoreAI",
    "location": "United States",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
@@ -17453,6 +17496,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-05",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "company": "Lilac Solutions",
+   "title": "Applied AI Engineer",
+   "location": "Berkeley, CA",
+   "url": "https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-24",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
   },
   {
@@ -20117,45 +20199,6 @@
    "last_seen": "2026-12-24"
   },
   {
-   "company": "AgentDynamics",
-   "title": "Forward Deployed Software Engineer – Early Career",
-   "location": "SF",
-   "url": "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-10",
-   "source_id": "Simplify New Grad list",
-   "key": "as:b96f5d3b-7c7d-4715-b2c5-bddc32e9f346",
-   "score": 59,
-   "tier": "good",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24"
-  },
-  {
    "company": "Amentum",
    "title": "C/C++ GUI Developer",
    "location": "Houston, TX",
@@ -22223,45 +22266,6 @@
    "last_seen": "2026-12-24"
   },
   {
-   "company": "Nike",
-   "title": "Software Engineer 1",
-   "location": "Beaverton, OR",
-   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-17",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:nike:r-99041",
-   "score": 59,
-   "tier": "good",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24"
-  },
-  {
    "company": "PURIS",
    "title": "Business Intelligence Developer",
    "location": "Minneapolis, MN",
@@ -24184,45 +24188,6 @@
   },
   {
    "company": "Amazon",
-   "title": "Software Developer Engineer Intern",
-   "location": "San Jose, CA; San José Province, San José, Costa Rica",
-   "url": "https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
-   "source": "Simplify internship list",
-   "posted": "2026-11-30",
-   "source_id": "Simplify internship list",
-   "key": "url:https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
-   "score": 58,
-   "tier": "good",
-   "parts": {
-    "role": 32,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 58
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "company": "Amazon",
    "title": "Software Engineer Intern",
    "location": "SF",
    "url": "https://amazon.jobs/en/jobs/10619681/software-engineering-intern",
@@ -25242,12 +25207,12 @@
   {
    "company": "Lyft",
    "title": "Data Scientist, Causal Inference - Lyft Go",
-   "location": "San Francisco, CA",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002",
    "source": "Lyft careers",
    "posted": "2026-12-23",
    "source_id": "Lyft",
-   "key": "gr:8995781002",
+   "key": "gr:8995808002",
    "score": 58,
    "tier": "good",
    "parts": {
@@ -25338,12 +25303,12 @@
   {
    "company": "Lyft",
    "title": "Data Scientist, Causal Inference - Lyft Go",
-   "location": "New York, NY",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002",
+   "location": "San Francisco, CA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002",
    "source": "Lyft careers",
    "posted": "2026-12-23",
    "source_id": "Lyft",
-   "key": "gr:8995808002",
+   "key": "gr:8995781002",
    "score": 58,
    "tier": "good",
    "parts": {
@@ -25518,6 +25483,84 @@
    "posted": "2026-12-15",
    "source_id": "Simplify internship list",
    "key": "url:https://www.metacareers.com/jobs/1209043004893414",
+   "score": 58,
+   "tier": "good",
+   "parts": {
+    "role": 28,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 58
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Software Engineer Intern - CoreAI",
+   "location": "SF; Redmond, WA; NYC",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "source": "Simplify internship list",
+   "posted": "2026-12-07",
+   "source_id": "Simplify internship list",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "score": 58,
+   "tier": "good",
+   "parts": {
+    "role": 28,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 58
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI GPU Optimization for Inference",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+   "source": "Simplify internship list",
+   "posted": "2026-12-15",
+   "source_id": "Simplify internship list",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557138831",
    "score": 58,
    "tier": "good",
    "parts": {
@@ -26564,6 +26607,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-15",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "company": "Amazon",
+   "title": "Systems Development Engineer",
+   "location": "Seattle, WA; Arlington County, Arlington, VA",
+   "url": "https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-11",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 20,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
   },
   {
@@ -28445,6 +28527,84 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-15",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "company": "Guardant Health",
+   "title": "Software AI Intern",
+   "location": "Palo Alto, CA",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+   "source": "Simplify internship list",
+   "posted": "2026-12-24",
+   "source_id": "Simplify internship list",
+   "key": "wd:gh:r-101696-1",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "company": "Guardant Health",
+   "title": "Web Applications Intern",
+   "location": "Palo Alto, CA",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1",
+   "source": "Simplify internship list",
+   "posted": "2026-12-24",
+   "source_id": "Simplify internship list",
+   "key": "wd:gh:r-101704-1",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
   },
   {
@@ -32008,6 +32168,130 @@
    "years": 4,
    "has_description": true,
    "first_seen": "2026-12-05",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full-stack Engineer 4 (Python, PySpark, AWS)",
+   "location": "Cambridge, MA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Cambridge-MA/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004243-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-24",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1004243-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Spark / big data",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
   },
   {
@@ -42438,6 +42722,45 @@
    "last_seen": "2026-12-24"
   },
   {
+   "company": "Guardant Health",
+   "title": "Software Engineer Intern",
+   "location": "Palo Alto, CA",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+   "source": "Simplify internship list",
+   "posted": "2026-12-24",
+   "source_id": "Simplify internship list",
+   "key": "wd:gh:r-101699-1",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  {
    "company": "Guardify",
    "title": "Software Engineer Intern",
    "location": "Omaha, NE",
@@ -43417,45 +43740,6 @@
    "last_seen": "2026-12-24"
   },
   {
-   "company": "Moog",
-   "title": "Computer Science Intern - Data Analytics",
-   "location": "Buffalo, NY",
-   "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766",
-   "source": "Simplify internship list",
-   "posted": "2026-12-02",
-   "source_id": "Simplify internship list",
-   "key": "wd:moog:intern--it-computer-science---data-analytics_r-26-21766",
-   "score": 53,
-   "tier": "look",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Spring 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24"
-  },
-  {
    "company": "Nebo",
    "title": "Full Stack Engineer Intern",
    "location": "Atlanta, GA",
@@ -44315,6 +44599,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-16",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "company": "Shield AI",
+   "title": "Software Integration Engineer 1 New Grad - Software Integration",
+   "location": "San Diego, CA",
+   "url": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true",
+   "source": "Simplify internship list",
+   "posted": "2026-12-07",
+   "source_id": "Simplify internship list",
+   "key": "as:bffebf59-65b7-4f4f-805e-a9cdf0d2b252",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Winter 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
   },
   {
@@ -48635,259 +48958,6 @@
   },
   {
    "company": "Microsoft",
-   "title": "UX Engineer: Intern Opportunities for University Students",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
-   "source": "Microsoft careers",
-   "posted": "2026-12-01",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557078228",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 24,
-    "skills": 27,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently pursuing a Bachelor's Degree in Computer Science, Software Engineering, Graphic Design, Product Design, Visual Design, Human Computer Interaction, or ",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Must have at least one additional quarter/semester of school remaining following the completion of the internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Candidate must be enrolled in a full time bachelor's, masters, MBA, or PhD program in area relevant for the role during the academic term immediately before the",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     }
-    ],
-    "preferred": [],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 1.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [
-    "React / frontend UI",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-   "source": "Microsoft careers",
-   "posted": "2026-12-07",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557114913",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 22,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently pursuing Bachelor’s Degree in Computer Science or related technical field with at least one semester/term remaining following the completion of the in",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "OR currently pursuing Master’s Degree in Computer Science or related technical field with at least one semester/term remaining following the completion of the i",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "One year of programming experience in an object-oriented language.",
-      "status": "missing",
-      "why": "Not on the resume: Data structures & algorithms"
-     },
-     {
-      "text": "Ability to demonstrate an understanding of computer science fundamentals, including data structures and algorithms and AI/machine learning concepts.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Experience with AI/ML projects, such as developing machine learning models, working with large datasets, or implementing AI solutions in real-world applications",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Familiarity with AI frameworks and libraries like TensorFlow, PyTorch, or scikit-learn.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Experience using AI tools such as GitHub Copilot, Claude Code, and Microsoft Roo Code, with an understanding of their strengths and limitations.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     }
-    ],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 0.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 4,
-     "preferred_total": 5
-    }
-   },
-   "matched": [
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Git / GitHub",
-    "PyTorch / TensorFlow",
-    "pandas / NumPy / scikit-learn",
-    "Data structures & algorithms"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI GPU Optimization for Inference",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
-   "source": "Microsoft careers",
-   "posted": "2026-12-15",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557138831",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 12,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate degree program in Computer Science, Computer Engineering, Electrical Engineering, or a related field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Experience in one or more areas of GPU kernel development or compilation, such as writing kernels in Triton, Gluon, or CuTe DSL, or working on compiler lowering",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience working with inference engine internals, such as request scheduling, batching, or model execution in vLLM, SGLang, or a similar engine.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience using GPU profiles and reproducible benchmarks to explain performance bottlenecks and determine whether kernel-level gains translate into end-to-end ",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Data structures & algorithms"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "company": "Microsoft",
    "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
    "location": "United States, California, Mountain View; United States, Washington, Redmond",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
@@ -51122,135 +51192,6 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-24"
-  },
-  {
-   "company": "Vanderlande Industries",
-   "title": "Controls Support Engineer Intern",
-   "location": "Remote in USA",
-   "url": "https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1",
-   "source": "Simplify internship list",
-   "posted": "2026-12-17",
-   "source_id": "Simplify internship list",
-   "key": "wd:vanderlande:jr39106-1",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 24,
-    "skills": 15,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Learn the electromechanical operation of material handling equipment and gain exposure to controls systems and interfaces.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Gain familiarity with internal automation tools (e.g., ESoT, Generator Suite, ViGen, VIPER, VICTOR, Amazon Allen Bradley Code Generator, ACADE tool suite), incl",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Assist in refactoring and standardizing existing automation and controls tooling code to align with internal coding standards and best practices.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Help convert legacy or prototype code into formalized, production-ready formats under guidance of senior engineers.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Support documentation of tool functionality, assumptions, and usage for engineering teams.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Perform basic testing and validation to ensure refactored code maintains expected behavior.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Collaborate with controls, software engineers, and product owner to understand how internal tools support controls project workflows.",
-      "status": "met",
-      "why": "Has: Team software project"
-     },
-     {
-      "text": "Identify opportunities to improve code readability, structure, and maintainability.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Learn how engineering teams prioritize and plan product and tooling development efforts.",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "This role is not expected to independently own projects or make final technical decisions.",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Currently pursuing a Bachelor’s degree in: Mechatronics Engineering, Electrical Engineering, Electromechanical Engineering Technology, Computer Engineering, Sof",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Experience with programming ( C#, .NET, or similar ) through coursework",
-      "status": "partial",
-      "why": "Close: C# ≈ Java"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Coursework, academic projects, internships, or co-op experience involving automation, controls, or software development is preferred.",
-      "status": "met",
-      "why": "Your Lokr project (Rust + React encrypted file sharing)"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.5,
-     "required_missing": 1,
-     "to_check": 1,
-     "preferred_met": 1,
-     "preferred_total": 1
-    }
-   },
-   "matched": [
-    "Python",
-    "Team software project"
-   ],
-   "related": [
-    "C# (close to Java)"
-   ],
-   "gaps": [
-    "Git / GitHub",
-    "C# / .NET"
-   ],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Remote"
-    },
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "remote",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-20",
    "last_seen": "2026-12-24"
   },
   {
@@ -55859,6 +55800,45 @@
    "last_seen": "2026-12-24"
   },
   {
+   "company": "Guardant Health",
+   "title": "Performance Analytics Intern",
+   "location": "Palo Alto, CA",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
+   "source": "Simplify internship list",
+   "posted": "2026-12-24",
+   "source_id": "Simplify internship list",
+   "key": "wd:gh:r-101707-2",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  {
    "company": "HUD",
    "title": "Research Engineer Intern",
    "location": "SF; Singapore",
@@ -58359,45 +58339,6 @@
    "last_seen": "2026-12-24"
   },
   {
-   "company": "Westinghouse Electric Company",
-   "title": "Summer Intern - Reporting & Analytics",
-   "location": "Cranberry Township, PA",
-   "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors",
-   "source": "Simplify internship list",
-   "posted": "2026-12-09",
-   "source_id": "Simplify internship list",
-   "key": "url:https://careers.westinghousenuclear.com/job/cranberry-township-summer-intern-reporting-&-analytics-pa-16066/1457281100",
-   "score": 45,
-   "tier": "look",
-   "parts": {
-    "role": 14,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24"
-  },
-  {
    "company": "iCapital Network",
    "title": "Pre-Investments Technology Intern",
    "location": "NYC",
@@ -59543,6 +59484,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-09",
+   "last_seen": "2026-12-24"
+  },
+  {
+   "company": "Microsoft",
+   "title": "UX Engineer Intern",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
+   "source": "Simplify internship list",
+   "posted": "2026-12-01",
+   "source_id": "Simplify internship list",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557078228",
+   "score": 43,
+   "tier": "look",
+   "parts": {
+    "role": 12,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-02",
    "last_seen": "2026-12-24"
   },
   {
