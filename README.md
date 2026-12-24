@@ -9,7 +9,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1091 matches** as of Dec 23, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1071 matches** as of Dec 24, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -18,9 +18,8 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 100 | Elliott Davis | Associate Data Engineer | Full-time | 6 of 6 | Nashville, TN; Remote in USA; Raleigh, N | 2026-12-21 | [Apply](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) |
 | 100 | Gauntlet Networks | Software Engineer – Early Career | Full-time | 6 of 6 | SF; LA; Remote in USA; NYC; Remote in Ca | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
 | 100 | Impiricus | Software Engineer | Full-time | 4 of 4 | Remote in USA; NYC; Atlanta, GA | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) |
-| 100 | Mastercard | Software Engineer 1 | Full-time | 4.5 of 5 | O'Fallon, MO | 2026-12-18 | [Apply](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725) |
 | 100 | NVIDIA | System Software Engineer New Grad | Full-time | – | United States | 2026-12-21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) |
-| 100 | NVIDIA | Software Engineer New Grad - Full Stack 🆕 | Full-time | – | United States | 2026-12-22 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) |
+| 100 | NVIDIA | Software Engineer New Grad - Full Stack | Full-time | – | United States | 2026-12-22 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) |
 | 100 | Salesforce | AI Builder New Grad - Emerging Talent | Full-time | 3 of 3 | SF; Chicago, IL; NYC | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) |
 | 100 | Salesforce | AI Builder, Emerging Talent | Full-time | 3 of 3 | California - San Francisco; Illinois - C | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
 | 100 | Snap | Software Engineer 3 - Augmented Reality | Full-time | 1.5 of 2 | SF; LA; Sunnyvale, CA | 2026-12-11 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766) |
@@ -35,9 +34,10 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 95 | Microsoft | Software Engineer - CTJ - POLY | Full-time | 1 of 2 | United States, Maryland, Annapolis Junct | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | 95 | Roblox | [2027] Security Software Engineer, Early Career | Full-time | 3.5 of 4 | San Mateo, CA, United States | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | 95 | Vermeer | IT Software Engineer | Full-time | 5 of 6 | Remote in USA | 2026-12-15 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) |
-| 94 | Anthropic | Safeguards Enforcement Analyst, Cryptography 🆕 | Full-time | 3 of 3 | Boston, MA; New York City, NY; San Franc | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) |
+| 94 | Anthropic | Safeguards Enforcement Analyst, Cryptography | Full-time | 3 of 3 | Boston, MA; New York City, NY; San Franc | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) |
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
-| 94 | Chime | Software Engineer, Membership Experience 🆕 | Full-time | – | San Francisco, CA, USA | 2026-12-22 | [Apply](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) |
+| 94 | Chime | Software Engineer, Membership Experience | Full-time | – | San Francisco, CA, USA | 2026-12-22 | [Apply](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) |
+| 94 | OpenAI | Software Engineer, Youth Well-Being | Full-time | – | San Francisco | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f) |
 <!-- JOBS:END -->
 
 ---
