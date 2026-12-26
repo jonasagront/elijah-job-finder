@@ -9,7 +9,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1190 matches** as of Dec 26, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1240 matches** as of Dec 26, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -36,8 +36,8 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 94 | Anthropic | Safeguards Enforcement Analyst, Cryptography | Full-time | 3 of 3 | Boston, MA; New York City, NY; San Franc | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) |
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
 | 94 | Chime | Software Engineer, Membership Experience | Full-time | – | San Francisco, CA, USA | 2026-12-22 | [Apply](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) |
+| 94 | CrowdStrike | Professional Services Technical Operations Engineer- Agentic AI (Remote) 🆕 | Full-time | 5.5 of 6 | USA - Remote | 2026-12-24 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Professional-Services-Technical-Operations-Engineer--Agentic-AI--Remote-_R30948) |
 | 94 | OpenAI | Software Engineer, Youth Well-Being | Full-time | – | San Francisco | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f) |
-| 94 | OpenAI | Frontend Software Engineer, Dots | Full-time | – | New York City | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981) |
 <!-- JOBS:END -->
 
 ---

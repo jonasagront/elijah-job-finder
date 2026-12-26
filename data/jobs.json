@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:56:00+00:00",
+ "updated": "2026-12-26T21:45:08+00:00",
  "jobs": [
   {
    "company": "Anthropic",
@@ -2295,6 +2295,111 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-23",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "CrowdStrike",
+   "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+   "location": "USA - Remote",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Professional-Services-Technical-Operations-Engineer--Agentic-AI--Remote-_R30948",
+   "source": "CrowdStrike careers",
+   "posted": "2026-12-24",
+   "source_id": "CrowdStrike",
+   "key": "wd:crowdstrike:r30948",
+   "score": 94,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Effective use of AI agents to deliver at amplified velocity and scope, directing AI through open-ended, multi-step work; comfortable applying adversarial-valida",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Proven track record integrating LLM-based solutions into production at scale, with hands-on experience in at least one agentic framework (CrewAI, LangGraph, ADK",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Production-quality Python with type hints, testing, and CI/CD discipline, increasingly applied through directing and reviewing AI-generated implementations.",
+      "status": "met",
+      "why": "Has: Python, Machine learning / AI (learning)"
+     },
+     {
+      "text": "Systems thinking and full-stack mindset; reasons about how changes propagate across services, data pipelines, frontends, and infrastructure, with deliberate use",
+      "status": "met",
+      "why": "Has: Backend / REST APIs (Axum), Full-stack web apps"
+     },
+     {
+      "text": "Working knowledge of AWS across a multi-account production environment (SQS/SNS, DynamoDB, S3, IAM); general familiarity, not cloud architect depth.",
+      "status": "partial",
+      "why": "Close: Dynamodb ≈ SQL / databases"
+     },
+     {
+      "text": "Genuine knowledge-sharing orientation; treats documentation, runbooks, and architecture decisions as primary deliverables, building queryable knowledge systems ",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Pragmatic delivery in constrained environments; designs around approval gates and existing infrastructure rather than defaulting to greenfield ideals.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience integrating AI with Slack as a delivery surface (bot frameworks, event subscriptions, slash commands); React/TypeScript frontend experience is valued",
+      "status": "met",
+      "why": "Has: React / frontend UI, TypeScript / JavaScript, Machine learning / AI (learning)"
+     }
+    ],
+    "preferred": [],
+    "summary": {
+     "required_checked": 6,
+     "required_met": 5.5,
+     "required_missing": 0,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 0
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Backend / REST APIs (Axum)",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [
+    "Dynamodb (close to SQL / databases)"
+   ],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Testing (unit / integration)",
+    "CI/CD"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    }
+   ],
+   "kind": "full-time",
+   "near": "remote",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -4615,123 +4720,6 @@
    "last_seen": "2026-12-26"
   },
   {
-   "company": "PayPal",
-   "title": "Software Engineer - Android",
-   "location": "Austin, Texas, United States of America; New York City, New York, United States of America",
-   "url": "https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139262-1",
-   "source": "PayPal careers",
-   "posted": "2026-12-10",
-   "source_id": "PayPal",
-   "key": "url:https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/austin-texas-united-states-of-america/software-engineer---android_r0139262-1",
-   "score": 87,
-   "tier": "strong",
-   "parts": {
-    "role": 40,
-    "skills": 26,
-    "eligibility": 21,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Implements tasks within the Software Development Lifecycle (SDLC), receiving structure and oversight from more experienced staff",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Follows well-established internal conventions and standard procedures",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Understands internal standards & processes an applies them to make technical decisions",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Collaborates with peers, manager, and project lead to gain understanding of tasks and review solutions",
-      "status": "met",
-      "why": "Has: Team software project"
-     },
-     {
-      "text": "May contribute to code & design reviews",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "1+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "Extensive experience building and shipping consumer Android applications, including at least two years working at staff-level scope.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Expert knowledge of Kotlin and familiarity with Java, the Android SDK, Jetpack Compose, Android Views, animations, and networking.",
-      "status": "met",
-      "why": "Has: Java"
-     },
-     {
-      "text": "Deep understanding of Android technologies, mobile architecture, design patterns, and object-oriented programming.",
-      "status": "check",
-      "why": "Coursework: Data structures & algorithms (check his classes)"
-     },
-     {
-      "text": "A track record of improving architecture, automated quality practices, and code review culture while delivering secure, scalable, high-performance software.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Ability to explain technical trade-offs clearly, influence without authority, and align cross-functional partners.",
-      "status": "met",
-      "why": "Has: Team software project"
-     },
-     {
-      "text": "A bachelor’s degree in Computer Science, Engineering, or equivalent professional experience.",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     }
-    ],
-    "preferred": [],
-    "summary": {
-     "required_checked": 5,
-     "required_met": 4.5,
-     "required_missing": 0,
-     "to_check": 1,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [
-    "Java",
-    "Backend / REST APIs (Axum)",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Testing (unit / integration)",
-    "CI/CD",
-    "Data structures & algorithms",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Asks 1+ year experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 1,
-   "has_description": true,
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
-  },
-  {
    "company": "Roblox",
    "title": "Software Engineer, Continuous Integration",
    "location": "San Mateo, CA, United States",
@@ -5905,7 +5893,7 @@
    "years": 1,
    "has_description": true,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-26"
   },
   {
    "company": "Cohere",
@@ -5977,6 +5965,138 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-16",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "CrowdStrike",
+   "title": "Software Engineer, Product Security - Security Automation (Remote)",
+   "location": "USA - Remote, MO",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-MO/Software-Engineer--Product-Security---Security-Automation--Remote-_R31004",
+   "source": "CrowdStrike careers",
+   "posted": "2026-12-24",
+   "source_id": "CrowdStrike",
+   "key": "wd:crowdstrike:r31004",
+   "score": 84,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 19,
+    "requirements": -10,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Experience in a Software Engineering role (event-driven systems, data ingestion pipelines, internal automation tools, internal monitoring tools)",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience developing in Golang, Python, React, Angular, and/or Typescript",
+      "status": "met",
+      "why": "Has: Python, React / frontend UI, TypeScript / JavaScript"
+     },
+     {
+      "text": "Experience with Generative AI, both as a productivity tool and creating services that leverage LLMs, including developing MCP servers other AI interfaces",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "In-depth understanding of CI/CD pipelines, containers, software cryptographic signing, and OSS dependencies",
+      "status": "met",
+      "why": "Has: Cryptography / secure apps"
+     },
+     {
+      "text": "Experience with data engineering and datastore/queue operations (OpenSearch, Valkey, Postgres, Kafka, SQS, etc.), including technology selection and owning the ",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "Experience managing end-to-end SDLC, including design, implementation, and delivery, with a focus on stakeholder engagement and mission outcomes",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with configuration management & orchestration software such as Ansible, Chef, Salt, Puppet, etc.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Broad awareness of the cybersecurity landscape including adversaries, modes of interest, and TTPs",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience monitoring / analyzing telemetry data from applications and infrastructure",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience in Security Operations and/or Incident Response",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with Cloud-scale, business-critical Linux environments",
+      "status": "missing",
+      "why": "Not on the resume: Linux / shell"
+     },
+     {
+      "text": "Experience operating within the cloud, preferably AWS or GCP",
+      "status": "missing",
+      "why": "Not on the resume: Cloud (AWS / Azure / GCP)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Experience in a Product Security role (product platforms, customer facing applications). SaaS company background is a strong bonus.",
+      "status": "met",
+      "why": "Has: Customer service / communication"
+     }
+    ],
+    "summary": {
+     "required_checked": 6,
+     "required_met": 4.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 1,
+     "preferred_total": 1
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Cryptography / secure apps",
+    "SQL / databases",
+    "Machine learning / AI (learning)",
+    "Customer service / communication"
+   ],
+   "related": [
+    "Golang (close to Rust)"
+   ],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "Linux / shell",
+    "CI/CD"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    }
+   ],
+   "kind": "full-time",
+   "near": "remote",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -9738,6 +9858,151 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "CrowdStrike",
+   "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
+   "location": "USA - Remote, CA",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Network-Development-Engineer--IT-Cloud---Infrastructure_R30810",
+   "source": "CrowdStrike careers",
+   "posted": "2026-12-14",
+   "source_id": "CrowdStrike",
+   "key": "wd:crowdstrike:r30810",
+   "score": 74,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 18,
+    "eligibility": 21,
+    "requirements": -5,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "B.S./B.A. in Computer Science, Information Technology, or a related field, or equivalent practical experience, plus 1+ years of relevant experience in network e",
+      "status": "partial",
+      "why": "Experience: asks for 1 year; project work may count"
+     },
+     {
+      "text": "Solid understanding of networking fundamentals: TCP/IP, subnetting, DNS, DHCP, VLANs, and basic routing and switching concepts (static routing, OSPF and BGP bas",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Familiarity with at least one major cloud provider, preferably AWS, including core networking concepts such as VPCs, subnets, route tables, and security groups",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "Basic scripting or programming skills (Python, or similar) and a willingness to learn infrastructure-as-code and configuration management tools such as Terrafor",
+      "status": "met",
+      "why": "Has: Python"
+     },
+     {
+      "text": "Experience with Git or another version control system",
+      "status": "missing",
+      "why": "Not on the resume: Git / GitHub"
+     },
+     {
+      "text": "Exposure to network monitoring tools and an understanding of how they are used to track availability and performance",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Experience using AI technologies to learn faster, improve workflows, and work more efficiently",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "A methodical approach to troubleshooting, careful attention to detail when working near production systems, and good judgment about when to escalate",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Clear written and verbal communication skills and a strong desire to learn from senior teammates",
+      "status": "met",
+      "why": "Has: Customer service / communication"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Active or in-progress Cisco certifications (CCNA, CCNP), Zscaler certifications (ZSCA, ZSCP), Palo Alto Networks certifications (PCNSA, PCNSE), or AWS certifica",
+      "status": "missing",
+      "why": "Not on the resume: Cloud (AWS / Azure / GCP)"
+     },
+     {
+      "text": "Hands-on Terraform infrastructure-as-code experience",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Exposure to Kubernetes, containers, or CI/CD pipelines such as GitLab CI/CD",
+      "status": "missing",
+      "why": "Not on the resume: Git / GitHub, Docker / Kubernetes, CI/CD"
+     },
+     {
+      "text": "Familiarity with firewall concepts and network segmentation (for example, AWS Network Firewall, Palo Alto, or similar)",
+      "status": "check",
+      "why": "Coursework: Cloud (AWS / Azure / GCP) (check his classes)"
+     },
+     {
+      "text": "Experience with observability platforms such as Datadog",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Awareness of compliance frameworks such as PCI or SOC 2",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "A home lab, open-source contributions, or personal projects that show curiosity about networking and infrastructure",
+      "status": "met",
+      "why": "Your Lokr project (Rust + React encrypted file sharing)"
+     }
+    ],
+    "summary": {
+     "required_checked": 6,
+     "required_met": 4.5,
+     "required_missing": 1,
+     "to_check": 3,
+     "preferred_met": 1,
+     "preferred_total": 3
+    }
+   },
+   "matched": [
+    "Python",
+    "Machine learning / AI (learning)",
+    "Customer service / communication"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "CI/CD"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "info",
+     "label": "Asks 1+ year experience"
+    },
+    {
+     "kind": "good",
+     "label": "Open to new grads"
+    }
+   ],
+   "kind": "full-time",
+   "near": "remote",
+   "years": 1,
+   "has_description": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "IBM",
    "title": "Associate Data Engineer - AI & Analytics",
    "location": "Buffalo, NY",
@@ -9779,12 +10044,12 @@
   {
    "company": "Brex",
    "title": "Product Counsel, Spend Software",
-   "location": "San Francisco, California, United States",
-   "url": "https://www.brex.com/careers/8995875002?gh_jid=8995875002",
+   "location": "New York, New York, United States",
+   "url": "https://www.brex.com/careers/8996111002?gh_jid=8996111002",
    "source": "Brex careers",
    "posted": "2026-12-21",
    "source_id": "Brex",
-   "key": "gr:8995875002",
+   "key": "gr:8996111002",
    "score": 72,
    "tier": "strong",
    "parts": {
@@ -9995,12 +10260,12 @@
   {
    "company": "Brex",
    "title": "Product Counsel, Spend Software",
-   "location": "New York, New York, United States",
-   "url": "https://www.brex.com/careers/8996111002?gh_jid=8996111002",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8995875002?gh_jid=8995875002",
    "source": "Brex careers",
    "posted": "2026-12-21",
    "source_id": "Brex",
-   "key": "gr:8996111002",
+   "key": "gr:8995875002",
    "score": 72,
    "tier": "strong",
    "parts": {
@@ -11045,150 +11310,6 @@
   {
    "company": "Cloudflare",
    "title": "Network Engineer",
-   "location": "In-Office",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607",
-   "source": "Cloudflare careers",
-   "posted": "2026-12-02",
-   "source_id": "Cloudflare",
-   "key": "gr:8418607",
-   "score": 69,
-   "tier": "good",
-   "parts": {
-    "role": 18,
-    "skills": 32,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Knowledge of the OSI model and TCP/IP, with experience isolating network, hardware, and software issues.",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Understanding of BGP and fundamental routing and switching concepts.",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Working knowledge of network operating systems (such as Junos, IOS-XR, EOS, SONiC).",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Experience writing code and automation scripts (Python, Go, TypeScript).",
-      "status": "met",
-      "why": "Has: Python, TypeScript / JavaScript"
-     },
-     {
-      "text": "A structured problem-solving approach to diagnosing issues, gathering data, and safely mitigating impact.",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Clear written and verbal communication skills for cross-team handovers and documentation.",
-      "status": "met",
-      "why": "Has: Customer service / communication"
-     },
-     {
-      "text": "Ability to prioritize effectively in high-pressure scenarios.",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Ability to learn new technologies, systems, and features with guidance from mentors.",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Willingness to participate in a shared on-call rotation.",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Exposure to operating ISP- or cloud-scale networks.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Understanding of anycast routing, MPLS, or Segment Routing.",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Experience solving operational problems with automation tools such as SaltStack or Ansible.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Hands-on experience in production network operations, observability, or incident response.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience with optical transport technologies such as CWDM/DWDM.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Associate-level network certification (e.g., JNCIA, CCNA) or higher.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience working on a team in a customer-facing or vendor role.",
-      "status": "met",
-      "why": "Has: Customer service / communication"
-     },
-     {
-      "text": "Experience leveraging AI tools to draft code or optimize operations with validated outcomes.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     }
-    ],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 2.0,
-     "required_missing": 0,
-     "to_check": 4,
-     "preferred_met": 2,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "Python",
-    "TypeScript / JavaScript",
-    "Machine learning / AI (learning)",
-    "Team software project",
-    "Customer service / communication"
-   ],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Level not stated"
-    },
-    {
-     "kind": "info",
-     "label": "U.S. person / ITAR",
-     "id": "citizen"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "company": "Cloudflare",
-   "title": "Network Engineer",
    "location": "Hybrid",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8502280?gh_jid=8502280",
    "source": "Cloudflare careers",
@@ -11328,6 +11449,150 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Cloudflare",
+   "title": "Network Engineer",
+   "location": "In-Office",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607",
+   "source": "Cloudflare careers",
+   "posted": "2026-12-02",
+   "source_id": "Cloudflare",
+   "key": "gr:8418607",
+   "score": 69,
+   "tier": "good",
+   "parts": {
+    "role": 18,
+    "skills": 32,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Knowledge of the OSI model and TCP/IP, with experience isolating network, hardware, and software issues.",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Understanding of BGP and fundamental routing and switching concepts.",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Working knowledge of network operating systems (such as Junos, IOS-XR, EOS, SONiC).",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Experience writing code and automation scripts (Python, Go, TypeScript).",
+      "status": "met",
+      "why": "Has: Python, TypeScript / JavaScript"
+     },
+     {
+      "text": "A structured problem-solving approach to diagnosing issues, gathering data, and safely mitigating impact.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Clear written and verbal communication skills for cross-team handovers and documentation.",
+      "status": "met",
+      "why": "Has: Customer service / communication"
+     },
+     {
+      "text": "Ability to prioritize effectively in high-pressure scenarios.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Ability to learn new technologies, systems, and features with guidance from mentors.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Willingness to participate in a shared on-call rotation.",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Exposure to operating ISP- or cloud-scale networks.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Understanding of anycast routing, MPLS, or Segment Routing.",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Experience solving operational problems with automation tools such as SaltStack or Ansible.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Hands-on experience in production network operations, observability, or incident response.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with optical transport technologies such as CWDM/DWDM.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Associate-level network certification (e.g., JNCIA, CCNA) or higher.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience working on a team in a customer-facing or vendor role.",
+      "status": "met",
+      "why": "Has: Customer service / communication"
+     },
+     {
+      "text": "Experience leveraging AI tools to draft code or optimize operations with validated outcomes.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     }
+    ],
+    "summary": {
+     "required_checked": 2,
+     "required_met": 2.0,
+     "required_missing": 0,
+     "to_check": 4,
+     "preferred_met": 2,
+     "preferred_total": 2
+    }
+   },
+   "matched": [
+    "Python",
+    "TypeScript / JavaScript",
+    "Machine learning / AI (learning)",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    },
+    {
+     "kind": "info",
+     "label": "U.S. person / ITAR",
+     "id": "citizen"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-03",
    "last_seen": "2026-12-26"
   },
   {
@@ -11613,6 +11878,41 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-12",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "PayPal",
+   "title": "Software Engineer - Android",
+   "location": "2 Locations",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer---Android_R0139262-1",
+   "source": "PayPal careers",
+   "posted": "",
+   "source_id": "PayPal",
+   "key": "wd:paypal:r0139262-1",
+   "score": 69,
+   "tier": "good",
+   "parts": {
+    "role": 32,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -12773,6 +13073,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-09",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Donald Danforth Plant Science Center",
+   "title": "Data Scientist 1 - Research Software Developer",
+   "location": "St. Louis, MO",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/0386834d209cd1ea462a147f53a126ff/jobs/441996",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-21",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://www.paycomonline.net/v4/ats/web.php/portal/0386834d209cd1ea462a147f53a126ff/jobs/441996",
+   "score": 67,
+   "tier": "good",
+   "parts": {
+    "role": 30,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -14673,6 +15012,145 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "CrowdStrike",
+   "title": "CrowdStrike Next-Gen SIEM Associate Consultant (Remote)",
+   "location": "USA - Remote",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Next-Gen-SIEM-Associate-Consultant--Remote-_R31262",
+   "source": "CrowdStrike careers",
+   "posted": "",
+   "source_id": "CrowdStrike",
+   "key": "wd:crowdstrike:r31262",
+   "score": 64,
+   "tier": "good",
+   "parts": {
+    "role": 23,
+    "skills": 26,
+    "eligibility": 15,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "2+ years of experience in security operations, SIEM administration, or security engineering",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "Familiarity with at least one major SIEM platform (Next-Gen SIEM, LogScale, Splunk, QRadar, Sentinel, Chronicle, etc.)",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "Understanding of query languages (SQL, SPL, KQL, CQL, or similar)",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "Experience with detection engineering and correlation rule development",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Knowledge of common log sources (Windows, Linux, network devices, cloud platforms)",
+      "status": "check",
+      "why": "Coursework: Cloud (AWS / Azure / GCP), Linux / shell (check his classes)"
+     },
+     {
+      "text": "Familiarity with scripting/automation (Python, PowerShell, Bash)",
+      "status": "met",
+      "why": "Has: Python"
+     },
+     {
+      "text": "Understanding of cloud security (AWS, Azure, GCP, OCI)",
+      "status": "check",
+      "why": "Coursework: Cloud (AWS / Azure / GCP) (check his classes)"
+     },
+     {
+      "text": "Familiarity with endpoint detection and response (EDR) concepts",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Experience with CrowdStrike Falcon platform and Next-Gen SIEM",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "CrowdStrike certification (CCFA, CCFH, or similar)",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Previous consulting or customer-facing technical role experience",
+      "status": "met",
+      "why": "Has: Customer service / communication"
+     },
+     {
+      "text": "Industry certifications (CISSP, GCIA, GCIH, CEH, or similar)",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with SOAR platforms and security automation",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Knowledge of threat intelligence platforms and frameworks",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     }
+    ],
+    "summary": {
+     "required_checked": 5,
+     "required_met": 4.0,
+     "required_missing": 1,
+     "to_check": 4,
+     "preferred_met": 1,
+     "preferred_total": 1
+    }
+   },
+   "matched": [
+    "Python",
+    "SQL / databases",
+    "Machine learning / AI (learning)",
+    "Customer service / communication"
+   ],
+   "related": [],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Linux / shell"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "warn",
+     "label": "Asks 2+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "remote",
+   "years": 2,
+   "has_description": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Tapestry",
    "title": "Data Analyst Intern",
    "location": "Jacksonville, FL",
@@ -15296,6 +15774,45 @@
    "posted": "2026-12-26",
    "source_id": "Simplify New Grad list",
    "key": "url:https://recruitingbypaycor.com/career/jobintroduction.action",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Beemac Logistics",
+   "title": "Automation Developer",
+   "location": "Beaver, PA",
+   "url": "https://beemaclogistics.clearcompany.com/careers/jobs/faf8b28a-d6e7-8b9f-7346-815a8356e5c2/apply",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-17",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://beemaclogistics.clearcompany.com/careers/jobs/faf8b28a-d6e7-8b9f-7346-815a8356e5c2",
    "score": 63,
    "tier": "good",
    "parts": {
@@ -17153,6 +17670,49 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Lumen Technologies",
+   "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping",
+   "location": "Remote in USA",
+   "url": "https://lumen.eightfold.ai/careers/job/1133917583857",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://lumen.eightfold.ai/careers/job/1133917583857",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "remote",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Marcus Thomas",
    "title": "Associate Data Engineer",
    "location": "Cleveland, OH",
@@ -17228,6 +17788,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-17",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Metropolitan Council",
+   "title": "Associate Data Engineer",
+   "location": "Minneapolis, MN",
+   "url": "https://www.governmentjobs.com/careers/metrocouncil/jobs/5577248-0",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-21",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://www.governmentjobs.com/careers/metrocouncil/jobs/5577248-0",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -17893,6 +18492,49 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Red Cat Holdings",
+   "title": "Junior Autonomy and Applied AI Software Engineer",
+   "location": "Fort Pierce, FL",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-16",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Florida"
+    },
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "home",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Red Hawk Technologies",
    "title": "AI Engineer Entry Level",
    "location": "Remote in USA",
@@ -18440,6 +19082,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-15",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Teradyne",
+   "title": "Automated Test Applications Engineer - Software Development, System Design & Integration",
+   "location": "North Reading, MA",
+   "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA)-MA/1437994700/?ats=successfactors",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://jobs.teradyne.com/teradyne/job/north-reading-automated-test-applications-engineer-(sw-dev_,-system-design-&-integration-north-reading,-ma)-ma/1437994700",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -21764,6 +22445,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Identity Digital",
+   "title": "Software Engineer 1",
+   "location": "Bellevue, WA",
+   "url": "https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82",
+   "score": 59,
+   "tier": "good",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Immersion Consulting",
    "title": "Analyst – Junior Software Engineer",
    "location": "Annapolis, MD",
@@ -22389,6 +23109,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-25",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Lumen Technologies",
+   "title": "Software Engineer 2",
+   "location": "San Jose, CA",
+   "url": "https://lumen.eightfold.ai/careers/job/1133917584274",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://lumen.eightfold.ai/careers/job/1133917584274",
+   "score": 59,
+   "tier": "good",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -23910,6 +24669,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-25",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "TetraMem",
+   "title": "Software Engineer 1 - Compiler & Runtime",
+   "location": "San Jose, CA",
+   "url": "https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c",
+   "score": 59,
+   "tier": "good",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -25684,12 +26482,12 @@
   {
    "company": "Lyft",
    "title": "Data Scientist, Causal Inference - Lyft Go",
-   "location": "New York, NY",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002",
+   "location": "San Francisco, CA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002",
    "source": "Lyft careers",
    "posted": "2026-12-23",
    "source_id": "Lyft",
-   "key": "gr:8995808002",
+   "key": "gr:8995781002",
    "score": 58,
    "tier": "good",
    "parts": {
@@ -25780,12 +26578,12 @@
   {
    "company": "Lyft",
    "title": "Data Scientist, Causal Inference - Lyft Go",
-   "location": "San Francisco, CA",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002",
    "source": "Lyft careers",
    "posted": "2026-12-23",
    "source_id": "Lyft",
-   "key": "gr:8995781002",
+   "key": "gr:8995808002",
    "score": 58,
    "tier": "good",
    "parts": {
@@ -28075,6 +28873,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Chartway Credit Union",
+   "title": "Data Engineering Intern",
+   "location": "Virginia Beach, VA",
+   "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Coco Robotics",
    "title": "ML Engineer Intern",
    "location": "LA",
@@ -29756,6 +30593,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Linde",
+   "title": "Generative Artificial Intelligence & Machine Learning Intern",
+   "location": "Tonawanda, NY",
+   "url": "https://linde.csod.com/ux/ats/careersite/22/requisition/35599/application?c=linde",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://linde.csod.com/ux/ats/careersite/22/requisition/35599/application",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Lockheed Martin",
    "title": "Information Technology Health Digital Solutions / AI Intern - Enterprise Business Services",
    "location": "Fort Worth, TX",
@@ -30733,6 +31609,49 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Publishers Circulation Fulfillment",
+   "title": "IT Intern - Software Development",
+   "location": "Remote in USA",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470",
+   "source": "Simplify internship list",
+   "posted": "2026-12-18",
+   "source_id": "Simplify internship list",
+   "key": "url:https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "remote",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "RaceTrac",
    "title": "Software Developer Intern",
    "location": "Atlanta, GA",
@@ -31591,6 +32510,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Teradyne",
+   "title": "AI Engineer Intern",
+   "location": "North Reading, MA",
+   "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://jobs.teradyne.com/teradyne/job/north-reading-ai-engineering-intern,-spring-2027,-(teradyne,-north-reading,-ma)-ma/1455140800",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Spring 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "TerraPower",
    "title": "AI Developer Intern",
    "location": "Bellevue, WA",
@@ -31978,49 +32936,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "company": "University of Phoenix",
-   "title": "Data Engineer Intern",
-   "location": "Remote in USA",
-   "url": "https://uop.avature.net/careers/JobDetail/26122",
-   "source": "Simplify internship list",
-   "posted": "2026-12-17",
-   "source_id": "Simplify internship list",
-   "key": "url:https://uop.avature.net/careers/jobdetail/26122",
-   "score": 57,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Remote"
-    },
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "remote",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-17",
    "last_seen": "2026-12-26"
   },
   {
@@ -41553,6 +42468,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Americo Financial Life and Annuity",
+   "title": "Software Development Intern",
+   "location": "Kansas City, MO",
+   "url": "https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Anduril",
    "title": "Software Engineer Intern - Connected Warfare",
    "location": "Washington, DC",
@@ -42568,6 +43522,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Chartway Credit Union",
+   "title": "Core Developer Intern - Core Developer",
+   "location": "Virginia Beach, VA",
+   "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Chiesi",
    "title": "AI Analyst Intern",
    "location": "Cary, NC",
@@ -43306,6 +44299,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-22",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Electronic Theatre Controls (ETC)",
+   "title": "Software Engineer Intern",
+   "location": "Middleton, WI",
+   "url": "https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -44873,6 +45905,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Linde",
+   "title": "AI/Digital Intern",
+   "location": "Tonawanda, NY",
+   "url": "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Lockheed Martin",
    "title": "Software Engineer Intern - RMS Core",
    "location": "Orlando, FL",
@@ -45150,6 +46221,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "MedPro Group",
+   "title": "Application Developer Intern",
+   "location": "Fort Wayne, IN",
+   "url": "https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Medpace",
    "title": "Software Development Co-op",
    "location": "Cincinnati, OH",
@@ -45197,6 +46307,45 @@
    "posted": "2026-12-11",
    "source_id": "Simplify internship list",
    "key": "wd:mii:r06667-6",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Embodied AI & Humanoid Robotics Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9",
    "score": 53,
    "tier": "look",
    "parts": {
@@ -45541,6 +46690,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-17",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "NorthPoint Development",
+   "title": "Software Engineer Intern",
+   "location": "Kansas City, MO",
+   "url": "https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -48515,6 +49703,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Booyah",
+   "title": "Junior Data Analyst",
+   "location": "Denver, CO",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/fd6a67236d41488f8977cbded09126d2/jobs/149836",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-10",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://www.paycomonline.net/v4/ats/web.php/portal/fd6a67236d41488f8977cbded09126d2/jobs/149836",
+   "score": 51,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Cone Health",
    "title": "Data Analyst HeartCare",
    "location": "Greensboro, NC",
@@ -48711,6 +49938,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-18",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Fulton County, Georgia",
+   "title": "Geospatial Systems Analyst 1",
+   "location": "Atlanta, GA",
+   "url": "https://www.governmentjobs.com/careers/fulton/jobs/5587689-0",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-21",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://www.governmentjobs.com/careers/fulton/jobs/5587689-0",
+   "score": 51,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -50263,6 +51529,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "United Airlines",
+   "title": "Associate Analyst - Operations Performance & Analytics",
+   "location": "Chicago, IL",
+   "url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Associate-Analyst---Operations-Performance---Analytics_WHQ00027108",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-14",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:united:whq00027108",
+   "score": 51,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "United Mailing Services",
    "title": "Entry-Level Data Analyst",
    "location": "Brookfield, WI",
@@ -51653,505 +52958,6 @@
   },
   {
    "company": "Microsoft",
-   "title": "Research Intern - Data Accelerator Pathfinding",
-   "location": "United States, Oregon, Hillsboro; United States, California, Mountain View",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
-   "source": "Microsoft careers",
-   "posted": "2026-12-14",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557138196",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 36,
-    "skills": 22,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, STEM, or a relevant field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Background in computer architecture, memory systems, operating systems or databases.",
-      "status": "met",
-      "why": "Has: SQL / databases"
-     },
-     {
-      "text": "Experience with performance benchmarking.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "C/C++, Python and Linux.",
-      "status": "met",
-      "why": "Has: Python"
-     },
-     {
-      "text": "Familiarity with tools like vtune, emon, uprof, etc. is a plus",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Familiarity with both Windows and Linux environments is a plus.",
-      "status": "check",
-      "why": "Coursework: Linux / shell (check his classes)"
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 2,
-     "preferred_met": 2,
-     "preferred_total": 2
-    }
-   },
-   "matched": [
-    "Python",
-    "SQL / databases",
-    "Team software project"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Linux / shell"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Efficient AI",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
-   "source": "Microsoft careers",
-   "posted": "2026-12-16",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557139312",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 28,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, Electrical or Computer Engineering, Operations Research, or a relevant field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "1+ year(s) of research experience (academic or industry) in one or more areas such as systems for machine learning, LLM inference and serving, GPU or accelerato",
-      "status": "partial",
-      "why": "Experience: asks for 1 year; project work may count"
-     },
-     {
-      "text": "Experience using Python and C++ to build, profile, or optimize research prototypes, including deep learning or LLM serving frameworks (e.g., PyTorch, vLLM).",
-      "status": "met",
-      "why": "Has: Python, Machine learning / AI (learning)"
-     },
-     {
-      "text": "Experience writing or optimizing GPU kernels (e.g., CUDA, Triton) or analyzing GPU performance through profiling or roofline analysis.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience designing or evaluating scheduling, batching, sharding, routing, caching, or resource allocation policies for computer systems, using experiments, si",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience with KV cache management, context compression, or the efficiency of multi-step or agentic LLM workflows.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Prior research experience evidenced by publications at peer-reviewed venues in systems, machine learning, or computer architecture.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Experience collaborating with researchers and/or product development teams on a research or applied project.",
-      "status": "met",
-      "why": "Has: Team software project"
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 4,
-     "preferred_total": 5
-    }
-   },
-   "matched": [
-    "Python",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [
-    "PyTorch / TensorFlow"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI Systems Architecture & Codesign",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
-   "source": "Microsoft careers",
-   "posted": "2026-12-18",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557140508",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 28,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, STEM, or a relevant field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Experience building and evaluating research prototypes or production systems for LLM inference.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Proficient programming skills in Python and C++/CUDA, with hands-on experience in systems software such as inference engines, GPU kernels or runtime schedulers.",
-      "status": "met",
-      "why": "Has: Python"
-     },
-     {
-      "text": "ML compiler tooling and operator optimization, CUDA kernels & Pytorch model graphs, roofline performance analysis",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "LLM serving stack within vLLM, TRT-LLM or SGLang or similar; Batching, paged KV management & memory budgeting, workload simulation, and memory systems knowledge",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "AI-assisted agentic flows, preferably in the HW design space will be a major plus.",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "Working knowledge of attention optimization schemes like Sparse attention, KV management and long context processing.",
-      "status": "check",
-      "why": "Coursework or background (check his classes)"
-     },
-     {
-      "text": "Large-scale inference: tensor, expert or pipeline parallelism, Mixture-of-Experts (MoE) inference, and multi-GPU communication.",
-      "status": "soft",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 1,
-     "preferred_met": 5,
-     "preferred_total": 5
-    }
-   },
-   "matched": [
-    "Python",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [
-    "PyTorch / TensorFlow"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - MSR AI Interaction and Learning",
-   "location": "United States, California, Mountain View; United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557141753",
-   "source": "Microsoft careers",
-   "posted": "2026-12-21",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557141753",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 30,
-    "skills": 15,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate Degree program in CS, EE or a related STEM field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "At least 2 years of experience conducting research, developing research software, and/or writing peer-reviewed publications.",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     },
-     {
-      "text": "Ability to identify important research problems and develop creative, rigorous approaches to addressing them.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Active research experience in one or more of the following areas: Foundation Models, Reinforcement Learning and Post-Training, Agents, Natural Language Processi",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning), Team software project"
-     },
-     {
-      "text": "Ability to collaborate effectively with a research mentor and with researchers, engineers, and product partners across Microsoft.",
-      "status": "met",
-      "why": "Has: Team software project"
-     },
-     {
-      "text": "Proficient interpersonal, cross-group, and cross-cultural collaboration skills.",
-      "status": "met",
-      "why": "Has: Team software project"
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 3,
-     "preferred_total": 4
-    }
-   },
-   "matched": [
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
-   "location": "Egypt, Cairo, Cairo",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
-   "source": "Microsoft careers",
-   "posted": "2026-12-18",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557073164",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 34,
-    "skills": 9,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Strong interest in technology, technical support, cloud computing, or information technology.",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Currently pursuing or recently completed a Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Strong problem-solving, communication, and collaboration skills.",
-      "status": "met",
-      "why": "Has: Team software project"
-     },
-     {
-      "text": "Willingness to learn new technologies and work in a team-oriented environment.",
-      "status": "soft",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Relevant coursework, academic projects, certifications, or previous internship experience in a technology-related field are considered a plus.",
-      "status": "met",
-      "why": "Your Lokr project (Rust + React encrypted file sharing)"
-     }
-    ],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 1.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 1,
-     "preferred_total": 1
-    }
-   },
-   "matched": [
-    "Team software project"
-   ],
-   "related": [
-    "Authentication (close to Cryptography / secure apps)"
-   ],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26"
-  },
-  {
-   "company": "Microsoft",
    "title": "Research Intern - AI System Architecture Modeling and Performance",
    "location": "United States, Washington, Redmond; United States, Oregon, Hillsboro",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
@@ -52720,6 +53526,505 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-21",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - MSR AI Interaction and Learning",
+   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557141753",
+   "source": "Microsoft careers",
+   "posted": "2026-12-21",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557141753",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 30,
+    "skills": 15,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently enrolled in a Doctorate Degree program in CS, EE or a related STEM field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "At least 2 years of experience conducting research, developing research software, and/or writing peer-reviewed publications.",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "Ability to identify important research problems and develop creative, rigorous approaches to addressing them.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Active research experience in one or more of the following areas: Foundation Models, Reinforcement Learning and Post-Training, Agents, Natural Language Processi",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning), Team software project"
+     },
+     {
+      "text": "Ability to collaborate effectively with a research mentor and with researchers, engineers, and product partners across Microsoft.",
+      "status": "met",
+      "why": "Has: Team software project"
+     },
+     {
+      "text": "Proficient interpersonal, cross-group, and cross-cultural collaboration skills.",
+      "status": "met",
+      "why": "Has: Team software project"
+     }
+    ],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 0.0,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 3,
+     "preferred_total": 4
+    }
+   },
+   "matched": [
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Technical Support Engineer Intern for People with Disabilities (Ignite Program)",
+   "location": "Egypt, Cairo, Cairo",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073164",
+   "source": "Microsoft careers",
+   "posted": "2026-12-18",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557073164",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 34,
+    "skills": 9,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Strong interest in technology, technical support, cloud computing, or information technology.",
+      "status": "soft",
+      "why": ""
+     },
+     {
+      "text": "Currently pursuing or recently completed a Bachelor's degree in Computer Science, Information Technology, Engineering, or a related field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Strong problem-solving, communication, and collaboration skills.",
+      "status": "met",
+      "why": "Has: Team software project"
+     },
+     {
+      "text": "Willingness to learn new technologies and work in a team-oriented environment.",
+      "status": "soft",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Relevant coursework, academic projects, certifications, or previous internship experience in a technology-related field are considered a plus.",
+      "status": "met",
+      "why": "Your Lokr project (Rust + React encrypted file sharing)"
+     }
+    ],
+    "summary": {
+     "required_checked": 2,
+     "required_met": 1.0,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 1,
+     "preferred_total": 1
+    }
+   },
+   "matched": [
+    "Team software project"
+   ],
+   "related": [
+    "Authentication (close to Cryptography / secure apps)"
+   ],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI Systems Architecture & Codesign",
+   "location": "United States, California, Mountain View; United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
+   "source": "Microsoft careers",
+   "posted": "2026-12-18",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557140508",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 28,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, STEM, or a relevant field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Experience building and evaluating research prototypes or production systems for LLM inference.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Proficient programming skills in Python and C++/CUDA, with hands-on experience in systems software such as inference engines, GPU kernels or runtime schedulers.",
+      "status": "met",
+      "why": "Has: Python"
+     },
+     {
+      "text": "ML compiler tooling and operator optimization, CUDA kernels & Pytorch model graphs, roofline performance analysis",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "LLM serving stack within vLLM, TRT-LLM or SGLang or similar; Batching, paged KV management & memory budgeting, workload simulation, and memory systems knowledge",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "AI-assisted agentic flows, preferably in the HW design space will be a major plus.",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "Working knowledge of attention optimization schemes like Sparse attention, KV management and long context processing.",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Large-scale inference: tensor, expert or pipeline parallelism, Mixture-of-Experts (MoE) inference, and multi-GPU communication.",
+      "status": "soft",
+      "why": ""
+     }
+    ],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 0.0,
+     "required_missing": 1,
+     "to_check": 1,
+     "preferred_met": 5,
+     "preferred_total": 5
+    }
+   },
+   "matched": [
+    "Python",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [
+    "C++ (close to Rust)"
+   ],
+   "gaps": [
+    "PyTorch / TensorFlow"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Data Accelerator Pathfinding",
+   "location": "United States, Oregon, Hillsboro; United States, California, Mountain View",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
+   "source": "Microsoft careers",
+   "posted": "2026-12-14",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557138196",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 36,
+    "skills": 22,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, STEM, or a relevant field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Background in computer architecture, memory systems, operating systems or databases.",
+      "status": "met",
+      "why": "Has: SQL / databases"
+     },
+     {
+      "text": "Experience with performance benchmarking.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "C/C++, Python and Linux.",
+      "status": "met",
+      "why": "Has: Python"
+     },
+     {
+      "text": "Familiarity with tools like vtune, emon, uprof, etc. is a plus",
+      "status": "check",
+      "why": "Coursework or background (check his classes)"
+     },
+     {
+      "text": "Familiarity with both Windows and Linux environments is a plus.",
+      "status": "check",
+      "why": "Coursework: Linux / shell (check his classes)"
+     }
+    ],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 0.0,
+     "required_missing": 1,
+     "to_check": 2,
+     "preferred_met": 2,
+     "preferred_total": 2
+    }
+   },
+   "matched": [
+    "Python",
+    "SQL / databases",
+    "Team software project"
+   ],
+   "related": [
+    "C++ (close to Rust)"
+   ],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Linux / shell"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - Efficient AI",
+   "location": "United States, Washington, Redmond",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
+   "source": "Microsoft careers",
+   "posted": "2026-12-16",
+   "source_id": "Microsoft",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557139312",
+   "score": 50,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 28,
+    "eligibility": 11,
+    "requirements": 0,
+    "capped": 50
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Currently enrolled in a Doctorate Degree program in Computer Science, Electrical or Computer Engineering, Operations Research, or a relevant field.",
+      "status": "missing",
+      "why": "Wants a current student (graduated December 2025)"
+     },
+     {
+      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
+      "status": "check",
+      "why": ""
+     }
+    ],
+    "preferred": [
+     {
+      "text": "1+ year(s) of research experience (academic or industry) in one or more areas such as systems for machine learning, LLM inference and serving, GPU or accelerato",
+      "status": "partial",
+      "why": "Experience: asks for 1 year; project work may count"
+     },
+     {
+      "text": "Experience using Python and C++ to build, profile, or optimize research prototypes, including deep learning or LLM serving frameworks (e.g., PyTorch, vLLM).",
+      "status": "met",
+      "why": "Has: Python, Machine learning / AI (learning)"
+     },
+     {
+      "text": "Experience writing or optimizing GPU kernels (e.g., CUDA, Triton) or analyzing GPU performance through profiling or roofline analysis.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience designing or evaluating scheduling, batching, sharding, routing, caching, or resource allocation policies for computer systems, using experiments, si",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience with KV cache management, context compression, or the efficiency of multi-step or agentic LLM workflows.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Prior research experience evidenced by publications at peer-reviewed venues in systems, machine learning, or computer architecture.",
+      "status": "met",
+      "why": "Has: Machine learning / AI (learning)"
+     },
+     {
+      "text": "Experience collaborating with researchers and/or product development teams on a research or applied project.",
+      "status": "met",
+      "why": "Has: Team software project"
+     }
+    ],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 0.0,
+     "required_missing": 1,
+     "to_check": 0,
+     "preferred_met": 4,
+     "preferred_total": 5
+    }
+   },
+   "matched": [
+    "Python",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [
+    "C++ (close to Rust)"
+   ],
+   "gaps": [
+    "PyTorch / TensorFlow"
+   ],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "warn",
+     "label": "Wants a current student"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-18",
    "last_seen": "2026-12-26"
   },
   {
@@ -53819,6 +55124,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Air Transport Services Group",
+   "title": "ATG Intern Enterprise Data Analytics",
+   "location": "Wilmington, OH",
+   "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://recruiting.ultipro.com/air1013atsg/jobboard/19b24670-858f-4e9c-83fe-19af689cc30f/opportunitydetail",
+   "score": 49,
+   "tier": "look",
+   "parts": {
+    "role": 18,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Atlas Copco Group",
    "title": "Data Analytics Intern",
    "location": "Rock Hill, SC",
@@ -53894,6 +55238,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-02",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Barge Design Solutions",
+   "title": "Digital Data and Analytics Intern",
+   "location": "Nashville, TN",
+   "url": "https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application",
+   "score": 49,
+   "tier": "look",
+   "parts": {
+    "role": 18,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -54089,6 +55472,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-18",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "CrowdStrike",
+   "title": "Associate Resource Coordinator, JAPAC (Remote, AUS)",
+   "location": "7 Locations",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Australia---Remote-NW/Associate-Resource-Coordinator--JAPAC--Remote--AUS-_R31371-1",
+   "source": "CrowdStrike careers",
+   "posted": "",
+   "source_id": "CrowdStrike",
+   "key": "wd:crowdstrike:r31371-1",
+   "score": 49,
+   "tier": "look",
+   "parts": {
+    "role": 12,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -54912,6 +56334,41 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-24",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "PayPal",
+   "title": "Privacy Compliance Analyst",
+   "location": "Scottsdale, Arizona, United States of America",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Scottsdale-Arizona-United-States-of-America/Privacy-Compliance-Analyst_R0139635",
+   "source": "PayPal careers",
+   "posted": "",
+   "source_id": "PayPal",
+   "key": "wd:paypal:r0139635",
+   "score": 49,
+   "tier": "look",
+   "parts": {
+    "role": 12,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -55914,6 +57371,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-02",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "State of Iowa",
+   "title": "Data Analytics and Visualization Intern",
+   "location": "Des Moines, IA",
+   "url": "https://www.governmentjobs.com/careers/iowa/jobs/5567242-0",
+   "source": "Simplify internship list",
+   "posted": "2026-12-02",
+   "source_id": "Simplify internship list",
+   "key": "url:https://www.governmentjobs.com/careers/iowa/jobs/5567242-0",
+   "score": 49,
+   "tier": "look",
+   "parts": {
+    "role": 18,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -57126,6 +58622,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Allen Institute",
+   "title": "ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health",
+   "location": "Seattle, WA",
+   "url": "https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Allen Lund Company",
    "title": "Data Integrity Intern",
    "location": "Orlando, FL",
@@ -57789,6 +59324,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Central Arizona Project",
+   "title": "Data Science Intern - Water Resources",
+   "location": "Phoenix, AZ",
+   "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0",
+   "source": "Simplify internship list",
+   "posted": "2026-12-17",
+   "source_id": "Simplify internship list",
+   "key": "url:https://www.governmentjobs.com/careers/capaz/jobs/5582298-0",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Chiesi",
    "title": "Data Governance Intern",
    "location": "Cary, NC",
@@ -57864,6 +59438,201 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-24",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "City of Eagan",
+   "title": "Geographic Information Systems Intern - GIS, Utilities",
+   "location": "Eagan, MN",
+   "url": "https://www.governmentjobs.com/careers/cityofeagan/jobs/5573139-0",
+   "source": "Simplify internship list",
+   "posted": "2026-12-08",
+   "source_id": "Simplify internship list",
+   "key": "url:https://www.governmentjobs.com/careers/cityofeagan/jobs/5573139-0",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Spring 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "City of Huntsville",
+   "title": "GIS Technical Assistant Intern",
+   "location": "Huntsville, AL",
+   "url": "https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0",
+   "source": "Simplify internship list",
+   "posted": "2026-12-23",
+   "source_id": "Simplify internship list",
+   "key": "url:https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "City of Lawrence, Kansas",
+   "title": "Homeless Solutions Data and Performance Intern",
+   "location": "Lawrence, KS",
+   "url": "https://jobs.dayforcehcm.com/en-US/cityoflawrence/CANDIDATEPORTAL/jobs/4865",
+   "source": "Simplify internship list",
+   "posted": "2026-12-10",
+   "source_id": "Simplify internship list",
+   "key": "url:https://jobs.dayforcehcm.com/en-us/cityoflawrence/candidateportal/jobs/4865",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "City of Mountain View",
+   "title": "Information Technology Intern - GIS",
+   "location": "Mountain View, CA",
+   "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0",
+   "source": "Simplify internship list",
+   "posted": "2026-12-21",
+   "source_id": "Simplify internship list",
+   "key": "url:https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "City of Redlands",
+   "title": "Work Experience Program Intern - Geographic Information Systems, GIS",
+   "location": "Redlands, CA",
+   "url": "https://www.governmentjobs.com/careers/redlands/jobs/5529500-0",
+   "source": "Simplify internship list",
+   "posted": "2026-12-09",
+   "source_id": "Simplify internship list",
+   "key": "url:https://www.governmentjobs.com/careers/redlands/jobs/5529500-0",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -58413,6 +60182,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Farm Bureau Financial Services",
+   "title": "Information Technology Intern",
+   "location": "West Des Moines, IA",
+   "url": "https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Federal Home Loan Bank of Indianapolis",
    "title": "Analytics Engineer Intern",
    "location": "Indianapolis, IN",
@@ -58725,6 +60533,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Girl Scouts of Eastern Missouri",
+   "title": "Data Quality Intern",
+   "location": "St. Louis, MO",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1dd871d3f35d320c2e0886b85a9ba42e/jobs/291679",
+   "source": "Simplify internship list",
+   "posted": "2026-12-01",
+   "source_id": "Simplify internship list",
+   "key": "url:https://www.paycomonline.net/v4/ats/web.php/portal/1dd871d3f35d320c2e0886b85a9ba42e/jobs/291679",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Global Partners",
    "title": "Data Science Intern",
    "location": "Newton, MA",
@@ -58878,6 +60725,123 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-16",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Henkel",
+   "title": "Business Analytics Intern",
+   "location": "Culver City, CA",
+   "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Henkel",
+   "title": "Pricing and Analytics Intern",
+   "location": "Rocky Hill, CT",
+   "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Henkel",
+   "title": "R&D Consumer Technology & Insights Intern - Summer 2027",
+   "location": "Darien, CT",
+   "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -59938,6 +61902,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Merced County",
+   "title": "Geographic Information Systems (GIS) Intern",
+   "location": "Merced, CA",
+   "url": "https://www.governmentjobs.com/careers/merced/jobs/5583123-0",
+   "source": "Simplify internship list",
+   "posted": "2026-12-16",
+   "source_id": "Simplify internship list",
+   "key": "url:https://www.governmentjobs.com/careers/merced/jobs/5583123-0",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Metropolitan Family Services",
    "title": "Business Intelligence Intern - Information Systems Department",
    "location": "Chicago, IL",
@@ -60013,6 +62016,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-18",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Data-Driven Estimation and Control for Spatiotemporal Dynamics Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/8ee0515f-30c3-2dc9-a26e-72e6966451e5/apply",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://merl.clearcompany.com/careers/jobs/8ee0515f-30c3-2dc9-a26e-72e6966451e5",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
@@ -61654,6 +63696,84 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "University of New Mexico",
+   "title": "Student Research Data Assistant Intern",
+   "location": "Albuquerque, NM",
+   "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38627/application?c=unm",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://unm.csod.com/ux/ats/careersite/18/requisition/38627/application",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "University of New Mexico",
+   "title": "Student Technical Specialist Intern",
+   "location": "Albuquerque, NM",
+   "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38787/application?c=unm",
+   "source": "Simplify internship list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify internship list",
+   "key": "url:https://unm.csod.com/ux/ats/careersite/18/requisition/38787/application",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Winter 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Vallourec",
    "title": "Data Analyst Intern",
    "location": "Houston, TX",
@@ -62607,14 +64727,14 @@
    "last_seen": "2026-12-26"
   },
   {
-   "company": "Bank of Montreal",
-   "title": "Business and Process Analyst New Grad",
-   "location": "Chicago, IL",
-   "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260032809-1",
+   "company": "Baltimore County",
+   "title": "Geographic Information System Specialist 1",
+   "location": "Towson, MD",
+   "url": "https://www.governmentjobs.com/careers/baltimorecounty/jobs/5572438-0",
    "source": "Simplify New Grad list",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "source_id": "Simplify New Grad list",
-   "key": "wd:bmo:r260032809-1",
+   "key": "url:https://www.governmentjobs.com/careers/baltimorecounty/jobs/5572438-0",
    "score": 43,
    "tier": "look",
    "parts": {
@@ -63504,6 +65624,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "MSC Mediterranean Shipping Company",
+   "title": "Export Trade Analyst",
+   "location": "NYC",
+   "url": "https://msc.csod.com/ux/ats/careersite/4/requisition/4957/application?c=msc",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://msc.csod.com/ux/ats/careersite/4/requisition/4957/application",
+   "score": 43,
+   "tier": "look",
+   "parts": {
+    "role": 6,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Menarini Group",
    "title": "Associate Insights Analyst - US Medical Affairs",
    "location": "Bridgewater, NJ",
@@ -64099,6 +66258,45 @@
    "last_seen": "2026-12-26"
   },
   {
+   "company": "Vertex Education",
+   "title": "PIMS Specialist",
+   "location": "Glenside, PA",
+   "url": "https://vertexeducation.wd1.myworkdayjobs.com/vertexcareers/job/Glenside-PA/PIMS-Specialist_R12770",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-16",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:vertexeducation:r12770",
+   "score": 43,
+   "tier": "look",
+   "parts": {
+    "role": 6,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
    "company": "Weekday AI",
    "title": "Associate Forward Deployed Engineer",
    "location": "Remote in USA",
@@ -64139,6 +66337,49 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-21",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "company": "Würth Industry USA",
+   "title": "Article Control Specialist",
+   "location": "Bondurant, IA; Greenwood, IN; Sanford, FL; Brooklyn Park, MN; Roanoke, VA; Gainesville, GA",
+   "url": "https://recruiting.ultipro.com/wur1001wgna/JobBoard/34e6b3d9-3d90-4d17-8e3f-b817be812748/OpportunityDetail?opportunityId=0c4a6f37-2750-48d9-b86b-55cf43d955de",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-26",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://recruiting.ultipro.com/wur1001wgna/jobboard/34e6b3d9-3d90-4d17-8e3f-b817be812748/opportunitydetail",
+   "score": 43,
+   "tier": "look",
+   "parts": {
+    "role": 6,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Florida"
+    },
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "home",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-26",
    "last_seen": "2026-12-26"
   },
   {
