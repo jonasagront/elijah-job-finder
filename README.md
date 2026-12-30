@@ -9,7 +9,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1298 matches** as of Dec 30, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1315 matches** as of Dec 30, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -29,9 +29,9 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 96 | MongoDB | Software Engineer 2, Atlas Growth Partner Integrations | Full-time | 2.5 of 3 | New York City | 2026-12-15 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8383896) |
 | 96 | Roblox | Software Engineer, Account Authentication | Full-time | 2.5 of 3 | San Mateo, CA, United States | 2026-12-18 | [Apply](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) |
 | 95 | AeroVironment | Software Quality Assurance Engineering Intern | Internship | 3 of 5 | Melbourne, FL | 2026-12-10 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) |
+| 95 | Databricks | AI FDE (Forward Deployed Engineer) - New Grad (2027) 🆕 | Full-time | – | New York City, New York; San Francisco,  | 2026-12-23 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
 | 95 | Leidos | Software Developer | Full-time | 3 of 4 | Eagan, MN | 2026-12-14 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173) |
 | 95 | Microsoft | Software Engineer - CTJ - Poly | Full-time | 1 of 2 | United States, Washington, Redmond; Unit | 2026-12-15 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557025694) |
-| 95 | Microsoft | Software Engineer - CTJ - POLY | Full-time | 1 of 2 | United States, Maryland, Annapolis Junct | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | 95 | Roblox | [2027] Security Software Engineer, Early Career | Full-time | 3.5 of 4 | San Mateo, CA, United States | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
 | 95 | Vermeer | IT Software Engineer | Full-time | 5 of 6 | Remote in USA | 2026-12-15 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) |
 | 94 | Anthropic | Safeguards Enforcement Analyst, Cryptography | Full-time | 3 of 3 | Boston, MA; New York City, NY; San Franc | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) |

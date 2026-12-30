@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:19:31+00:00",
+ "updated": "2026-12-30T23:35:26+00:00",
  "jobs": [
   {
    "company": "Anthropic",
@@ -1659,6 +1659,60 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "Databricks",
+   "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
+   "location": "New York City, New York; San Francisco, California",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+   "source": "Databricks careers",
+   "posted": "2026-12-23",
+   "source_id": "Databricks",
+   "key": "gr:8975456002",
+   "score": 95,
+   "tier": "strong",
+   "parts": {
+    "role": 40,
+    "skills": 30,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [
+    "Python",
+    "Machine learning / AI (learning)",
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [
+    "Spring (close to Backend / REST APIs (Axum))"
+   ],
+   "gaps": [
+    "Spark / big data",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "good",
+     "label": "Grad window 2027 fits"
+    },
+    {
+     "kind": "info",
+     "label": "U.S. person / ITAR",
+     "id": "citizen"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "Leidos",
    "title": "Software Developer",
    "location": "Eagan, MN",
@@ -1928,143 +1982,6 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Software Engineer - CTJ - POLY",
-   "location": "United States, Maryland, Annapolis Junction",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
-   "source": "Microsoft careers",
-   "posted": "2026-12-04",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557113844",
-   "score": 95,
-   "tier": "strong",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 25,
-    "requirements": -5,
-    "capped": 0
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree in Computer Science, or related technical discipline with proven experience coding in languages including, but not limited to, C, C++, C#, Jav",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "OR equivalent experience.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "The successful candidate must have an active U.S. Government Top Secret Clearance with access to Sensitive Compartmented Information (SCI) based on a Single Sco",
-      "status": "missing",
-      "why": "Needs a clearance you'd already have to hold"
-     },
-     {
-      "text": "Clearance Verification: This position requires successful verification of the stated security clearance to meet federal government customer requirements. You wi",
-      "status": "check",
-      "why": "U.S. citizenship / U.S. person (set us_citizen in profile.toml)"
-     },
-     {
-      "text": "Microsoft Cloud Background Check: This position will be required to pass the Microsoft Cloud background check upon hire/transfer and every two years thereafter.",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Citizenship & Citizenship Verification: This position requires verification of U.S. citizenship due to citizenship-based legal restrictions. Specifically, this ",
-      "status": "check",
-      "why": "U.S. citizenship / U.S. person (set us_citizen in profile.toml)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Experience working on large-scale distributed services with on-call responsibilities.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "4+ years of experience with PowerShell, C#, or C++ (or similar tech)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "Understanding and experience with CI/CD concepts, including Azure DevOps and GitHub (or similar tech)",
-      "status": "missing",
-      "why": "Not on the resume: Git / GitHub, Cloud (AWS / Azure / GCP), CI/CD"
-     },
-     {
-      "text": "Ability to build and influence broadly towards common goals and priorities.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Ownership of end-to-end project lifecycle with solid project management and communication skills.",
-      "status": "met",
-      "why": "Has: Customer service / communication"
-     },
-     {
-      "text": "Ability to thrive with the ambiguity associated with working in a fast-paced and changing environment.",
-      "status": "soft",
-      "why": ""
-     },
-     {
-      "text": "Demonstrated communication skills and ability to collaborate in a multi-disciplinary team consisting of Software Engineers, Program Managers, Security Researche",
-      "status": "met",
-      "why": "Has: Team software project, Customer service / communication"
-     }
-    ],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 1.0,
-     "required_missing": 1,
-     "to_check": 2,
-     "preferred_met": 2,
-     "preferred_total": 4
-    }
-   },
-   "matched": [
-    "Python",
-    "TypeScript / JavaScript",
-    "Cryptography / secure apps",
-    "Java",
-    "Team software project",
-    "Customer service / communication"
-   ],
-   "related": [
-    "C++ (close to Rust)"
-   ],
-   "gaps": [
-    "Git / GitHub",
-    "Cloud (AWS / Azure / GCP)",
-    "C# / .NET",
-    "CI/CD"
-   ],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "U.S. person / ITAR",
-     "id": "citizen"
-    },
-    {
-     "kind": "info",
-     "label": "Clearance",
-     "id": "clearance"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-04",
    "last_seen": "2026-12-30"
   },
   {
@@ -15395,6 +15312,45 @@
   },
   {
    "company": "Microsoft",
+   "title": "Software Engineer",
+   "location": "Annapolis Junction, MD",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-04",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557113844",
+   "score": 65,
+   "tier": "good",
+   "parts": {
+    "role": 28,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Microsoft",
    "title": "Software Engineering - CoreAI",
    "location": "United States",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
@@ -15786,6 +15742,45 @@
    "years": 1,
    "has_description": true,
    "first_seen": "2026-12-15",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Visa",
+   "title": "Software Engineer",
+   "location": "Bellevue, WA",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:visa:sw-engineer_ref088996w-2",
+   "score": 65,
+   "tier": "good",
+   "parts": {
+    "role": 28,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -16859,45 +16854,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "CapTech Consulting",
-   "title": "Data Engineering Associate Consultant",
-   "location": "Philadelphia, PA; Richmond, VA; Charlotte, NC; Columbus, OH; Denver, CO; Atlanta, GA",
-   "url": "https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-21",
-   "source_id": "Simplify New Grad list",
-   "key": "sm:744000168303097",
-   "score": 63,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-22",
    "last_seen": "2026-12-30"
   },
   {
@@ -18177,45 +18133,6 @@
    "last_seen": "2026-12-30"
   },
   {
-   "company": "JANSON",
-   "title": "Junior Data Analyst/Developer",
-   "location": "Killeen, TX",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3920699",
-   "source": "Simplify New Grad list",
-   "posted": "2026-11-30",
-   "source_id": "Simplify New Grad list",
-   "key": "url:https://recruiting.paylocity.com/recruiting/jobs/details/3920699",
-   "score": 63,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-30"
-  },
-  {
    "company": "Johns Hopkins Applied Physics Laboratory",
    "title": "AI Engineer",
    "location": "Laurel, MD",
@@ -18447,6 +18364,123 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-25",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Loop",
+   "title": "AI Software Engineer New Grad",
+   "location": "Chicago, IL",
+   "url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Loop",
+   "title": "AI Software Engineer New Grad",
+   "location": "SF",
+   "url": "https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Loop",
+   "title": "AI Software Engineer New Grad",
+   "location": "NYC",
+   "url": "https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -19445,6 +19479,45 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "RWS",
+   "title": "AI Data Specialist - Maltese",
+   "location": "London, UK; Birkirkara, Malta; Sliema, Malta; SF; Detroit, MI; Brussels, Belgium; Rome, Metropolitan City of Rome Capital, Italy; Melbourne VIC, Australia; NYC; Berlin, Germany; Valletta, Malta",
+   "url": "https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489/apply",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify New Grad list",
+   "key": "le:5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489",
+   "score": 63,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "Ramp",
    "title": "Technical Consultant, NetSuite | Commercial",
    "location": "Remote (US)",
@@ -19687,45 +19760,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Rush University System for Health",
-   "title": "Forward Deployed Engineer - AI & Healthcare Technology",
-   "location": "Chicago, IL",
-   "url": "https://rush.wd501.myworkdayjobs.com/JoinRush/job/Chicago-Triangle-Office-Building-TOB/Forward-Deployed-Engineer_27108-1",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-18",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:rush:27108-1",
-   "score": 63,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-26",
    "last_seen": "2026-12-30"
   },
   {
@@ -20475,45 +20509,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Ventura Foods",
-   "title": "Associate AI Engineer",
-   "location": "Irvine, CA",
-   "url": "https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-29",
-   "source_id": "Simplify New Grad list",
-   "key": "url:https://jobs.venturafoods.com/job/irvine-associate-ai-engineer-ca-92618/1452644800",
-   "score": 63,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -22061,49 +22056,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Bealls",
-   "title": "AI Specialist",
-   "location": "Bradenton, FL",
-   "url": "https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000JT",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-29",
-   "source_id": "Simplify New Grad list",
-   "key": "url:https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl",
-   "score": 59,
-   "tier": "good",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Florida"
-    },
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "home",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -25087,6 +25039,45 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "Q2",
+   "title": "Software Engineer",
+   "location": "Austin, TX; Lincoln, NE",
+   "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:q2ebanking:req-13280",
+   "score": 59,
+   "tier": "good",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "Radical Health",
    "title": "Software Engineer",
    "location": "SF",
@@ -26130,6 +26121,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-26",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "The Jackson Laboratory",
+   "title": "Associate Scientific Software Engineer",
+   "location": "Bar Harbor, ME; Farmington, CT",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:thejacksonlaboratory:jr006495",
+   "score": 59,
+   "tier": "good",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -27352,84 +27382,6 @@
    "last_seen": "2026-12-30"
   },
   {
-   "company": "Boehringer Ingelheim",
-   "title": "IT Advanced Applications Co-op - AI",
-   "location": "Athens, GA",
-   "url": "https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors",
-   "source": "Simplify internship list",
-   "posted": "2026-12-28",
-   "source_id": "Simplify internship list",
-   "key": "url:https://jobs.boehringer-ingelheim.com/job/athens,-ga-co-op-it-advanced-applications,-ai-2-roles-unit/1436452133",
-   "score": 58,
-   "tier": "good",
-   "parts": {
-    "role": 30,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 58
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-28",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Bosch Home Comfort",
-   "title": "Software Engineer Intern - Agentic AI Platform",
-   "location": "Sunnyvale, CA",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
-   "source": "Simplify internship list",
-   "posted": "2026-12-22",
-   "source_id": "Simplify internship list",
-   "key": "sm:744000168532854",
-   "score": 58,
-   "tier": "good",
-   "parts": {
-    "role": 30,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 58
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30"
-  },
-  {
    "company": "ByteDance",
    "title": "Software Engineer Intern - CIS",
    "location": "San Jose, CA",
@@ -28021,12 +27973,12 @@
   {
    "company": "Lyft",
    "title": "Data Scientist, Causal Inference - Lyft Go",
-   "location": "San Francisco, CA",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002",
    "source": "Lyft careers",
    "posted": "2026-12-23",
    "source_id": "Lyft",
-   "key": "gr:8995781002",
+   "key": "gr:8995808002",
    "score": 58,
    "tier": "good",
    "parts": {
@@ -28117,12 +28069,12 @@
   {
    "company": "Lyft",
    "title": "Data Scientist, Causal Inference - Lyft Go",
-   "location": "New York, NY",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002",
+   "location": "San Francisco, CA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002",
    "source": "Lyft careers",
    "posted": "2026-12-23",
    "source_id": "Lyft",
-   "key": "gr:8995808002",
+   "key": "gr:8995781002",
    "score": 58,
    "tier": "good",
    "parts": {
@@ -28258,6 +28210,84 @@
    "posted": "2026-12-15",
    "source_id": "Simplify internship list",
    "key": "url:https://www.metacareers.com/jobs/1209043004893414",
+   "score": 58,
+   "tier": "good",
+   "parts": {
+    "role": 28,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 58
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Software Engineer Intern - CoreAI",
+   "location": "SF; Redmond, WA; NYC",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "source": "Simplify internship list",
+   "posted": "2026-12-07",
+   "source_id": "Simplify internship list",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "score": 58,
+   "tier": "good",
+   "parts": {
+    "role": 28,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 58
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - AI GPU Optimization for Inference",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+   "source": "Simplify internship list",
+   "posted": "2026-12-15",
+   "source_id": "Simplify internship list",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557138831",
    "score": 58,
    "tier": "good",
    "parts": {
@@ -30256,6 +30286,45 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "Brooks Running",
+   "title": "AI & Data Innovation Intern",
+   "location": "Seattle, WA",
+   "url": "https://careers.brooksrunning.com/us/en/job/P-100099",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.brooksrunning.com/us/en/job/p-100099",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "CDPHP",
    "title": "College Intern - AI Engineering",
    "location": "Rochester, NY; De Witt, NY; Utica, NY; Albany, NY; Binghamton, NY; Buffalo, NY",
@@ -30331,123 +30400,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "CarMax",
-   "title": "Software Engineer Intern - HR Platform",
-   "location": "Richmond, VA",
-   "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---HR-Platform_JR-191462",
-   "source": "Simplify internship list",
-   "posted": "2026-12-11",
-   "source_id": "Simplify internship list",
-   "key": "wd:carmax:jr-191462",
-   "score": 57,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "CarMax",
-   "title": "Software Engineer Intern - Pay Platform",
-   "location": "Richmond, VA",
-   "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---Pay-Platform_JR-191446",
-   "source": "Simplify internship list",
-   "posted": "2026-12-11",
-   "source_id": "Simplify internship list",
-   "key": "wd:carmax:jr-191446",
-   "score": 57,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "CarMax",
-   "title": "Software Engineering & AI Intern",
-   "location": "Richmond, VA",
-   "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447",
-   "source": "Simplify internship list",
-   "posted": "2026-12-11",
-   "source_id": "Simplify internship list",
-   "key": "wd:carmax:jr-191447",
-   "score": 57,
-   "tier": "good",
-   "parts": {
-    "role": 26,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-12",
    "last_seen": "2026-12-30"
   },
   {
@@ -30604,6 +30556,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-16",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Colorfuel",
+   "title": "Software Developer Intern",
+   "location": "Minneapolis, MN",
+   "url": "https://colorfuel.bamboohr.com/careers/59/",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://colorfuel.bamboohr.com/careers/59",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -31427,6 +31418,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-11",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Genmab",
+   "title": "Data Engineer and Analyst Intern - Databricks",
+   "location": "Princeton, NJ",
+   "url": "https://careers.genmab.com/global/en/job/R18979",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.genmab.com/global/en/job/r18979",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -32838,6 +32868,45 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "MITRE",
+   "title": "AI Engineer Intern",
+   "location": "McLean, VA; Bedford, MA",
+   "url": "https://careers.mitre.org/us/en/job/R117620",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.mitre.org/us/en/job/r117620",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "Marmon Holdings",
    "title": "AI Development Intern - Data Services",
    "location": "Chicago, IL",
@@ -33691,6 +33760,95 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-03",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Roblox",
+   "title": "Technical Developer Support Specialist, Jumpstart (Part-Time Contract)",
+   "location": "Remote",
+   "url": "https://careers.roblox.com/jobs/8493017?gh_jid=8493017",
+   "source": "Roblox careers",
+   "posted": "2026-12-30",
+   "source_id": "Roblox",
+   "key": "gr:8493017",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 32,
+    "skills": 6,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Roblox Studio: Advanced proficiency with Roblox Studio, including core building tools, asset management, and game structure.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Troubleshooting: Ability to diagnose and resolve common Roblox Studio, building, and development issues.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Scripting & Mechanics: Strong proficiency in Lua/Luau scripting and implementing advanced game mechanics.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Specialized Skills: Expertise in areas such as 3D modeling, UI design, and other game development disciplines.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Experience: Typically 4+ years of active development on Roblox or similar interactive 3D platforms.",
+      "status": "check",
+      "why": ""
+     },
+     {
+      "text": "Communication: Excellent communication skills, with the ability to break down complex technical concepts and ideas into simple, clear, and easy-to-understand ex",
+      "status": "met",
+      "why": "Has: Customer service / communication"
+     },
+     {
+      "text": "Reporting: able to clearly communicate progress, challenges, findings, and recommendations in a concise and easy-to-follow manner.",
+      "status": "soft",
+      "why": ""
+     }
+    ],
+    "preferred": [],
+    "summary": {
+     "required_checked": 1,
+     "required_met": 1.0,
+     "required_missing": 0,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 0
+    }
+   },
+   "matched": [
+    "Team software project",
+    "Customer service / communication"
+   ],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Remote"
+    },
+    {
+     "kind": "info",
+     "label": "Level not stated"
+    }
+   ],
+   "kind": "full-time",
+   "near": "remote",
+   "years": null,
+   "has_description": true,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -34763,6 +34921,45 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "Univera Healthcare",
+   "title": "College Intern - AI Engineering",
+   "location": "Rochester, NY; De Witt, NY; Utica, NY; Albany, NY; Binghamton, NY; Buffalo, NY",
+   "url": "https://careers.univerahealthcare.com/us/en/job/JR104463",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.univerahealthcare.com/us/en/job/jr104463",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Spring 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "University of Nevada, Reno",
    "title": "Junior Web Developer Intern - Student Worker",
    "location": "Reno, NV",
@@ -34799,6 +34996,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-09",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "WPS Health Solutions",
+   "title": "Data & AI Governance Analyst Intern",
+   "location": "Madison, WI",
+   "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc",
+   "source": "Simplify internship list",
+   "posted": "2026-12-17",
+   "source_id": "Simplify internship list",
+   "key": "url:https://recruiting2.ultipro.com/wis1003/jobboard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/opportunitydetail",
+   "score": 57,
+   "tier": "good",
+   "parts": {
+    "role": 26,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-16",
    "last_seen": "2026-12-30"
   },
   {
@@ -35696,125 +35932,6 @@
   },
   {
    "company": "Capital One",
-   "title": "Full Stack Engineer 4- People Tech- GenAI & Agentic Systems (LangChain, LangGraph)",
-   "location": "McLean, VA; Richmond, VA; New York, NY; Plano, TX",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--People-Tech--GenAI---Agentic-Systems--LangChain--LangGraph-_R1006035",
-   "source": "Capital One careers",
-   "posted": "2026-12-16",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1006035",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master’s Degree in Computer Science or a related field",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "7+ years of experience in coding with more than two of the following: Python, Java, JavaScript, TypeScript, SQL, or Go",
-      "status": "missing",
-      "why": "Experience: asks for 7+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with database and database management systems",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience contributing to open source frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience creating synchronous and asynchronous APIs",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "Experience with interactive AI tooling to accelerate productivity, utilizing capabilities beyond basic code completion",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 1,
-     "preferred_total": 8
-    }
-   },
-   "matched": [
-    "Python",
-    "TypeScript / JavaScript",
-    "Java",
-    "SQL / databases",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "Node.js",
-    "Testing (unit / integration)",
-    "CI/CD",
-    "Agile / Scrum",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Capital One",
    "title": "Machine Learning Engineer 4 - Machine Learning Experiences (MLX)",
    "location": "San Jose, CA; McLean, VA; Cambridge, MA; Richmond, VA; San Francisco, CA; New York, NY",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Machine-Learning-Engineer-4---Machine-Learning-Experiences--MLX-_R1004237",
@@ -36292,6 +36409,757 @@
    "years": 4,
    "has_description": true,
    "first_seen": "2026-12-05",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full Stack Engineer 4 (Java, AWS)",
+   "location": "Richmond, VA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--Java--AWS-_R1002590-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-30",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1002590-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full-stack Engineer 4 (Python, Java)",
+   "location": "Richmond, VA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Python--Java-_R1001276-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-30",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1001276-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full Stack Engineer 4",
+   "location": "McLean, VA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1002591-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-30",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1002591-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full-stack Engineer 4 (React, TypeScript, AWS)",
+   "location": "McLean, VA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--React--TypeScript--AWS-_R1001273-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-30",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1001273-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Capital One",
+   "title": "Full Stack Engineer 4",
+   "location": "Richmond, VA",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1003306-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-30",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1003306-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "Master’s Degree in Computer Science or a related field",
+      "status": "missing",
+      "why": "Asks for a graduate degree"
+     },
+     {
+      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with database and database management systems",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience contributing to open source frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience creating synchronous and asynchronous APIs",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
+      "status": "missing",
+      "why": "Experience: asks for 3+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 3,
+     "required_met": 1.0,
+     "required_missing": 2,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "React / frontend UI",
+    "TypeScript / JavaScript",
+    "Rust",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Git / GitHub",
+    "Cloud (AWS / Azure / GCP)",
+    "Docker / Kubernetes",
+    "C# / .NET",
+    "Node.js",
+    "Testing (unit / integration)",
+    "CI/CD",
+    "Agile / Scrum",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Capital One",
+   "title": "Data Engineer 4",
+   "location": "Chicago, IL",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Data-Engineer-4_R1007551-1",
+   "source": "Capital One careers",
+   "posted": "2026-12-30",
+   "source_id": "Capital One",
+   "key": "wd:capitalone:r1007551-1",
+   "score": 55,
+   "tier": "look",
+   "parts": {
+    "role": 40,
+    "skills": 35,
+    "eligibility": 7,
+    "requirements": 0,
+    "capped": 55
+   },
+   "quals": {
+    "required": [
+     {
+      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
+      "status": "met",
+      "why": "Has a B.S. in Computer Science"
+     },
+     {
+      "text": "At least 4 years of experience in application development (Internship experience does not apply)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience in distributed data",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with SQL",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience with one programming language (Python, Java, or Scala)",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 2 years of experience in data pipeline design and development",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "At least 1 year of experience in data modeling and designing end-to-end data solutions using both relational and non-relational database systems",
+      "status": "partial",
+      "why": "Experience: asks for 1 year; project work may count"
+     }
+    ],
+    "preferred": [
+     {
+      "text": "7+ years of experience in application development with demonstrated proficiency in Python, SQL, Scala, or Java",
+      "status": "missing",
+      "why": "Experience: asks for 7+ years (new grad)"
+     },
+     {
+      "text": "4+ years of hands-on experience designing, deploying and operating data workloads in at least one public cloud environment (AWS, Microsoft Azure, or Google Clou",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience building or supporting distributed data or compute workloads using tools such as EMR, Spark, Glue, or Databricks",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience designing, implementing, and operating real-time or streaming data pipelines",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "2+ years of experience working on data observability (e.g., Monte Carlo, Splunk) or data orchestration tools (e.g., Airflow, Dagster)",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience working with unstructured or semistructured data using NoSQL databases (e.g., MongoDB, Cassandra, DynamoDB)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "4+ years of experience designing and supporting data warehousing solutions (e.g., Snowflake, Redshift)",
+      "status": "missing",
+      "why": "Experience: asks for 4+ years (new grad)"
+     },
+     {
+      "text": "2+ years of experience working in an Agile development environment",
+      "status": "missing",
+      "why": "Experience: asks for 2+ years (new grad)"
+     }
+    ],
+    "summary": {
+     "required_checked": 7,
+     "required_met": 1.5,
+     "required_missing": 5,
+     "to_check": 0,
+     "preferred_met": 0,
+     "preferred_total": 8
+    }
+   },
+   "matched": [
+    "Python",
+    "Cryptography / secure apps",
+    "Java",
+    "SQL / databases",
+    "Full-stack web apps",
+    "Machine learning / AI (learning)",
+    "Team software project"
+   ],
+   "related": [],
+   "gaps": [
+    "Cloud (AWS / Azure / GCP)",
+    "Agile / Scrum",
+    "Spark / big data",
+    "Statistics"
+   ],
+   "flags": [
+    {
+     "kind": "warn",
+     "label": "Asks 4+ years experience"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": 4,
+   "has_description": true,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -38732,621 +39600,6 @@
    "years": 4,
    "has_description": true,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Capital One",
-   "title": "Full Stack Engineer 4 (Java, AWS)",
-   "location": "Richmond, VA",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--Java--AWS-_R1002590-1",
-   "source": "Capital One careers",
-   "posted": "2026-12-18",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1002590-1",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master’s Degree in Computer Science or a related field",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
-      "status": "missing",
-      "why": "Experience: asks for 7+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with database and database management systems",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience contributing to open source frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience creating synchronous and asynchronous APIs",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 8
-    }
-   },
-   "matched": [
-    "Python",
-    "React / frontend UI",
-    "TypeScript / JavaScript",
-    "Rust",
-    "Java",
-    "SQL / databases",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Git / GitHub",
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "C# / .NET",
-    "Node.js",
-    "Testing (unit / integration)",
-    "CI/CD",
-    "Agile / Scrum",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Capital One",
-   "title": "Full-stack Engineer 4 (Python, Java)",
-   "location": "Richmond, VA",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Python--Java-_R1001276-1",
-   "source": "Capital One careers",
-   "posted": "2026-12-18",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1001276-1",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master’s Degree in Computer Science or a related field",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
-      "status": "missing",
-      "why": "Experience: asks for 7+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with database and database management systems",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience contributing to open source frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience creating synchronous and asynchronous APIs",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 8
-    }
-   },
-   "matched": [
-    "Python",
-    "React / frontend UI",
-    "TypeScript / JavaScript",
-    "Rust",
-    "Java",
-    "SQL / databases",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Git / GitHub",
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "C# / .NET",
-    "Node.js",
-    "Testing (unit / integration)",
-    "CI/CD",
-    "Agile / Scrum",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Capital One",
-   "title": "Full Stack Engineer 4",
-   "location": "McLean, VA",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1002591-1",
-   "source": "Capital One careers",
-   "posted": "2026-12-18",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1002591-1",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master’s Degree in Computer Science or a related field",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
-      "status": "missing",
-      "why": "Experience: asks for 7+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with database and database management systems",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience contributing to open source frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience creating synchronous and asynchronous APIs",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 8
-    }
-   },
-   "matched": [
-    "Python",
-    "React / frontend UI",
-    "TypeScript / JavaScript",
-    "Rust",
-    "Java",
-    "SQL / databases",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Git / GitHub",
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "C# / .NET",
-    "Node.js",
-    "Testing (unit / integration)",
-    "CI/CD",
-    "Agile / Scrum",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Capital One",
-   "title": "Full-stack Engineer 4 (React, TypeScript, AWS)",
-   "location": "McLean, VA",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--React--TypeScript--AWS-_R1001273-1",
-   "source": "Capital One careers",
-   "posted": "2026-12-18",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1001273-1",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master’s Degree in Computer Science or a related field",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
-      "status": "missing",
-      "why": "Experience: asks for 7+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with database and database management systems",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience contributing to open source frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience creating synchronous and asynchronous APIs",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 8
-    }
-   },
-   "matched": [
-    "Python",
-    "React / frontend UI",
-    "TypeScript / JavaScript",
-    "Rust",
-    "Java",
-    "SQL / databases",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Git / GitHub",
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "C# / .NET",
-    "Node.js",
-    "Testing (unit / integration)",
-    "CI/CD",
-    "Agile / Scrum",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Capital One",
-   "title": "Full Stack Engineer 4",
-   "location": "Richmond, VA",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4_R1003306-1",
-   "source": "Capital One careers",
-   "posted": "2026-12-18",
-   "source_id": "Capital One",
-   "key": "wd:capitalone:r1003306-1",
-   "score": 55,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 35,
-    "eligibility": 7,
-    "requirements": 0,
-    "capped": 55
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Bachelor's Degree or higher in Computer Science or a related quantitative field (Statistics, Economics, Operations Research, Analytics, Mathematics, Engineering",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     },
-     {
-      "text": "At least 4 years of experience in software engineering (Internship experience does not apply)",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "At least 2 years of experience with public cloud platforms (AWS, GCP, Azure), cloud-based productivity tools, or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 2+ years (new grad)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Master’s Degree in Computer Science or a related field",
-      "status": "missing",
-      "why": "Asks for a graduate degree"
-     },
-     {
-      "text": "7+ years of experience coding with more than two of the following: Go, Java, JavaScript/TypeScript, Python, Rust, C#, Scala",
-      "status": "missing",
-      "why": "Experience: asks for 7+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with database and database management systems",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with AWS, GCP, Azure, or cloud-based productivity tools or virtualization technologies",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience contributing to open source frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with front-end JavaScript or TypeScript frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     },
-     {
-      "text": "4+ years of experience creating synchronous and asynchronous APIs",
-      "status": "missing",
-      "why": "Experience: asks for 4+ years (new grad)"
-     },
-     {
-      "text": "3+ years of experience with CI/CD pipelines, infrastructure as code, and automated testing frameworks",
-      "status": "missing",
-      "why": "Experience: asks for 3+ years (new grad)"
-     }
-    ],
-    "summary": {
-     "required_checked": 3,
-     "required_met": 1.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 8
-    }
-   },
-   "matched": [
-    "Python",
-    "React / frontend UI",
-    "TypeScript / JavaScript",
-    "Rust",
-    "Java",
-    "SQL / databases",
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Git / GitHub",
-    "Cloud (AWS / Azure / GCP)",
-    "Docker / Kubernetes",
-    "C# / .NET",
-    "Node.js",
-    "Testing (unit / integration)",
-    "CI/CD",
-    "Agile / Scrum",
-    "Statistics"
-   ],
-   "flags": [
-    {
-     "kind": "warn",
-     "label": "Asks 4+ years experience"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": 4,
-   "has_description": true,
-   "first_seen": "2026-12-18",
    "last_seen": "2026-12-30"
   },
   {
@@ -45703,6 +45956,45 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "Callaway Golf",
+   "title": "Artificial Intelligence Intern",
+   "location": "Carlsbad, CA",
+   "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029",
+   "source": "Simplify internship list",
+   "posted": "2026-12-21",
+   "source_id": "Simplify internship list",
+   "key": "wd:tcbrands:jr2023-17029",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "Capital One",
    "title": "Salesforce Engineer 4, Partner Experience Technology (Global Payment Network)",
    "location": "Riverwoods, IL",
@@ -46870,45 +47162,6 @@
    "last_seen": "2026-12-30"
   },
   {
-   "company": "First PREMIER Bank",
-   "title": "Software Development Intern",
-   "location": "Sioux Falls, SD",
-   "url": "https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
-   "source": "Simplify internship list",
-   "posted": "2026-12-02",
-   "source_id": "Simplify internship list",
-   "key": "wd:firstpremier:premier-software-development-internship_r-557-1",
-   "score": 53,
-   "tier": "look",
-   "parts": {
-    "role": 22,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-30"
-  },
-  {
    "company": "First Solar",
    "title": "Product Strategy & AI Intern",
    "location": "Perrysburg, OH",
@@ -47413,6 +47666,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-15",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Haemonetics",
+   "title": "Software Development Intern - R&D",
+   "location": "Boston, MA",
+   "url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "wd:haemonetics:r11359",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -48630,6 +48922,84 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-26",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "MITRE",
+   "title": "Generative and Agentic AI Intern",
+   "location": "McLean, VA; Bedford, MA",
+   "url": "https://careers.mitre.org/us/en/job/R117796",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.mitre.org/us/en/job/r117796",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "MITRE",
+   "title": "Trustworthy AI Intern",
+   "location": "McLean, VA",
+   "url": "https://careers.mitre.org/us/en/job/R117833",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.mitre.org/us/en/job/r117833",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -51762,6 +52132,45 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "UVA Health",
+   "title": "Undergraduate / Graduate Research Assistant Intern - VR/AR Developer",
+   "location": "Charlottesville, VA",
+   "url": "https://careers.uvahealth.org/us/en/job/R0089451",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.uvahealth.org/us/en/job/r0089451",
+   "score": 53,
+   "tier": "look",
+   "parts": {
+    "role": 22,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "Uhaul",
    "title": "Software Development Intern",
    "location": "Phoenix, AZ",
@@ -52743,45 +53152,6 @@
    "last_seen": "2026-12-30"
   },
   {
-   "company": "Genuine Parts Company",
-   "title": "PIM Data Analyst",
-   "location": "Birmingham, AL",
-   "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/PIM-Data-Analyst_R26_0000004892",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-25",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:genpt:0000004892",
-   "score": 51,
-   "tier": "look",
-   "parts": {
-    "role": 14,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-30"
-  },
-  {
    "company": "GlobalFoundries",
    "title": "Systems Engineer",
    "location": "Richardson, TX",
@@ -53113,6 +53483,45 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "JB Harris Group",
+   "title": "Junior Business & Data Analyst",
+   "location": "Newnan, GA",
+   "url": "https://jbh.bamboohr.com/careers/265/",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify New Grad list",
+   "key": "url:https://jbh.bamboohr.com/careers/265",
+   "score": 51,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "JSL Technologies",
    "title": "Sustainment Data Science & Analysis Support",
    "location": "San Diego, CA",
@@ -53188,6 +53597,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-09",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Lansing Board of Water & Light",
+   "title": "Data Analyst 1 - Strategic Planning",
+   "location": "Lansing, MI",
+   "url": "https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Data-Analyst-I--Strategic-Planning_JR100591",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify New Grad list",
+   "key": "wd:lbwl:jr100591",
+   "score": 51,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -54026,45 +54474,6 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Rosendin",
-   "title": "Pursuits Data Analyst",
-   "location": "Pflugerville, TX; Sterling, VA; Anaheim, CA",
-   "url": "https://rosendin.wd1.myworkdayjobs.com/Careers/job/Anaheim-CA/Pursuits-Analyst_JR107621",
-   "source": "Simplify New Grad list",
-   "posted": "2026-12-18",
-   "source_id": "Simplify New Grad list",
-   "key": "wd:rosendin:jr107621",
-   "score": 51,
-   "tier": "look",
-   "parts": {
-    "role": 14,
-    "skills": 12,
-    "eligibility": 25,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "good",
-     "label": "Entry level"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "full-time",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-28",
    "last_seen": "2026-12-30"
   },
   {
@@ -55616,259 +56025,6 @@
    "years": null,
    "has_description": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Microsoft",
-   "title": "UX Engineer: Intern Opportunities for University Students",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
-   "source": "Microsoft careers",
-   "posted": "2026-12-01",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557078228",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 24,
-    "skills": 27,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently pursuing a Bachelor's Degree in Computer Science, Software Engineering, Graphic Design, Product Design, Visual Design, Human Computer Interaction, or ",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Must have at least one additional quarter/semester of school remaining following the completion of the internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Candidate must be enrolled in a full time bachelor's, masters, MBA, or PhD program in area relevant for the role during the academic term immediately before the",
-      "status": "met",
-      "why": "Has a B.S. in Computer Science"
-     }
-    ],
-    "preferred": [],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 1.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [
-    "React / frontend UI",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-   "source": "Microsoft careers",
-   "posted": "2026-12-07",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557114913",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 22,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently pursuing Bachelor’s Degree in Computer Science or related technical field with at least one semester/term remaining following the completion of the in",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "OR currently pursuing Master’s Degree in Computer Science or related technical field with at least one semester/term remaining following the completion of the i",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     }
-    ],
-    "preferred": [
-     {
-      "text": "One year of programming experience in an object-oriented language.",
-      "status": "missing",
-      "why": "Not on the resume: Data structures & algorithms"
-     },
-     {
-      "text": "Ability to demonstrate an understanding of computer science fundamentals, including data structures and algorithms and AI/machine learning concepts.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Experience with AI/ML projects, such as developing machine learning models, working with large datasets, or implementing AI solutions in real-world applications",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Familiarity with AI frameworks and libraries like TensorFlow, PyTorch, or scikit-learn.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     },
-     {
-      "text": "Experience using AI tools such as GitHub Copilot, Claude Code, and Microsoft Roo Code, with an understanding of their strengths and limitations.",
-      "status": "met",
-      "why": "Has: Machine learning / AI (learning)"
-     }
-    ],
-    "summary": {
-     "required_checked": 2,
-     "required_met": 0.0,
-     "required_missing": 2,
-     "to_check": 0,
-     "preferred_met": 4,
-     "preferred_total": 5
-    }
-   },
-   "matched": [
-    "Full-stack web apps",
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Git / GitHub",
-    "PyTorch / TensorFlow",
-    "pandas / NumPy / scikit-learn",
-    "Data structures & algorithms"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI GPU Optimization for Inference",
-   "location": "United States, Washington, Redmond",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
-   "source": "Microsoft careers",
-   "posted": "2026-12-15",
-   "source_id": "Microsoft",
-   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557138831",
-   "score": 50,
-   "tier": "look",
-   "parts": {
-    "role": 40,
-    "skills": 12,
-    "eligibility": 11,
-    "requirements": 0,
-    "capped": 50
-   },
-   "quals": {
-    "required": [
-     {
-      "text": "Currently enrolled in a Doctorate degree program in Computer Science, Computer Engineering, Electrical Engineering, or a related field.",
-      "status": "missing",
-      "why": "Wants a current student (graduated December 2025)"
-     },
-     {
-      "text": "Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant w",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "preferred": [
-     {
-      "text": "Experience in one or more areas of GPU kernel development or compilation, such as writing kernels in Triton, Gluon, or CuTe DSL, or working on compiler lowering",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience working with inference engine internals, such as request scheduling, batching, or model execution in vLLM, SGLang, or a similar engine.",
-      "status": "check",
-      "why": ""
-     },
-     {
-      "text": "Experience using GPU profiles and reproducible benchmarks to explain performance bottlenecks and determine whether kernel-level gains translate into end-to-end ",
-      "status": "check",
-      "why": ""
-     }
-    ],
-    "summary": {
-     "required_checked": 1,
-     "required_met": 0.0,
-     "required_missing": 1,
-     "to_check": 0,
-     "preferred_met": 0,
-     "preferred_total": 0
-    }
-   },
-   "matched": [
-    "Machine learning / AI (learning)",
-    "Team software project"
-   ],
-   "related": [],
-   "gaps": [
-    "Data structures & algorithms"
-   ],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "warn",
-     "label": "Wants a current student"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": true,
-   "first_seen": "2026-12-16",
    "last_seen": "2026-12-30"
   },
   {
@@ -59362,6 +59518,84 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "Genmab",
+   "title": "US Market Data & Technology Intern",
+   "location": "Princeton, NJ",
+   "url": "https://careers.genmab.com/global/en/job/R18523",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.genmab.com/global/en/job/r18523",
+   "score": 49,
+   "tier": "look",
+   "parts": {
+    "role": 18,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Green Bay Packaging",
+   "title": "Data Analytics Intern",
+   "location": "Green Bay, WI",
+   "url": "https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://gbpackaging.rec.pro.ukg.net/gre1063greb/jobboard/886bda0f-8c06-4d54-af26-414b5292e820/opportunitydetail",
+   "score": 49,
+   "tier": "look",
+   "parts": {
+    "role": 18,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "Hubbell",
    "title": "Operations Intern - SAP Data Analytics",
    "location": "St. Louis, MO",
@@ -59476,45 +59710,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "Kaiser Permanente",
-   "title": "Data Analytics Intern",
-   "location": "Tustin, CA",
-   "url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655",
-   "source": "Simplify internship list",
-   "posted": "2026-12-24",
-   "source_id": "Simplify internship list",
-   "key": "url:https://kp.taleo.net/careersection/external/jobdetail.ftl",
-   "score": 49,
-   "tier": "look",
-   "parts": {
-    "role": 18,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-24",
    "last_seen": "2026-12-30"
   },
   {
@@ -62762,6 +62957,45 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "Astera Labs",
+   "title": "MRP Data Analyst Intern",
+   "location": "San Jose, CA",
+   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "gr:4767506005",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "Barry-Wehmiller",
    "title": "Market Data and Product Value Intern",
    "location": "Green Bay, WI",
@@ -63071,6 +63305,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-15",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Brooks Running",
+   "title": "Run Research Data Science Intern",
+   "location": "Seattle, WA",
+   "url": "https://careers.brooksrunning.com/us/en/job/P-100095",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.brooksrunning.com/us/en/job/p-100095",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -64318,45 +64591,6 @@
    "last_seen": "2026-12-30"
   },
   {
-   "company": "Farm Bureau Financial Services",
-   "title": "Information Technology Intern",
-   "location": "West Des Moines, IA",
-   "url": "https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs",
-   "source": "Simplify internship list",
-   "posted": "2026-12-26",
-   "source_id": "Simplify internship list",
-   "key": "url:https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application",
-   "score": 45,
-   "tier": "look",
-   "parts": {
-    "role": 14,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-26",
-   "last_seen": "2026-12-30"
-  },
-  {
    "company": "Federal Home Loan Bank of Indianapolis",
    "title": "Analytics Engineer Intern",
    "location": "Indianapolis, IN",
@@ -64822,6 +65056,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-16",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "Haemonetics",
+   "title": "Service Org Analytics Intern",
+   "location": "Boston, MA",
+   "url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "wd:haemonetics:r11354",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -65914,6 +66187,162 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-26",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "MITRE",
+   "title": "Autonomous Systems Intern",
+   "location": "McLean, VA",
+   "url": "https://careers.mitre.org/us/en/job/R117720",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.mitre.org/us/en/job/r117720",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "MITRE",
+   "title": "Data Science Intern",
+   "location": "McLean, VA",
+   "url": "https://careers.mitre.org/us/en/job/R118209",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.mitre.org/us/en/job/r118209",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "MITRE",
+   "title": "Data Science and Engineering Intern",
+   "location": "McLean, VA",
+   "url": "https://careers.mitre.org/us/en/job/R117661",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.mitre.org/us/en/job/r117661",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "MITRE",
+   "title": "Data Science Intern",
+   "location": "McLean, VA; Bedford, MA",
+   "url": "https://careers.mitre.org/us/en/job/R117632",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "url:https://careers.mitre.org/us/en/job/r117632",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
@@ -67056,6 +67485,45 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "Rocket Lab Corporation",
+   "title": "Information Systems Intern",
+   "location": "Albuquerque, NM",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "gr:8237280003",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "Rolls-Royce Motorcars",
    "title": "IT Innovation & Research Intern - Summer 2027",
    "location": "Greenville, SC",
@@ -67914,6 +68382,45 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "United Airlines",
+   "title": "Digital Technology Intern",
+   "location": "Houston, TX; Chicago, IL",
+   "url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602",
+   "source": "Simplify internship list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify internship list",
+   "key": "wd:united:whq00026602",
+   "score": 45,
+   "tier": "look",
+   "parts": {
+    "role": 14,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "University of New Mexico",
    "title": "Student Research Data Assistant Intern",
    "location": "Albuquerque, NM",
@@ -68262,84 +68769,6 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "W.W. Grainger",
-   "title": "Data Science Intern",
-   "location": "Lake Forest, IL",
-   "url": "https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors",
-   "source": "Simplify internship list",
-   "posted": "2026-12-01",
-   "source_id": "Simplify internship list",
-   "key": "url:https://jobs.grainger.com/job/lake-forest-data-science-intern-(summer-2027)-il-60045-5202/1454939400",
-   "score": 45,
-   "tier": "look",
-   "parts": {
-    "role": 14,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-30"
-  },
-  {
-   "company": "WPS Health Solutions",
-   "title": "Data Analyst Intern",
-   "location": "Madison, WI",
-   "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8",
-   "source": "Simplify internship list",
-   "posted": "2026-12-16",
-   "source_id": "Simplify internship list",
-   "key": "url:https://recruiting2.ultipro.com/wis1003/jobboard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/opportunitydetail",
-   "score": 45,
-   "tier": "look",
-   "parts": {
-    "role": 14,
-    "skills": 12,
-    "eligibility": 19,
-    "requirements": 0,
-    "capped": 0
-   },
-   "quals": null,
-   "matched": [],
-   "related": [],
-   "gaps": [],
-   "flags": [
-    {
-     "kind": "info",
-     "label": "Internship · Summer 2027"
-    },
-    {
-     "kind": "info",
-     "label": "Full description not loaded"
-    }
-   ],
-   "kind": "intern",
-   "near": "",
-   "years": null,
-   "has_description": false,
-   "first_seen": "2026-12-16",
    "last_seen": "2026-12-30"
   },
   {
@@ -69803,6 +70232,45 @@
    "last_seen": "2026-12-30"
   },
   {
+   "company": "Microsoft",
+   "title": "UX Engineer Intern",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
+   "source": "Simplify internship list",
+   "posted": "2026-12-01",
+   "source_id": "Simplify internship list",
+   "key": "url:https://apply.careers.microsoft.com/careers/job/1970393557078228",
+   "score": 43,
+   "tier": "look",
+   "parts": {
+    "role": 12,
+    "skills": 12,
+    "eligibility": 19,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "info",
+     "label": "Internship · Summer 2027"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "intern",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-30"
+  },
+  {
    "company": "Morgan Stanley",
    "title": "Quantitative Strategist Associate - ETF Desk",
    "location": "NYC",
@@ -69839,6 +70307,45 @@
    "years": null,
    "has_description": false,
    "first_seen": "2026-12-03",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "company": "NielsenIQ",
+   "title": "Insights Analyst",
+   "location": "Ohio",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169410589",
+   "source": "Simplify New Grad list",
+   "posted": "2026-12-30",
+   "source_id": "Simplify New Grad list",
+   "key": "sm:744000169410589",
+   "score": 43,
+   "tier": "look",
+   "parts": {
+    "role": 6,
+    "skills": 12,
+    "eligibility": 25,
+    "requirements": 0,
+    "capped": 0
+   },
+   "quals": null,
+   "matched": [],
+   "related": [],
+   "gaps": [],
+   "flags": [
+    {
+     "kind": "good",
+     "label": "Entry level"
+    },
+    {
+     "kind": "info",
+     "label": "Full description not loaded"
+    }
+   ],
+   "kind": "full-time",
+   "near": "",
+   "years": null,
+   "has_description": false,
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30"
   },
   {
