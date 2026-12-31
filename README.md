@@ -9,7 +9,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1301 matches** as of Dec 31, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1296 matches** as of Dec 31, 2026. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -21,8 +21,6 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 100 | Salesforce | AI Builder New Grad - Emerging Talent | Full-time | 3 of 3 | SF; Chicago, IL; NYC | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) |
 | 100 | Salesforce | AI Builder, Emerging Talent | Full-time | 3 of 3 | California - San Francisco; Illinois - C | 2026-12-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
 | 100 | Snap | Software Engineer 3 - Augmented Reality | Full-time | 1.5 of 2 | SF; LA; Sunnyvale, CA | 2026-12-11 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766) |
-| 100 | Visa | Data Engineer | Full-time | 1 of 1 | Foster City, CA | 2026-12-15 | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Data-Engineer_REF088064W) |
-| 100 | Visa | Software Engineer | Full-time | 2 of 2 | Bellevue, WA | 2026-12-30 | [Apply](https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2) |
 | 99 | Roblox | [2027] Machine Learning Engineer, Early Career | Full-time | – | San Mateo, CA, United States | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
 | 97 | Leidos | Software Developer - EO/IR System Algorithm Development | Full-time | 2.5 of 3 | Huntsville, AL | 2026-12-04 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Developer---EO-IR-System-Algorithm-Development_R-00198228) |
 | 96 | Coinbase | Software Engineer | Full-time | 3.5 of 4 | Remote - USA | 2026-12-03 | [Apply](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792) |
@@ -38,6 +36,8 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 95 | Vermeer | IT Software Engineer | Full-time | 5 of 6 | Remote in USA | 2026-12-15 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) |
 | 94 | Anthropic | Safeguards Enforcement Analyst, Cryptography | Full-time | 3 of 3 | Boston, MA; New York City, NY; San Franc | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) |
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
+| 94 | Chime | Software Engineer, Membership Experience | Full-time | – | San Francisco, CA, USA | 2026-12-22 | [Apply](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) |
+| 94 | CrowdStrike | Professional Services Technical Operations Engineer- Agentic AI (Remote) | Full-time | 5.5 of 6 | USA - Remote | 2026-12-24 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Professional-Services-Technical-Operations-Engineer--Agentic-AI--Remote-_R30948) |
 <!-- JOBS:END -->
 
 ---
