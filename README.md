@@ -9,7 +9,7 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 ## Today's top matches
 
 <!-- JOBS:START -->
-**1227 matches** as of Jan 1, 2027. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
+**1193 matches** as of Jan 2, 2027. Full list with filters: **[open the job page](https://jonasagront.github.io/elijah-job-finder/)**
 
 | Fit | Company | Role | Type | Required quals met | Location | Posted | Apply |
 |---|---|---|---|---|---|---|---|
@@ -36,8 +36,8 @@ scores each one against Elijah's resume, and publishes the results to a page he 
 | 94 | Anthropic | Security Software Engineer, Claude Code | Full-time | – | San Francisco, CA | New York City, NY | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5501749008) |
 | 94 | Chime | Software Engineer, Membership Experience | Full-time | – | San Francisco, CA, USA | 2026-12-22 | [Apply](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) |
 | 94 | OpenAI | Software Engineer, Youth Well-Being | Full-time | – | San Francisco | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f) |
-| 94 | OpenAI | Frontend Software Engineer, Dots | Full-time | – | New York City | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981) |
 | 94 | OpenAI | Software Engineer, Workplace Systems | Full-time | – | Mountain View | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f) |
+| 93 | Affirm | Software Engineer I, Backend | Full-time | – | Remote US | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
 <!-- JOBS:END -->
 
 ---
